@@ -2673,6 +2673,140 @@
     "tiktok-draft"
    ],
    "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "08:00",
+   "id": "november-ends-tonight",
+   "hook": "november-ends-tonight",
+   "type": "slides",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:00",
+   "id": "31-days-weakest-stat",
+   "hook": "5-stats-2027",
+   "type": "explainer",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-bipolar-01",
+   "remixOf": "5-stats-2027"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:00",
+   "id": "your-quiet-time-keeps-losing",
+   "hook": "quiet-time-table",
+   "type": "slides",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:00",
+   "id": "stop-waiting-for-january",
+   "hook": "new-year-before-new-year",
+   "type": "video",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:00",
+   "id": "finish-2026-man-of-god",
+   "hook": "seven-stats-countdown",
+   "type": "slides",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:00",
+   "id": "cyber-monday-wealth-stat",
+   "hook": "money-stat",
+   "type": "explainer",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "20:00",
+   "id": "phone-first-last-thing",
+   "hook": "mind-stat",
+   "type": "slides",
+   "manual": true,
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:00",
+   "id": "draft-nobody-claps-day-1",
+   "hook": "level-up-silent",
+   "type": "explainer",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:00",
+   "id": "draft-inside-the-system",
+   "hook": "app-sneak-peek",
+   "type": "montage",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   }
  ]
 }

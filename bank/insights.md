@@ -1,6 +1,13 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-11-28 night run (for Nov 30, Monday, last day of November)
+- Data: Metricool TikTok posts Nov 21–28 returned no rows again (hand-posted packs don't show in Metricool analytics). All-time board unchanged.
+- #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
+- #2 5-stats-2027 (Nov 10): 749 views, 51 likes. Best like rate; self-rating question.
+- Remix pick: 5-stats-2027 (1pct was yesterday) → 10:00 explainer "31 days left. One stat is dragging", ending on "comment your weakest stat".
+- Month-end angle: November ends tonight (08:00, 31-day countdown), quiet time losing to your phone (12:00), stop waiting for January (14:00), no-photo 7-stats rank list (16:00; every library photo used within 14 days, so no photo slot today), Cyber Monday tests your Wealth stat (18:00), phone first and last thought (20:00).
+
 ## 2026-11-27 night run (for Nov 29, Sunday, first Sunday of Advent)
 - Data: Metricool TikTok posts Nov 20–27 returned no rows again (hand-posted packs don't show in Metricool analytics). All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
