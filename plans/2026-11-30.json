@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-30",
+ "note": "Nightly run (Sat Nov 28 night, ET). Nov 29 was already made, so this is Monday Nov 30 (last day of November; 31 days left in 2026; 1 of the last 5 Mondays; Cyber Monday). MANUAL MODE (before Dec 1). No inbox photos and every library photo was used within 14 days, so no photo slideshow and no mood montage today: 4 navy slideshows (the 16:00 one is a no-photo yellowcover + rank list). Metricool last-7-days window empty again; remix is 5-stats-2027 at 10:00.",
+ "posts": [
+  {
+   "id": "november-ends-tonight",
+   "hookId": "november-ends-tonight",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "LAST DAY OF NOVEMBER", "title": "NOVEMBER ENDS <b>TONIGHT</b>", "sub": "Don't drag it into December →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "31", "title": "DAYS LEFT<br>IN 2026", "sub": "One month. Make it count."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE \"NEXT MONTH\" LOOP", "text": "\"I'll start in December.\" Then January.", "sub": "The habit you're building is waiting."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · CLOSE IT OUT", "text": "Write 3 wins from November. Thank God for them.", "sub": "Finish with gratitude."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · ONE HABIT", "text": "Pick ONE habit for all 31 days.", "sub": "Not five. One."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · START TODAY", "text": "Do day 1 today. Not December 1.", "sub": "Tomorrow is day 2."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · TRACK IT", "text": "Mark an X every day you do it.", "sub": "Don't break the chain."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 90:12", "kick": "SCRIPTURE", "text": "“So teach us to number our days…”", "sub": "Count them. Use them."},
+    {"kind": "cta", "title": "START TODAY.<br><b>NOT DECEMBER 1.</b>", "text": "The System turns one habit into a daily quest with a streak. <b>Coming soon.</b>", "sub": "SAVE THIS · START TODAY"}
+   ]
+  },
+  {
+   "id": "31-days-weakest-stat",
+   "hookId": "5-stats-2027",
+   "remixOf": "5-stats-2027",
+   "time": "10:00",
+   "type": "explainer",
+   "sound": "hype-bipolar-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "31 DAYS LEFT. <i>ONE STAT IS DRAGGING.</i>", "show": "big", "big": "31", "small": "DAYS LEFT", "dur": 2.1},
+    {"cap": "FAITH. BODY. MIND. <b>MONEY. HEART.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 5, 5, 5], "fill": [16, 14, 15, 4, 13], "dur": 2.1},
+    {"cap": "YOU KNOW <i>WHICH ONE.</i>", "show": "none", "dur": 1.5},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "IT PULLS <i>THE OTHER FOUR</i> DOWN.", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [16, 14, 15, 4, 13], "fill": [9, 8, 8, 4, 7], "dur": 2.1},
+    {"cap": "SAME WEAK STAT. <i>NEW YEAR.</i>", "show": "compare", "l": {"label": "2026", "fig": true}, "r": {"label": "2027", "fig": true}, "dur": 2.0},
+    {"cap": "OR GIVE IT <b>31 DAYS.</b>", "show": "calendar", "months": ["NOV", "DEC", "JAN"], "dur": 1.8},
+    {"cap": "ONE QUEST A DAY. <b>JUST THAT STAT.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [9, 8, 8, 4, 7], "fill": [16, 15, 15, 14, 14], "dur": 2.1},
+    {"cap": "COMMENT YOUR <b>WEAKEST STAT.</b>", "show": "crowd", "glow": true, "dur": 2.0}
+   ]
+  },
+  {
+   "id": "your-quiet-time-keeps-losing",
+   "hookId": "quiet-time-table",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "QUIET TIME", "title": "YOUR QUIET TIME KEEPS <b>LOSING TO YOUR PHONE</b>", "sub": "Set this up tonight →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"I'LL PRAY LATER\"", "text": "Later turns into bedtime. Then tomorrow.", "sub": "God gets the leftovers again."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · ONE SPOT", "text": "Same chair. Same time. Every day.", "sub": "The place reminds you."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · SET THE TABLE", "text": "Bible, pen, notebook. Out tonight.", "sub": "No searching at 6am."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · PHONE AWAY", "text": "Phone charges in another room.", "sub": "Distance beats willpower."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · START SMALL", "text": "10 minutes. Read, pray, write one line.", "sub": "Small and daily wins."},
+    {"kind": "point", "tone": "gold", "num": "MARK 1:35", "kick": "SCRIPTURE", "text": "“…rising up a great while before day… there prayed.”", "sub": "Jesus went first."},
+    {"kind": "cta", "title": "SET IT UP TONIGHT.<br><b>MEET HIM TOMORROW.</b>", "text": "The System tracks your quiet time like a streak you protect. <b>Coming soon.</b>", "sub": "SAVE THIS FOR TONIGHT"}
+   ]
+  },
+  {
+   "id": "stop-waiting-for-january",
+   "hookId": "new-year-before-new-year",
+   "time": "14:00",
+   "type": "video",
+   "sound": "hype-semdemora-01",
+   "kicker": "SYSTEM ALERT",
+   "hook": "STOP WAITING<br>FOR JANUARY.<br><b>START TOMORROW.</b>",
+   "scenes": [0, 1, 2, 4, 5]
+  },
+  {
+   "id": "finish-2026-man-of-god",
+   "hookId": "seven-stats-countdown",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "yellowcover", "title": "How to finish 2026 like the man your family brags about…", "sub": "(Bible approved)"},
+    {"kind": "rank", "labels": ["7) Charisma", "Call one person you've lost touch with this week."], "ab": "CHA", "name": "CHARISMA", "role": "LIFE OF THE PARTY", "color": "#a98bff", "fill": 30},
+    {"kind": "rank", "labels": ["6) Ambition", "Finish one thing you started this year."], "ab": "AMB", "name": "AMBITION", "role": "CEO", "color": "#e2b85a", "fill": 40},
+    {"kind": "rank", "labels": ["5) Wealth", "Gift budget written down before you shop."], "ab": "WLT", "name": "WEALTH", "role": "STABILITY", "color": "#4fd6a0", "fill": 50},
+    {"kind": "rank", "labels": ["4) Intellect", "Swap one hour of scrolling for a book."], "ab": "INT", "name": "INTELLECT", "role": "DISCIPLINED MIND", "color": "#4cb8ff", "fill": 60},
+    {"kind": "rank", "labels": ["3) Strength", "Train through the holidays. Don't wait for January."], "ab": "STR", "name": "STRENGTH", "role": "PROTECTOR", "color": "#ff6a5c", "fill": 70},
+    {"kind": "rank", "labels": ["2) Heart", "Serve your family first this December."], "ab": "HRT", "name": "HEART", "role": "LEADER", "color": "#ff9f6b", "fill": 85},
+    {"kind": "rank", "labels": ["1) Faith", "Pray before your phone. Every day.", "“Seek ye first the kingdom of God” Matthew 6:33"], "ab": "FTH", "name": "FAITH", "role": "SOLDIER", "color": "#f1e6b8", "fill": 100, "lv": "MAX PRIORITY"},
+    {"kind": "rank", "y": 22, "labels": ["All 7 stats. One system.", "Train every one of them daily with quests, streaks and level-ups."], "foot": ["The System · Coming soon", "Follow to join ⬇️"], "ab": "S", "name": "THE SYSTEM", "role": "LEVEL UP YOUR LIFE", "color": "#5ee7ff", "fill": 100, "lv": "ALL 7 STATS"}
+   ]
+  },
+  {
+   "id": "cyber-monday-wealth-stat",
+   "hookId": "money-stat",
+   "time": "18:00",
+   "type": "explainer",
+   "sound": "calm-build-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "CYBER MONDAY IS <i>TESTING YOUR WEALTH STAT.</i>", "show": "none", "dur": 2.2},
+    {"cap": "\"IT'S ON SALE.\" <i>YOU DIDN'T NEED IT.</i>", "show": "none", "dur": 1.9},
+    {"cap": "CART FULL. <i>SAVINGS FLAT.</i>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [12, 12, 12, 12, 12], "fill": [12, 12, 12, 4, 12], "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "JANUARY STATEMENTS <i>ARE COMING.</i>", "show": "calendar", "months": ["NOV", "DEC", "JAN"], "dur": 1.9},
+    {"cap": "THE FIX: <b>WRITE A LIST FIRST.</b>", "show": "none", "dur": 1.7},
+    {"cap": "NOT ON THE LIST? <b>CLOSE THE TAB.</b>", "show": "compare", "l": {"label": "IMPULSE", "fig": true}, "r": {"label": "THE LIST", "fig": true, "glow": true}, "dur": 2.1},
+    {"cap": "COUNT THE COST. <b>LUKE 14:28</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [12, 12, 12, 4, 12], "fill": [14, 13, 13, 15, 14], "dur": 2.0},
+    {"cap": "LEVEL UP YOUR WEALTH. <b>NOT YOUR CART.</b>", "show": "crowd", "glow": true, "dur": 2.0}
+   ]
+  },
+  {
+   "id": "phone-first-last-thing",
+   "hookId": "mind-stat",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE BED", "kick": "MIND STAT WARNING", "title": "YOUR PHONE IS YOUR <b>FIRST AND LAST</b> THOUGHT", "sub": "Fix it before December →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SCROLL. SLEEP. SCROLL.", "text": "Other people's thoughts in, before your own.", "sub": "Your mind never gets quiet."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · CHARGE IT AWAY", "text": "Phone charges outside your bedroom.", "sub": "Buy a $10 alarm clock."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · LAST 30", "text": "No screens the last 30 minutes.", "sub": "Read. Pray. Plan tomorrow."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · FIRST 30", "text": "No phone the first 30 minutes.", "sub": "God first. Then the world."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · 31 NIGHTS", "text": "Do it every night in December.", "sub": "Watch your mornings change."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 4:23", "kick": "SCRIPTURE", "text": "“Keep thy heart with all diligence…”", "sub": "Guard what goes in."},
+    {"kind": "cta", "title": "PHONE OUT TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System turns your night routine into quests that raise your Mind stat. <b>Coming soon.</b>", "sub": "SAVE THIS · START TONIGHT"}
+   ]
+  }
+ ]
+}

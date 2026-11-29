@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-30",
+ "posts": [
+  {
+   "id": "draft-nobody-claps-day-1",
+   "hookId": "level-up-silent",
+   "time": "09:00",
+   "type": "explainer",
+   "silent": true,
+   "sound": "calm-shizuku-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "NOBODY WILL <i>CLAP FOR THIS.</i>", "show": "none", "dur": 1.9},
+    {"cap": "5AM. BIBLE OPEN. <b>NO AUDIENCE.</b>", "show": "none", "dur": 2.0},
+    {"cap": "THE WORKOUT <i>NOBODY SAW.</i>", "show": "crowd", "dur": 1.9},
+    {"cap": "THE PAGE <i>NOBODY KNOWS YOU READ.</i>", "show": "none", "dur": 2.0},
+    {"cap": "DO IT ANYWAY.", "show": "none", "dur": 1.4},
+    {"cap": "STATS RISE <b>IN SILENCE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 6, 6, 6, 6], "fill": [18, 16, 15, 14, 16], "dur": 2.1},
+    {"cap": "\"IN DUE SEASON WE SHALL REAP, <b>IF WE FAINT NOT.\"</b>", "show": "none", "dur": 2.4},
+    {"cap": "GALATIANS 6:9", "show": "none", "dur": 1.4},
+    {"cap": "KEEP GOING. <b>HE SEES IT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "draft-inside-the-system",
+   "hookId": "app-sneak-peek",
+   "time": "13:00",
+   "type": "montage",
+   "silent": true,
+   "sound": "calm-build-01",
+   "beatsPer": 2,
+   "hook": "WHAT IF YOUR HABITS<br>LEVELED YOU UP<br><b>LIKE A GAME?</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Your life. <b>Leveled.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% a <b>day.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Kick it up a <b>notch.</b>"},
+    {"photo": "photos/app/06-recovery-map.jpg", "text": "Rest is a <b>quest.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Protect the <b>streak.</b>"},
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Coming <b>soon.</b>"}
+   ]
+  },
+  {
+   "id": "draft-day-1-or-one-day",
+   "hookId": "streak-day-1",
+   "time": "17:00",
+   "type": "video",
+   "silent": true,
+   "sound": "hype-bipolar-01",
+   "kicker": "WARNING",
+   "hook": "DAY 1<br>OR ONE DAY.<br><b>DECIDE TONIGHT.</b>",
+   "scenes": [0, 2, 3, 4, 5]
+  }
+ ]
+}
