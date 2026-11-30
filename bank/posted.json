@@ -2807,6 +2807,130 @@
     "tiktok-draft"
    ],
    "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:00",
+   "id": "december-starts-now",
+   "hook": "december-day-1",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00",
+   "id": "30-days-do-the-math",
+   "hook": "1pct-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-semdemora-01",
+   "remixOf": "1pct-rule"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:00",
+   "id": "pray-before-the-day-starts",
+   "hook": "prayer-quest",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:00",
+   "id": "habits-into-stats",
+   "hook": "why-i-built-it",
+   "type": "video",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "16:00",
+   "id": "december-spending-january",
+   "hook": "budget-quest",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "18:00",
+   "id": "holidays-kill-strength-stat",
+   "hook": "body-stat",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "20:00",
+   "id": "text-these-3-people",
+   "hook": "one-conversation",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:00",
+   "id": "draft-faithful-in-least",
+   "hook": "level-system",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:00",
+   "id": "draft-your-stats-screen",
+   "hook": "stats-screen-pov",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:00",
+   "id": "draft-30-days-no-excuses",
+   "hook": "30-days",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   }
  ]
 }

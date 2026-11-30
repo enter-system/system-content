@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-11-29 night run (for Dec 1, Tuesday, first day of December; auto-posting back on)
+- Data: Metricool TikTok posts Nov 22–29 returned no rows again (hand-posted packs don't show in Metricool analytics). All-time board unchanged.
+- #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
+- #2 5-stats-2027 (Nov 10): 749 views, 51 likes. Best like rate; self-rating question.
+- Remix pick: 1pct-rule (5-stats was yesterday) → 10:00 explainer "30 days left. Do the math" (1.01^30 = 1.35, 0.99^30 = 0.74).
+- December-1 angle: last month starts now (08:00, 30-day countdown), 5-minute morning prayer (12:00), app post "your habits are your stats" (14:00), December spending decides January with $10 × 30 math (16:00), holidays kill your Strength stat, 13 workouts (18:00), text 3 people (20:00). All library photos used within 14 days (reuse opens Dec 8), so 4 navy slideshows again.
+- First auto-scheduled day since Nov 11, so Metricool analytics should finally have fresh rows for the Dec 2 night run.
+
 ## 2026-11-28 night run (for Nov 30, Monday, last day of November)
 - Data: Metricool TikTok posts Nov 21–28 returned no rows again (hand-posted packs don't show in Metricool analytics). All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
