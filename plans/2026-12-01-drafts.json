@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-01",
+ "posts": [
+  {
+   "id": "draft-faithful-in-least",
+   "hookId": "level-system",
+   "time": "09:00",
+   "type": "explainer",
+   "silent": true,
+   "sound": "calm-shizuku-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "HOW LEVELING UP <i>ACTUALLY WORKS.</i>", "show": "none", "dur": 1.9},
+    {"cap": "NOT ONE BIG DAY.", "show": "none", "dur": 1.4},
+    {"cap": "ONE SMALL QUEST. <b>EVERY DAY.</b>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 1.9},
+    {"cap": "XP STACKS <b>QUIETLY.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 5, 5, 5], "fill": [12, 10, 11, 9, 10], "dur": 2.0},
+    {"cap": "THEN ONE DAY <b>IT SHOWS.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [12, 10, 11, 9, 10], "fill": [18, 16, 16, 14, 16], "dur": 2.0},
+    {"cap": "\"HE THAT IS FAITHFUL IN THAT WHICH IS LEAST…\"", "show": "none", "dur": 2.3},
+    {"cap": "\"…IS FAITHFUL <b>ALSO IN MUCH.\"</b>", "show": "none", "dur": 1.9},
+    {"cap": "LUKE 16:10", "show": "none", "dur": 1.4},
+    {"cap": "DO THE SMALL THING. <b>TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "draft-your-stats-screen",
+   "hookId": "stats-screen-pov",
+   "time": "13:00",
+   "type": "montage",
+   "silent": true,
+   "sound": "hype-semdemora-01",
+   "beatsPer": 2,
+   "hook": "POV: YOUR HABITS<br>FINALLY HAVE<br><b>STATS.</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Choose your <b>form.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Every habit is <b>XP.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Scripture is a <b>quest.</b>"},
+    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Train the <b>body.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Guard the <b>streak.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Coming <b>soon.</b>"}
+   ]
+  },
+  {
+   "id": "draft-30-days-no-excuses",
+   "hookId": "30-days",
+   "time": "17:00",
+   "type": "video",
+   "silent": true,
+   "sound": "hype-bipolar-01",
+   "kicker": "WARNING",
+   "hook": "30 DAYS LEFT.<br>NO MORE<br><b>EXCUSES.</b>",
+   "scenes": [0, 1, 2, 4, 5]
+  }
+ ]
+}

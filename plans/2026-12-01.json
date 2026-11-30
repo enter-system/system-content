@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-01",
+ "note": "Nightly run (Sun Nov 29 night, ET). Nov 30 was already made, so this is Tuesday Dec 1 (first day of December; 30 days left in 2026; Advent week 1). AUTO-POSTING IS BACK (Dec 1+): scheduled on Metricool. No inbox photos and every library photo was used within 14 days (earliest reuse Dec 8), so no photo slideshow and no mood montage: 4 navy slideshows. Metricool last-7-days window empty again; remix is 1pct-rule at 10:00 (5-stats was yesterday).",
+ "posts": [
+  {
+   "id": "december-starts-now",
+   "hookId": "december-day-1",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TODAY", "kick": "DECEMBER 1", "title": "THE LAST MONTH OF 2026 <b>STARTS NOW</b>", "sub": "Don't coast into January →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "30", "title": "DAYS LEFT<br>IN 2026", "sub": "One month. Every day counts."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"DECEMBER DOESN'T COUNT\"", "text": "Parties, leftovers, late nights. Then January hits.", "sub": "You start the year behind."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · NAME IT", "text": "Write the one habit you'll do all 30 days.", "sub": "On paper. Today."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · SHRINK IT", "text": "Make it small enough for your worst day.", "sub": "10 minutes beats zero."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · PROTECT IT", "text": "Do it first, before the busy hits.", "sub": "Mornings don't cancel on you."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · NEVER MISS TWICE", "text": "Miss a day? Back on it tomorrow.", "sub": "One miss is life. Two is a habit."},
+    {"kind": "point", "tone": "gold", "num": "EPHESIANS 5:16", "kick": "SCRIPTURE", "text": "“Redeeming the time, because the days are evil.”", "sub": "Use the 30 you have."},
+    {"kind": "cta", "title": "DAY 1 IS TODAY.<br><b>NOT JANUARY 1.</b>", "text": "The System turns one habit into a daily quest with a streak. <b>Coming soon.</b>", "sub": "SAVE THIS · START TODAY"}
+   ]
+  },
+  {
+   "id": "30-days-do-the-math",
+   "hookId": "1pct-rule",
+   "remixOf": "1pct-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "sound": "hype-semdemora-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "30 DAYS LEFT. <i>DO THE MATH.</i>", "show": "big", "big": "30", "small": "DAYS LEFT", "dur": 2.0},
+    {"cap": "1% BETTER EVERY DAY.", "show": "none", "dur": 1.5},
+    {"cap": "1.01 TO THE 30TH = <b>1.35</b>", "show": "big", "big": "1.35", "small": "35% BETTER", "dur": 2.1},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "1% WORSE EVERY DAY = <i>0.74</i>", "show": "big", "big": "0.74", "small": "26% WORSE", "dur": 2.1},
+    {"cap": "SAME 30 DAYS. <i>TWO DIFFERENT YOUS.</i>", "show": "compare", "l": {"label": "-1%", "fig": true}, "r": {"label": "+1%", "fig": true, "glow": true}, "dur": 2.1},
+    {"cap": "ONE PAGE. ONE PRAYER. <b>ONE WORKOUT.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 6, 6, 6, 6], "fill": [15, 14, 14, 12, 13], "dur": 2.1},
+    {"cap": "\"WHO HATH DESPISED <b>THE DAY OF SMALL THINGS?\"</b>", "show": "none", "dur": 2.3},
+    {"cap": "ZECHARIAH 4:10", "show": "none", "dur": 1.4},
+    {"cap": "START TODAY. <b>NOT JANUARY.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "pray-before-the-day-starts",
+   "hookId": "prayer-quest",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TOMORROW MORNING", "kick": "FAITH STAT", "title": "STOP PRAYING <b>ONLY WHEN IT'S BAD</b>", "sub": "A 5-minute morning prayer →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "EMERGENCY-ONLY PRAYER", "text": "You only talk to God when something breaks.", "sub": "He wants every morning."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "MINUTE 1 · PRAISE", "text": "Thank Him for who He is.", "sub": "Start with Him, not your list."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "MINUTE 2 · CONFESS", "text": "Name what you got wrong yesterday.", "sub": "Short. Honest. Done."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "MINUTE 3 · THANKS", "text": "Three specific things from this week.", "sub": "Specific beats general."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "MINUTES 4–5 · ASK", "text": "Your day, your family, one person.", "sub": "Then go live it."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 5:3", "kick": "SCRIPTURE", "text": "“…in the morning will I direct my prayer unto thee…”", "sub": "Morning first."},
+    {"kind": "cta", "title": "5 MINUTES.<br><b>TOMORROW MORNING.</b>", "text": "The System makes prayer a daily quest you keep a streak on. <b>Coming soon.</b>", "sub": "SAVE THIS FOR TOMORROW"}
+   ]
+  },
+  {
+   "id": "habits-into-stats",
+   "hookId": "why-i-built-it",
+   "time": "14:00",
+   "type": "video",
+   "sound": "hype-bipolar-01",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR HABITS<br>ARE YOUR STATS.<br><b>CHECK THEM.</b>",
+   "scenes": [0, 1, 2, 3, 4, 5]
+  },
+  {
+   "id": "december-spending-january",
+   "hookId": "budget-quest",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE YOU SHOP", "kick": "WEALTH STAT WARNING", "title": "DECEMBER SPENDING <b>DECIDES YOUR JANUARY</b>", "sub": "Set the number tonight →"},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "$10 × 30", "text": "Ten unplanned dollars a day this month is $300 gone by New Year's."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"IT'S THE HOLIDAYS\"", "text": "No number, no plan, a January surprise.", "sub": "The statement always comes."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · ONE NUMBER", "text": "Write your December total before you buy.", "sub": "Gifts, food, travel. All in."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · NAME THE LIST", "text": "Every gift has a name and a price.", "sub": "No list, no cart."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · 24-HOUR RULE", "text": "Not on the list? Wait a day.", "sub": "Most wants fade by morning."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · CHECK NIGHTLY", "text": "Two minutes: what did I spend today?", "sub": "Look at it every day."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 27:23", "kick": "SCRIPTURE", "text": "“Be thou diligent to know the state of thy flocks…”", "sub": "Know your numbers."},
+    {"kind": "cta", "title": "SET THE NUMBER.<br><b>TONIGHT.</b>", "text": "The System tracks your Wealth stat with daily money quests. <b>Coming soon.</b>", "sub": "SAVE THIS · SEND IT TO YOUR SPOUSE"}
+   ]
+  },
+  {
+   "id": "holidays-kill-strength-stat",
+   "hookId": "body-stat",
+   "time": "18:00",
+   "type": "explainer",
+   "sound": "calm-build-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "THE HOLIDAYS ARE WHERE <i>YOUR STRENGTH STAT DIES.</i>", "show": "none", "dur": 2.3},
+    {"cap": "\"I'LL GET BACK IN JANUARY.\"", "show": "none", "dur": 1.7},
+    {"cap": "30 DAYS. <i>ZERO WORKOUTS.</i>", "show": "big", "big": "0", "small": "WORKOUTS", "dur": 1.9},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "JANUARY YOU STARTS <i>FROM BEHIND.</i>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 1.9},
+    {"cap": "THE FIX: <b>3 WORKOUTS A WEEK.</b>", "show": "none", "dur": 1.7},
+    {"cap": "THAT'S <b>13 WORKOUTS</b> BEFORE 2027.", "show": "big", "big": "13", "small": "WORKOUTS", "dur": 2.0},
+    {"cap": "SAME HOLIDAYS. <b>DIFFERENT JANUARY.</b>", "show": "compare", "l": {"label": "ZERO", "fig": true}, "r": {"label": "THIRTEEN", "fig": true, "glow": true}, "dur": 2.1},
+    {"cap": "\"I KEEP UNDER MY BODY.\" <b>1 COR 9:27</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [12, 4, 12, 12, 12], "fill": [14, 16, 13, 12, 13], "dur": 2.1},
+    {"cap": "BOOK YOUR 3 DAYS. <b>TONIGHT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "text-these-3-people",
+   "hookId": "one-conversation",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE BED", "kick": "HEART STAT", "title": "TEXT THESE 3 PEOPLE <b>BEFORE DECEMBER GETS BUSY</b>", "sub": "Takes 5 minutes →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"WE SHOULD CATCH UP\"", "text": "You've said it for a year. Nobody texted.", "sub": "Friendships fade quietly."},
+    {"kind": "point", "num": "01 / 03", "kick": "THE ONE WHO SHAPED YOU", "text": "A mentor, coach or pastor. Say thank you.", "sub": "Be specific about what they did."},
+    {"kind": "point", "num": "02 / 03", "kick": "THE ONE YOU DRIFTED FROM", "text": "\"Saw this and thought of you.\"", "sub": "That's the whole text."},
+    {"kind": "point", "num": "03 / 03", "kick": "THE ONE WHO'S STRUGGLING", "text": "\"Praying for you. How are you really?\"", "sub": "Then actually pray."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 27:17", "kick": "SCRIPTURE", "text": "“Iron sharpeneth iron; so a man sharpeneth… his friend.”", "sub": "Stay sharp together."},
+    {"kind": "cta", "title": "3 TEXTS.<br><b>TONIGHT. NOT MONDAY.</b>", "text": "The System counts connection as a stat you train daily. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO CAME TO MIND?"}
+   ]
+  }
+ ]
+}
