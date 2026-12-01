@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-11-30 night run (for Dec 2, Wednesday)
+- Data: Metricool TikTok posts Nov 23–30 returned no rows again (hand-posted packs don't show in Metricool analytics; Dec 1 is the first auto day since Nov 11). All-time board unchanged.
+- #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
+- #2 5-stats-2027 (Nov 10): 749 views, 51 likes. Best like rate; self-rating question.
+- Remix pick: 5-stats-2027 (1pct was yesterday) → 10:00 explainer "29 days left. Grade your 5 stats", ending on "comment your weakest stat".
+- Every hook in the bank has now been used at least once, so picks are least-recently-used: 2-minute rule with 29-day countdown (08:00), your circle is your ceiling (12:00), boss fight first (14:00), prayer list (16:00), side quests vs main quest (18:00), night routine (20:00). Still no 14+ day library photos (reuse opens Dec 8), so 4 navy slideshows.
+- Heads-up found in Metricool: most Dec 1 posts (created Nov 30 ~12:15) show draft:true; only the 10:00 posts were draft:false.
+
 ## 2026-11-29 night run (for Dec 1, Tuesday, first day of December; auto-posting back on)
 - Data: Metricool TikTok posts Nov 22–29 returned no rows again (hand-posted packs don't show in Metricool analytics). All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
