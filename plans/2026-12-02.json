@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-02",
+ "note": "Nightly run (Mon Nov 30 night, ET). Dec 1 slots were already filled on Metricool, so this is Wednesday Dec 2 (29 days left in 2026). Auto-posting on Metricool. No inbox photos and every library photo was used within 14 days (earliest reuse Dec 8), so 4 navy slideshows and no mood montage. Metricool last-7-days window empty again; remix is 5-stats-2027 at 10:00 (1pct was yesterday).",
+ "posts": [
+  {
+   "id": "2-minute-start",
+   "hookId": "2-minute-rule",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TOMORROW MORNING", "kick": "PRODUCTIVITY", "title": "STOP WAITING <b>TO FEEL READY</b>", "sub": "The 2-minute rule →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "29", "title": "DAYS LEFT<br>IN 2026", "sub": "Ready never comes. Start small."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"WHEN I HAVE TIME\"", "text": "The task looks huge, so you never start.", "sub": "Then another day is gone."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · SHRINK IT", "text": "Cut it to a 2-minute version.", "sub": "Read one page. Put on your shoes."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · START THE TIMER", "text": "Set 2 minutes and begin.", "sub": "Stopping after is allowed."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · KEEP GOING", "text": "Most days, you won't stop at two.", "sub": "Starting was the hard part."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · STACK IT", "text": "Tie it to coffee, lunch or bedtime.", "sub": "Same cue, every day."},
+    {"kind": "point", "tone": "gold", "num": "ECCLESIASTES 9:10", "kick": "SCRIPTURE", "text": "“Whatsoever thy hand findeth to do, do it with thy might…”", "sub": "Start with what's in front of you."},
+    {"kind": "cta", "title": "2 MINUTES.<br><b>START TODAY.</b>", "text": "The System turns small starts into daily quests with XP. <b>Coming soon.</b>", "sub": "SAVE THIS · NOT MONDAY"}
+   ]
+  },
+  {
+   "id": "29-days-grade-your-stats",
+   "hookId": "5-stats-2027",
+   "remixOf": "5-stats-2027",
+   "time": "10:00",
+   "type": "explainer",
+   "sound": "hype-bipolar-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "29 DAYS LEFT. <i>GRADE YOUR 5 STATS.</i>", "show": "big", "big": "29", "small": "DAYS LEFT", "dur": 2.1},
+    {"cap": "FAITH. BODY. MIND. <b>WEALTH. HEART.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [0, 0, 0, 0, 0], "fill": [10, 10, 10, 10, 10], "dur": 2.0},
+    {"cap": "BE HONEST.", "show": "none", "dur": 1.4},
+    {"cap": "ONE OF THEM IS <i>DRAGGING THE REST.</i>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [10, 10, 10, 10, 10], "fill": [13, 4, 12, 11, 12], "dur": 2.1},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "SKIP DECEMBER AND IT <i>STAYS THERE.</i>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 1.9},
+    {"cap": "THE FIX: <b>ONE QUEST A DAY</b> FOR THE WEAK ONE.", "show": "none", "dur": 2.0},
+    {"cap": "29 DAYS. <b>WATCH IT CLIMB.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [13, 4, 12, 11, 12], "fill": [14, 13, 13, 12, 13], "dur": 2.1},
+    {"cap": "\"JESUS INCREASED IN WISDOM AND STATURE…\" <b>LUKE 2:52</b>", "show": "none", "dur": 2.3},
+    {"cap": "COMMENT YOUR <b>WEAKEST STAT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "check-your-circle",
+   "hookId": "friend-audit",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "HEART STAT", "title": "YOUR CIRCLE IS <b>YOUR CEILING</b>", "sub": "5 friends that level you up →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE WRONG CIRCLE", "text": "You drift toward whoever you're around most.", "sub": "That's true both ways."},
+    {"kind": "point", "num": "01 / 05", "kick": "THE ONE WHO PRAYS WITH YOU", "text": "Not just for you. With you.", "sub": "Faith grows out loud."},
+    {"kind": "point", "num": "02 / 05", "kick": "THE ONE WHO TRAINS", "text": "Their 6 AM makes your excuses look small.", "sub": "Invite yourself along."},
+    {"kind": "point", "num": "03 / 05", "kick": "THE ONE WHO TELLS YOU THE TRUTH", "text": "Hard words, said kindly.", "sub": "Keep this one close."},
+    {"kind": "point", "num": "04 / 05", "kick": "THE ONE A FEW LEVELS AHEAD", "text": "Ask how they got there. Then listen.", "sub": "Buy the coffee."},
+    {"kind": "point", "num": "05 / 05", "kick": "THE ONE YOU'RE POURING INTO", "text": "Someone a few steps behind you.", "sub": "Teaching levels you up too."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 13:20", "kick": "SCRIPTURE", "text": "“He that walketh with wise men shall be wise…”", "sub": "Choose your walk."},
+    {"kind": "cta", "title": "TEXT ONE OF THEM.<br><b>TODAY.</b>", "text": "The System tracks your Heart stat with daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO'S MISSING?"}
+   ]
+  },
+  {
+   "id": "boss-fight-first",
+   "hookId": "boss-fight",
+   "time": "14:00",
+   "type": "video",
+   "sound": "hype-semdemora-01",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR HARDEST TASK<br>IS A BOSS FIGHT.<br><b>FIGHT IT FIRST.</b>",
+   "scenes": [0, 2, 3, 4, 5]
+  },
+  {
+   "id": "start-a-prayer-list",
+   "hookId": "prayer-list",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "FAITH STAT", "title": "\"I'LL PRAY FOR YOU\" <b>THEN YOU FORGET</b>", "sub": "Start a prayer list tonight →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "PROMISES YOU DIDN'T KEEP", "text": "You meant it. Then the week took over.", "sub": "Nobody got prayed for."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · ONE PAGE", "text": "Notes app or notebook. Just one page.", "sub": "Title it with today's date."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · NAME + NEED", "text": "Write the name and what to pray for.", "sub": "Add it the moment you promise."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · SAME TIME DAILY", "text": "Pray through it with your morning coffee.", "sub": "Five minutes is enough."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · MARK ANSWERS", "text": "Write the date when God answers.", "sub": "Read them back in January."},
+    {"kind": "point", "tone": "gold", "num": "PHILIPPIANS 4:6", "kick": "SCRIPTURE", "text": "“…let your requests be made known unto God.”", "sub": "Write them down."},
+    {"kind": "cta", "title": "ONE PAGE.<br><b>TONIGHT.</b>", "text": "The System makes prayer a daily quest you keep a streak on. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO'S FIRST ON YOUR LIST?"}
+   ]
+  },
+  {
+   "id": "stop-doing-side-quests",
+   "hookId": "side-quests",
+   "time": "18:00",
+   "type": "explainer",
+   "sound": "calm-build-01",
+   "lead": 999,
+   "scenes": [
+    {"cap": "STOP DOING <i>SIDE QUESTS.</i>", "show": "none", "dur": 1.9},
+    {"cap": "EMAILS. TABS. <i>\"QUICK\" SCROLLS.</i>", "show": "none", "dur": 1.8},
+    {"cap": "BUSY ALL DAY. <i>MAIN QUEST: 0%.</i>", "show": "big", "big": "0%", "small": "MAIN QUEST", "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "29 DAYS LEFT. <i>SAME TO-DO LIST.</i>", "show": "big", "big": "29", "small": "DAYS LEFT", "dur": 2.0},
+    {"cap": "THE FIX: NAME <b>ONE MAIN QUEST</b> TONIGHT.", "show": "none", "dur": 2.0},
+    {"cap": "DO IT FIRST. <b>BEFORE THE PHONE.</b>", "show": "compare", "l": {"label": "SIDE QUESTS", "fig": true}, "r": {"label": "MAIN QUEST", "fig": true, "glow": true}, "dur": 2.1},
+    {"cap": "\"LET THINE EYES LOOK RIGHT ON.\" <b>PROV 4:25</b>", "show": "none", "dur": 2.2},
+    {"cap": "ONE MAIN QUEST. <b>START TOMORROW.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ]
+  },
+  {
+   "id": "do-this-before-bed",
+   "hookId": "night-routine",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE BED", "kick": "ROUTINE", "title": "TOMORROW IS WON <b>TONIGHT</b>", "sub": "4 steps before bed →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SCROLLING TILL 1 AM", "text": "Late night, rushed morning, no quiet time.", "sub": "The day starts behind."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "STEP 01 · RESET THE ROOM", "text": "Ten minutes. Dishes, desk, clothes out.", "sub": "Wake up to order."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "STEP 02 · WRITE TOMORROW", "text": "Three tasks. Circle the main one.", "sub": "Decide now, not at 7 AM."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "STEP 03 · PHONE OUT", "text": "Charge it outside the bedroom.", "sub": "Buy a $10 alarm clock."},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "STEP 04 · END WITH GOD", "text": "Thank Him for three things from today.", "sub": "Then lights out."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 4:8", "kick": "SCRIPTURE", "text": "“I will both lay me down in peace, and sleep…”", "sub": "Rest is part of the plan."},
+    {"kind": "cta", "title": "4 STEPS.<br><b>TONIGHT. NOT MONDAY.</b>", "text": "The System turns your night routine into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · TRY IT TONIGHT"}
+   ]
+  }
+ ]
+}
