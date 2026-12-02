@@ -3075,12 +3075,13 @@
    "hook": "1pct-rule",
    "type": "explainer",
    "platforms": [
-    "tiktok",
+    "tiktok-draft",
     "youtube",
     "ig-story",
     "fb-story"
    ],
-   "sound": "hype-bipolar-01"
+   "audio": "sfx",
+   "tiktokSound": "It's Time – Mariah Carey"
   },
   {
    "date": "2026-12-03",
@@ -3101,12 +3102,13 @@
    "hook": "1-thing-today",
    "type": "video",
    "platforms": [
-    "tiktok",
+    "tiktok-draft",
     "youtube",
     "ig-story",
     "fb-story"
    ],
-   "sound": "hype-semdemora-01"
+   "audio": "sfx",
+   "tiktokSound": "\"Go, Go, Go\" (the trending lip-sync audio)"
   },
   {
    "date": "2026-12-03",
@@ -3127,12 +3129,13 @@
    "hook": "start-monday-lie",
    "type": "explainer",
    "platforms": [
-    "tiktok",
+    "tiktok-draft",
     "youtube",
     "ig-story",
     "fb-story"
    ],
-   "sound": "calm-build-01"
+   "audio": "sfx",
+   "tiktokSound": "Whatcha Say – Jason Derulo"
   },
   {
    "date": "2026-12-03",
@@ -3155,7 +3158,8 @@
    "platforms": [
     "tiktok-draft"
    ],
-   "sound": "calm-shizuku-01"
+   "audio": "sfx",
+   "tiktokSound": "The Feeling – Steve Lacy"
   },
   {
    "date": "2026-12-03",
@@ -3166,7 +3170,8 @@
    "platforms": [
     "tiktok-draft"
    ],
-   "sound": "calm-build-01"
+   "audio": "sfx",
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
   },
   {
    "date": "2026-12-03",
@@ -3177,7 +3182,8 @@
    "platforms": [
     "tiktok-draft"
    ],
-   "sound": "hype-bipolar-01"
+   "audio": "sfx",
+   "tiktokSound": "Stolen From Each Other – Nova Charisma"
   }
  ]
 }

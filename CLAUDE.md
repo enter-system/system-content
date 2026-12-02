@@ -53,7 +53,8 @@ Goal: tomorrow's **7 TikTok posts**, made and scheduled, with no input from Nahu
      - **From the run that makes Dec 1 posts on, go back to normal scheduling below** and tell Nahum that auto-posting is back on.
 9. **Schedule on Metricool** (`createScheduledPost`, blogId `7986494`), TikTok for all 7, plus YouTube Shorts for the 3 videos, `autoPublish: true`.
    - Times (ET): 8:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00. Alternate slideshows and videos, and put the strongest hook at 10:00 or 18:00.
-   - `tiktokData`: `title` (required, ≤ 90 chars), `privacyOption` PUBLIC_TO_EVERYONE, `commercialContentOwnBrand` true, `autoAddMusic` true for slideshows and false for videos (videos have their own audio), `isAigc` false.
+   - `tiktokData`: `title` (required, ≤ 90 chars), `privacyOption` PUBLIC_TO_EVERYONE, `commercialContentOwnBrand` true, `autoAddMusic` true for slideshows and false for videos, `isAigc` false.
+   - **Videos on TikTok are drafts (Dec 2 rule):** the 3 video slots go to TikTok with `autoPublish: false` so Nahum adds the trending sound (see Sounds). Their YouTube Short and Story copies keep `autoPublish: true`.
    - **YouTube Shorts too:** schedule each of the 3 videos a second time to `youtube` at the same time, as a separate post. `youtubeData`: `type` "short", `privacy` "public", `madeForKids` false, `isAiGeneratedContent` false, `category` PEOPLE_BLOGS, 4–6 search `tags`, and a `title` that is the urgent hook in Title Case plus 1–2 hashtags (≤ 100 chars). Description: 2 sentences, "Subscribe to follow the build.", then #shorts plus 2 hashtags. Slideshows stay TikTok-only.
    - **Stories too (Nahum, Nov 11: "every post on my story"):** every one of the 7 auto posts also goes to the **Instagram and Facebook Stories** at the same time, as one extra Metricool post with providers `instagram` + `facebook`, `instagramData: {type:'STORY'}`, `facebookData: {type:'STORY'}`, **no `text`** (Stories carry no caption), `autoPublish: true`. Media: videos use their own mp4; slideshows use `posts/<date>/<id>-story.mp4`, made after rendering with `python3 tools/story.py plans/<date>.json` (slides joined at 2.5 s each). TikTok Stories can't be posted through Metricool. The drafts don't get Stories. Re-using a post's media in its own Story is the one exception to the no-duplicate-media rule.
    - Captions: lead with a search phrase ("self improvement app", "habit tracker", "Christian", "discipline", "level up your life"). Write 1–3 short sentences, then a question or "save this", then 5–7 hashtags (always #selfimprovement and #selfimprovementapp).
@@ -69,10 +70,10 @@ Save them into `photos/inbox/` (resize so the long side is ≤ 2000px, JPEG qual
 ## Daily drafts: 3 extra videos for Nahum to finish (6 videos a day total)
 
 Besides the 7 auto posts, make **3 more videos every night as TikTok drafts**. Nahum adds the sound inside TikTok and posts them himself, so the song is TikTok's licensed copy.
-- Plan them in `plans/<date>-drafts.json` with ids starting `draft-`. Each gets `silent: true` and a `sound` from the bank: it's cut to that sound's beat but has no audio. Use 3 different sounds, and mix types (one explainer, one montage or mood video, one app-scene video). App screens in `photos/app/` are fine for montages any day.
+- Plan them in `plans/<date>-drafts.json` with ids starting `draft-`. Each gets our SFX (automatic) and a `tiktokSound` (see Sounds), different from the other 5 videos that day. Mix types (one explainer, one montage or mood video, one app-scene video). App screens in `photos/app/` are fine for montages any day.
 - Different hooks from the 7 auto posts of the same day.
 - Schedule on Metricool for TikTok only at **9:00, 13:00 and 17:00** with **`autoPublish: false`** (Metricool sends Nahum a phone notification to finish it), `autoAddMusic: false`, a full caption and title like a normal post.
-- In the nightly message, list each draft with the exact sound to add (the `note` in `sounds/<id>.json`, e.g. "SEM DEMORA (Slowed)") and "start the sound at the drop."
+- In the nightly message, list each draft with the exact trending sound to add (its `tiktokSound`) and "turn Original sound down to about 30%."
 
 ## Roblox-style "in this town" videos (Nahum, Nov 13)
 
@@ -82,13 +83,15 @@ Nahum's favorite reference is the "in this town!" style: a first-person blocky a
 
 **No zoom in videos** (Nahum): photos and backgrounds stay still; cuts happen on the beat instead. The templates already do this.
 
-## Sounds (Nahum's standing rule)
+## Sounds (Nahum, Dec 2: "add your sfx and just switch to the popular TikTok sounds")
 
-Nahum sends TikTok screen recordings of sounds. **Every video is cut to the beat of one of his sounds; slideshows keep TikTok's auto music** (`autoAddMusic: true`).
+**Every video gets our own SFX baked in, and the music is a popular TikTok sound that Nahum adds in the app.** Slideshows keep TikTok's auto music (`autoAddMusic: true`).
 
-- **When he sends a sound recording in chat:** `python3 tools/addsound.py <recording> <id> <hype|calm> [--start S --end E] [--note "..."]` (needs `pip install --break-system-packages librosa`). Trim to the part with the drop. Name ids by feel (`hype-drill-01`, `calm-piano-01`). Commit `sounds/<id>.m4a` + `.json`. If he sends several, sort them into hype and calm by ear (bpm and loudness help).
-- **Nightly:** give every video `sound: '<id>'`. Pick the sound that fits the post: hype sounds for urgent hook videos, montages and explainers; calm sounds for "quiet life" mood videos and whisper-style videos. Don't use the same sound twice in one day, and rotate so each sound gets used. If `sounds/` is empty, fall back to the built-in track.
-- Beat sync is automatic: video = the hook lasts 4 beats and the first scene hits on the drop; montage = each photo lasts `beatsPer` beats (2 default, 1 for fast cuts); explainer = every scene is snapped to whole beats.
+- **SFX are automatic:** any video in a plan **without** `sound` renders with our sound design from `tools/sfx/` (impact on the hook, whoosh on every cut, tick on caption slams, blip on stat bars, level-up chime on glows, "system notice" ping on the end card). The SFX are synthesized by `tools/sfx/make_sfx.py`, so they're ours with no licensing. Don't put `sound:` or `silent:` on new plans. The old screen-recorded sounds in `sounds/` are retired from videos.
+- **Pick a trending TikTok sound for every video:** give each one `tiktokSound: '<song – artist>'`. Each night, search the web for this week's trending TikTok sounds (e.g. tokchart.com/tiktok-trending-songs, newengen.com/insights/tiktok-trends) and pick ones that fit the post: hype/"go now" audio for urgent hooks, calm lifestyle songs for montages and mood videos, seasonal hits when they fit. Use clean lyrics only: nothing explicit, sexual or anti-faith. Use 6 different sounds a day. Don't invent a sound you didn't see trending this week.
+- **All 6 daily videos go to TikTok as drafts** so Nahum can add the sound (TikTok's API can't attach a song to a video): the 3 videos in the 7-post schedule and the 3 extra drafts are all scheduled with `autoPublish: false`, `autoAddMusic: false`. Their YouTube Shorts and IG/FB Story copies still auto-publish with the SFX audio. Slideshows still auto-publish.
+- In the nightly message, list every video with its time, hook and exact `tiktokSound`, plus: "add the sound in TikTok and turn Original sound down to about 30% so the SFX sit under it."
+- Legacy: `sound: '<id>'` (beat-cut to a file in `sounds/`) and `music: 'track'` (the old built-in track) still work in `render.cjs`, but only use them if Nahum asks.
 
 ## Brand
 

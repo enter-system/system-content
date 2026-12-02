@@ -2,7 +2,7 @@
 //   node tools/render.cjs plans/2026-11-11.json
 // Writes posts/<date>/<id>-<n>.jpg for slideshows and posts/<date>/<id>.mp4 for videos.
 // Plan: { date, posts: [ {id, type:'explainer', scenes:[{cap, show, ...}]} | {id, type:'slides', slides:[...]} | {id, type:'video', hook, kicker?, calm?, speed?, hookBg?, scenes:[0-5]} | {id, type:'montage', hook?, mood?, word?, frames:[{photo,text}], end?:true} ] }
-// silent:true = Nahum's TikTok drafts (cut to the sound's beat, no audio).
+// Videos without sound get our own SFX (tools/sfx); Nahum adds a trending TikTok sound in the app (plan field tiktokSound). silent:true = no audio at all.
 // Any video type can take sound:'<id>' (sounds/<id>.json) to cut on the beat; montage also takes beatsPer (2 default), per-frame beats, and tail:[scene numbers] played before the end card.
 // Photo paths are relative to the repo root (e.g. "photos/library/gym-01.jpg").
 const { chromium } = require('playwright');
@@ -86,6 +86,30 @@ function finishSound(parts, outDir, id, work, snd, start, speed = 1, silent = fa
     '-af', `afade=t=out:st=${Math.max(0, dur - 0.8).toFixed(2)}:d=0.8`, '-c:a', 'aac', '-b:a', '192k', '-t', dur.toFixed(3), '-movflags', '+faststart', path.join(outDir, `${id}.mp4`)]);
 }
 
+// ---- SFX: our own sound design (tools/sfx/*.wav, made by tools/sfx/make_sfx.py), no music. ----
+// Default for every video without `sound`. Nahum adds a trending TikTok sound on top in the app
+// (TikTok keeps our SFX as "Original sound", and he can turn it up or down there).
+const SFX_VOL = { impact: 0.8, whoosh: 0.75, tick: 0.65, blip: 0.55, notice: 0.6, levelup: 0.6, riser: 0.5 };
+const APP_SFX = { 0: 'notice', 1: 'blip', 2: 'tick', 3: 'impact', 4: 'levelup', 5: 'notice' }; // tools/scenes/sceneN.mp4
+const probe = (f) => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
+const starts = (parts) => { let a = 0; return parts.map((p) => { const s = a; a += probe(p); return s; }); };
+function finishSfx(parts, events, outDir, id, work, speed = 1) {
+  const list = path.join(work, `${id}.txt`);
+  fs.writeFileSync(list, parts.map((p) => `file '${p}'`).join('\n'));
+  let vid = path.join(work, `${id}-v.mp4`);
+  ff(['-f', 'concat', '-safe', '0', '-i', list, '-an', '-c', 'copy', vid]);
+  if (speed !== 1) { const sp = path.join(work, `${id}-sp.mp4`); ff(['-i', vid, '-vf', `setpts=PTS/${speed}`, '-an', ...ENC, sp]); vid = sp; }
+  const dur = probe(vid);
+  const ev = events.map((e) => ({ ...e, t: Math.max(0, e.t) / speed })).filter((e) => e.t < dur - 0.05);
+  const args = ['-i', vid, '-f', 'lavfi', '-t', dur.toFixed(3), '-i', 'anullsrc=r=48000:cl=stereo'];
+  ev.forEach((e) => args.push('-i', path.join(TOOLS, 'sfx', `${e.s}.wav`)));
+  const each = ev.map((e, i) => `[${i + 2}:a]volume=${e.v ?? SFX_VOL[e.s] ?? 0.5},adelay=${Math.round(e.t * 1000)}:all=1[s${i}]`);
+  const mix = `[1:a]${ev.map((_, i) => `[s${i}]`).join('')}amix=inputs=${ev.length + 1}:normalize=0:duration=first,alimiter=limit=0.9,afade=t=out:st=${Math.max(0, dur - 0.6).toFixed(2)}:d=0.6[a]`;
+  ff([...args, '-filter_complex', [...each, mix].join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', dur.toFixed(3), '-movflags', '+faststart', path.join(outDir, `${id}.mp4`)]);
+}
+// A whoosh that peaks right on a cut at time b.
+const cut = (b, v) => ({ t: b - 0.21, s: 'whoosh', ...(v != null && { v }) });
+
 (async () => {
   const plan = JSON.parse(fs.readFileSync(path.resolve(process.argv[2]), 'utf8'));
   const outDir = path.join(ROOT, 'posts', plan.date);
@@ -112,6 +136,13 @@ function finishSound(parts, outDir, id, work, snd, start, speed = 1, silent = fa
         console.log('rendered', post.id, '(on the beat of', post.sound + ')'); continue;
       }
       await hookCard(page, post.hook, post.hookBg, hk, post.kicker, post.calm);
+      if (post.music !== 'track') {
+        const parts = [hk, ...post.scenes.map((i) => path.join(TOOLS, 'scenes', `scene${i}.mp4`))], st = starts(parts);
+        const ev = [{ t: 0.05, s: 'impact' }, { t: st[1] - 1.0, s: 'riser' }];
+        post.scenes.forEach((sc, k) => { ev.push(cut(st[k + 1]), { t: st[k + 1] + 0.05, s: APP_SFX[sc] }); });
+        finishSfx(parts, ev, outDir, post.id, work, post.speed ?? 1.2);
+        console.log('rendered', post.id, '(SFX)'); continue;
+      }
       finish([hk, ...post.scenes.map((i) => path.join(TOOLS, 'scenes', `scene${i}.mp4`))], [HOOK_AUDIO, ...post.scenes.map((i) => SC[i])], outDir, post.id, work, post.speed ?? 1.2);
     } else if (post.type === 'explainer') {
       // Minimal animated explainer (tools/explain.html). post.scenes = [{cap, show, ...}], ends on the coming-soon end card.
@@ -128,6 +159,24 @@ function finishSound(parts, outDir, id, work, snd, start, speed = 1, silent = fa
       const out = path.join(work, `${post.id}-x.mp4`);
       await frames(page, Math.round(total * 30), (f) => page.evaluate((t) => render(t), f / 30), out);
       if (snd) { finishSound([out, path.join(TOOLS, 'scenes', 'scene5.mp4')], outDir, post.id, work, snd, xStart, 1, post.silent); console.log('rendered', post.id, '(on the beat of', post.sound + ')'); continue; }
+      if (post.music !== 'track') {
+        // Caption slam = tick, cut = whoosh, big number / "scary part" = impact, bars/calendar = blip, glowing crowd = level-up.
+        const ev = []; let a = 0;
+        post.scenes.forEach((sc, k) => {
+          if (k > 0) ev.push(cut(a));
+          ev.push({ t: a + 0.03, s: k === 0 ? 'impact' : 'tick' });
+          if (/SCARY/i.test(sc.cap)) ev.push({ t: a + 0.03, s: 'impact' });
+          else if (sc.show === 'big') ev.push({ t: a + 0.08, s: 'impact', v: 0.6 });
+          else if (sc.show === 'bars' || sc.show === 'calendar') ev.push({ t: a + 0.25, s: 'blip' });
+          else if (sc.show === 'crowd' && sc.glow) ev.push({ t: a + 0.35, s: 'levelup' });
+          const next = post.scenes[k + 1];
+          if (next && /SCARY/i.test(next.cap)) ev.push({ t: a + (sc.dur ?? 2) - 1.0, s: 'riser' });
+          a += sc.dur ?? 2;
+        });
+        ev.push(cut(a), { t: a + 0.05, s: 'notice' });
+        finishSfx([out, path.join(TOOLS, 'scenes', 'scene5.mp4')], ev, outDir, post.id, work, post.speed ?? 1);
+        console.log('rendered', post.id, '(SFX)'); continue;
+      }
       const audio = []; let left = total, at = 3.2; // ride the beat section of the track, looping if needed
       while (left > 0.01) { const d = Math.min(left, 16.8 - at); audio.push([at, at + d]); left -= d; at = 3.2; }
       finish([out, path.join(TOOLS, 'scenes', 'scene5.mp4')], [...audio, SC[5]], outDir, post.id, work, post.speed ?? 1);
@@ -162,6 +211,19 @@ function finishSound(parts, outDir, id, work, snd, start, speed = 1, silent = fa
         parts.push(out); audio.push([at, at + DUR]); at += DUR; if (at + DUR > 16.8) at = 3.2;
       }
       if (post.end !== false) { parts.push(path.join(TOOLS, 'scenes', 'scene5.mp4')); audio.push(SC[5]); }
+      if (post.music !== 'track') {
+        // Hook = impact; every photo cut = whoosh (+ a small tick when its text pops); mood videos stay soft.
+        const st = starts(parts), hasHook = post.hook && !post.mood, ev = [];
+        if (hasHook) ev.push({ t: 0.05, s: 'impact' }, { t: st[1] - 1.0, s: 'riser' });
+        post.frames.forEach((f, i) => {
+          const b = st[i + (hasHook ? 1 : 0)];
+          if (b > 0) ev.push(cut(b, post.mood ? 0.18 : undefined));
+          if (!post.mood && (f.text ?? post.word)) ev.push({ t: b + 0.1, s: 'tick', v: 0.3 });
+        });
+        if (post.end !== false) { const b = st[st.length - 1]; ev.push(cut(b), { t: b + 0.05, s: 'notice' }); }
+        finishSfx(parts, ev, outDir, post.id, work, post.speed ?? (post.mood ? 1 : 1.15));
+        console.log('rendered', post.id, '(SFX)'); continue;
+      }
       finish(parts, audio, outDir, post.id, work, post.speed ?? 1.15);
     }
     console.log('rendered', post.id);

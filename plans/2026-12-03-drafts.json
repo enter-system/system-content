@@ -6,51 +6,153 @@
    "hookId": "quest-complete-feeling",
    "time": "09:00",
    "type": "montage",
-   "silent": true,
-   "sound": "calm-shizuku-01",
-   "beatsPer": 2,
    "hook": "POV: YOU CLEARED<br>EVERY QUEST<br><b>TODAY.</b>",
    "kicker": "SYSTEM ALERT",
    "frames": [
-    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Every quest <b>done.</b>"},
-    {"photo": "photos/app/05-scripture-game.jpg", "text": "Word <b>first.</b>"},
-    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Body <b>trained.</b>"},
-    {"photo": "photos/app/02-streak.jpg", "text": "Streak <b>alive.</b>"},
-    {"photo": "photos/app/01-home-level-up.jpg", "text": "Level <b>up.</b>"},
-    {"photo": "photos/app/08-your-world.jpg", "text": "Coming <b>soon.</b>"}
-   ]
+    {
+     "photo": "photos/app/03-kicked-up-a-notch.jpg",
+     "text": "Every quest <b>done.</b>"
+    },
+    {
+     "photo": "photos/app/05-scripture-game.jpg",
+     "text": "Word <b>first.</b>"
+    },
+    {
+     "photo": "photos/app/07-guided-stretch.jpg",
+     "text": "Body <b>trained.</b>"
+    },
+    {
+     "photo": "photos/app/02-streak.jpg",
+     "text": "Streak <b>alive.</b>"
+    },
+    {
+     "photo": "photos/app/01-home-level-up.jpg",
+     "text": "Level <b>up.</b>"
+    },
+    {
+     "photo": "photos/app/08-your-world.jpg",
+     "text": "Coming <b>soon.</b>"
+    }
+   ],
+   "tiktokSound": "The Feeling – Steve Lacy"
   },
   {
    "id": "draft-how-you-treat-people",
    "hookId": "heart-stat",
    "time": "13:00",
    "type": "explainer",
-   "silent": true,
-   "sound": "calm-build-01",
-   "lead": 999,
    "scenes": [
-    {"cap": "THE MOST <i>UNDERRATED</i> STAT?", "show": "none", "dur": 1.8},
-    {"cap": "<b>HOW YOU TREAT PEOPLE.</b>", "show": "none", "dur": 1.6},
-    {"cap": "YOU CAN HIT EVERY GOAL…", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 5, 5, 5], "fill": [12, 14, 13, 14, 3], "dur": 2.0},
-    {"cap": "…AND STILL BE <i>HARD TO BE AROUND.</i>", "show": "none", "dur": 1.9},
-    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
-    {"cap": "PEOPLE REMEMBER <i>HOW YOU MADE THEM FEEL.</i>", "show": "crowd", "dur": 2.0},
-    {"cap": "THE FIX: <b>ONE KIND ACT A DAY.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [12, 14, 13, 14, 3], "fill": [13, 14, 13, 14, 12], "dur": 2.0},
-    {"cap": "TEXT. THANK. <b>LISTEN.</b>", "show": "none", "dur": 1.6},
-    {"cap": "\"BE YE KIND ONE TO ANOTHER…\" <b>EPH 4:32</b>", "show": "none", "dur": 2.2},
-    {"cap": "LEVEL YOUR <b>HEART STAT.</b> TODAY.", "show": "crowd", "glow": true, "dur": 1.9}
-   ]
+    {
+     "cap": "THE MOST <i>UNDERRATED</i> STAT?",
+     "show": "none",
+     "dur": 1.8
+    },
+    {
+     "cap": "<b>HOW YOU TREAT PEOPLE.</b>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "YOU CAN HIT EVERY GOAL…",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "fill": [
+      12,
+      14,
+      13,
+      14,
+      3
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "…AND STILL BE <i>HARD TO BE AROUND.</i>",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "PEOPLE REMEMBER <i>HOW YOU MADE THEM FEEL.</i>",
+     "show": "crowd",
+     "dur": 2.0
+    },
+    {
+     "cap": "THE FIX: <b>ONE KIND ACT A DAY.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      12,
+      14,
+      13,
+      14,
+      3
+     ],
+     "fill": [
+      13,
+      14,
+      13,
+      14,
+      12
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "TEXT. THANK. <b>LISTEN.</b>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "\"BE YE KIND ONE TO ANOTHER…\" <b>EPH 4:32</b>",
+     "show": "none",
+     "dur": 2.2
+    },
+    {
+     "cap": "LEVEL YOUR <b>HEART STAT.</b> TODAY.",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.9
+    }
+   ],
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
   },
   {
    "id": "draft-faith-powers-all",
    "hookId": "faith-stat",
    "time": "17:00",
    "type": "video",
-   "silent": true,
-   "sound": "hype-bipolar-01",
    "kicker": "SYSTEM ALERT",
    "hook": "FAITH IS THE STAT<br>THAT POWERS<br><b>ALL THE OTHERS.</b>",
-   "scenes": [0, 1, 3, 4, 5]
+   "scenes": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "tiktokSound": "Stolen From Each Other – Nova Charisma"
   }
  ]
 }
