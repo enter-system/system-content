@@ -3055,6 +3055,129 @@
     "tiktok-draft"
    ],
    "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:00",
+   "id": "stack-your-habits",
+   "hook": "habit-stack",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "id": "28-days-do-the-math",
+   "hook": "1pct-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "12:00",
+   "id": "habits-church-never-taught",
+   "hook": "habits-church-doesnt-teach",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "14:00",
+   "id": "one-thing-dont-break-streak",
+   "hook": "1-thing-today",
+   "type": "video",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:00",
+   "id": "signs-youre-leveling-up",
+   "hook": "signs-leveling-up",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "18:00",
+   "id": "start-monday-4-left",
+   "hook": "start-monday-lie",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:00",
+   "id": "7-day-december-reset",
+   "hook": "7-day-reset",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:00",
+   "id": "draft-cleared-every-quest",
+   "hook": "quest-complete-feeling",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "13:00",
+   "id": "draft-how-you-treat-people",
+   "hook": "heart-stat",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:00",
+   "id": "draft-faith-powers-all",
+   "hook": "faith-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   }
  ]
 }

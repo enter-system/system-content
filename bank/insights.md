@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-01 night run (for Dec 3, Thursday)
+- Data: Metricool TikTok posts Nov 24 – Dec 1 returned no rows again. All-time board unchanged.
+- #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
+- #2 5-stats-2027 (Nov 10): 749 views, 51 likes. Best like rate; self-rating question.
+- Remix pick: 1pct-rule (5-stats was yesterday) → 10:00 explainer "28 days left. Do the math" (1.01^28 = 1.32, 0.99^28 = 0.75), new angle "skipping is also a habit".
+- Confirmed in Metricool: on Dec 1 only the 10:00 posts (TikTok, YouTube, Story) published. The other 6 auto posts, their Stories, 2 YouTube Shorts and the 3 drafts were saved as draft:true and never went out. All Dec 2 and Dec 3 posts are draft:false.
+- Least-recently-used picks: habit stack (08:00, 28-day countdown), habits church never taught (12:00), don't break the streak (14:00), 6 signs you're leveling up (16:00), "only 4 Mondays left" (18:00), 7-day December reset (20:00). Still no 14+ day library photos (reuse opens Dec 8).
+
 ## 2026-11-30 night run (for Dec 2, Wednesday)
 - Data: Metricool TikTok posts Nov 23–30 returned no rows again (hand-posted packs don't show in Metricool analytics; Dec 1 is the first auto day since Nov 11). All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
