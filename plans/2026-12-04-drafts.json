@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-04",
+ "posts": [
+  {
+   "id": "draft-weakest-stat",
+   "hookId": "weak-stat",
+   "time": "09:00",
+   "type": "montage",
+   "hook": "YOUR WEAKEST STAT<br>IS HOLDING<br><b>THE REST BACK.</b>",
+   "kicker": "WARNING",
+   "frames": [
+    {
+     "photo": "photos/app/01-home-level-up.jpg",
+     "text": "Check your <b>stats.</b>"
+    },
+    {
+     "photo": "photos/app/05-scripture-game.jpg",
+     "text": "Faith <b>low?</b>"
+    },
+    {
+     "photo": "photos/app/07-guided-stretch.jpg",
+     "text": "Strength <b>low?</b>"
+    },
+    {
+     "photo": "photos/app/04-one-percent-system.jpg",
+     "text": "Fix <b>one.</b>"
+    },
+    {
+     "photo": "photos/app/02-streak.jpg",
+     "text": "Keep the <b>streak.</b>"
+    },
+    {
+     "photo": "photos/app/08-your-world.jpg",
+     "text": "Coming <b>soon.</b>"
+    }
+   ],
+   "tiktokSound": "Last Christmas – Wham!"
+  },
+  {
+   "id": "draft-finish-the-bible",
+   "hookId": "bible-plan",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "YOU'VE \"BEEN MEANING TO\" <i>READ THE WHOLE BIBLE.</i>",
+     "show": "none",
+     "dur": 2.2
+    },
+    {
+     "cap": "FOR <i>YEARS.</i>",
+     "show": "calendar",
+     "months": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "dur": 1.7
+    },
+    {
+     "cap": "THE WHOLE BIBLE IS <b>1,189 CHAPTERS.</b>",
+     "show": "big",
+     "big": "1,189",
+     "small": "CHAPTERS",
+     "dur": 2.0
+    },
+    {
+     "cap": "DIVIDE BY 365…",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "ABOUT <b>3–4 CHAPTERS A DAY.</b>",
+     "show": "big",
+     "big": "3–4",
+     "small": "CHAPTERS A DAY",
+     "dur": 2.0
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "ROUGHLY 15 MINUTES. <i>MOST OF US GIVE OUR PHONE MORE.</i>",
+     "show": "none",
+     "dur": 2.2
+    },
+    {
+     "cap": "THE FIX: <b>BIBLE BEFORE PHONE.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      3,
+      6,
+      6,
+      6,
+      6
+     ],
+     "fill": [
+      12,
+      6,
+      7,
+      6,
+      7
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "\"THY WORD IS A LAMP UNTO MY FEET…\" <b>PS 119:105</b>",
+     "show": "none",
+     "dur": 2.3
+    },
+    {
+     "cap": "START <b>GENESIS 1</b> TONIGHT.",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.9
+    }
+   ],
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
+  },
+  {
+   "id": "draft-friday-discipline",
+   "hookId": "discipline-vs-motivation",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "IT'S FRIDAY.<br>MOTIVATION IS GONE.<br><b>DISCIPLINE ISN'T.</b>",
+   "scenes": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tiktokSound": "Everybody Was Kung Fu Fighting (water bottle stacking challenge audio)"
+  }
+ ]
+}

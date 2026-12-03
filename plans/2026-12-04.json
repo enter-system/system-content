@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-04",
+ "note": "Nightly run (Wed Dec 2 night, ET). Dec 3 already fully scheduled on Metricool, so this is Friday Dec 4 (27 days left in 2026, 4 weekends left). Auto-posting on Metricool; TikTok videos go as drafts (Dec 2 sounds rule). No inbox photos and no library photo is 14+ days old (reuse opens Dec 8), so 4 navy slideshows and no mood montage. Metricool analytics window empty again; remix is 5-stats-2027 at 10:00 (1pct was yesterday). App post every ~3 days: building-in-public at 14:00.",
+ "posts": [
+  {
+   "id": "money-leaking-27-days",
+   "hookId": "track-every-dollar",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "WEALTH STAT", "title": "YOUR MONEY IS LEAKING <b>AND YOU CAN'T SEE IT</b>", "sub": "Track it this weekend →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "27", "title": "DAYS LEFT<br>IN 2026", "sub": "Enough time to find the leak."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SMALL DAILY SPENDS", "text": "$5 a day you don't notice.", "sub": "Over 27 days, that's $135."},
+    {"kind": "math", "kick": "DO THE MATH", "big": "$5 × 365", "text": "= $1,825 a year. From one small habit."},
+    {"kind": "point", "num": "THE FIX · 01 / 04", "kick": "QUEST 01 · PULL 30 DAYS", "text": "Open your bank app. Scroll 30 days.", "sub": "No judging. Just look."},
+    {"kind": "point", "num": "THE FIX · 02 / 04", "kick": "QUEST 02 · LABEL IT", "text": "Need, want, or forgot it existed.", "sub": "Highlight the third pile."},
+    {"kind": "point", "num": "THE FIX · 03 / 04", "kick": "QUEST 03 · CUT ONE", "text": "Cancel one thing you forgot about.", "sub": "Today, not \"later.\""},
+    {"kind": "point", "num": "THE FIX · 04 / 04", "kick": "QUEST 04 · WRITE IT DOWN", "text": "Note every spend for 7 days.", "sub": "Awareness changes behavior."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 27:23", "kick": "SCRIPTURE", "text": "“Be thou diligent to know the state of thy flocks…”", "sub": "Know where it goes."},
+    {"kind": "cta", "title": "LOOK AT IT.<br><b>THIS WEEKEND.</b>", "text": "The System makes money habits daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · NOT MONDAY"}
+   ]
+  },
+  {
+   "id": "27-days-pick-one-stat",
+   "hookId": "5-stats-2027",
+   "remixOf": "5-stats-2027",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "27 DAYS LEFT. <i>STOP SPLITTING YOUR FOCUS.</i>", "show": "big", "big": "27", "small": "DAYS LEFT", "dur": 2.1},
+    {"cap": "YOU TRIED TO FIX <i>ALL 5 STATS</i> AT ONCE.", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [5, 5, 4, 5, 5], "dur": 2.0},
+    {"cap": "AND NONE OF THEM <i>MOVED.</i>", "show": "none", "dur": 1.5},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "ONE WEAK STAT <i>DRAGS THE REST DOWN.</i>", "show": "compare", "l": {"label": "SPREAD THIN", "fig": true}, "r": {"label": "ONE FOCUS", "fig": true, "glow": true}, "dur": 2.1},
+    {"cap": "THE FIX: <b>PICK ONE STAT.</b>", "show": "none", "dur": 1.6},
+    {"cap": "ONE QUEST. <b>27 DAYS STRAIGHT.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 4, 5, 5], "fill": [6, 13, 6, 6, 6], "dur": 2.0},
+    {"cap": "THEN THE OTHERS <b>FOLLOW.</b>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 1.9},
+    {"cap": "\"PONDER THE PATH OF THY FEET…\" <b>PROV 4:26</b>", "show": "none", "dur": 2.2},
+    {"cap": "COMMENT YOUR <b>ONE STAT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "\"Go, Go, Go\" (the trending lip-sync audio)"
+  },
+  {
+   "id": "christian-woman-routine-real",
+   "hookId": "christian-woman-routine",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "FAITH STAT", "title": "A CHRISTIAN WOMAN'S ROUTINE <b>(REALISTIC VERSION)</b>", "sub": "No 4 AM. No perfection →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE PERFECT ROUTINE", "text": "You copy a 2-hour morning routine.", "sub": "It lasts three days. Then guilt."},
+    {"kind": "point", "num": "01 / 05", "kick": "WORD BEFORE PHONE", "text": "Five minutes in Scripture first.", "sub": "Coffee in one hand, Bible in the other."},
+    {"kind": "point", "num": "02 / 05", "kick": "THREE MUST-DOS", "text": "Write only three things for today.", "sub": "Everything else is a bonus."},
+    {"kind": "point", "num": "03 / 05", "kick": "MOVE YOUR BODY", "text": "A 20-minute walk counts.", "sub": "Pray while you walk."},
+    {"kind": "point", "num": "04 / 05", "kick": "ONE KIND ACT", "text": "Text someone who's been on your heart.", "sub": "It takes 30 seconds."},
+    {"kind": "point", "num": "05 / 05", "kick": "PHONE DOWN EARLY", "text": "Screens off 30 minutes before bed.", "sub": "End the day with prayer."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 31:25", "kick": "SCRIPTURE", "text": "“Strength and honour are her clothing…”", "sub": "Not perfection. Faithfulness."},
+    {"kind": "cta", "title": "PICK ONE.<br><b>START TODAY.</b>", "text": "The System turns your routine into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · SEND IT TO HER"}
+   ]
+  },
+  {
+   "id": "life-has-stats-building",
+   "hookId": "building-in-public",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR LIFE HAS STATS.<br>YOU'RE JUST<br><b>NOT TRACKING THEM.</b>",
+   "scenes": [0, 1, 2, 4, 5],
+   "tiktokSound": "You Spin Me Round (Like a Record) (sped-up version)"
+  },
+  {
+   "id": "hard-things-daily",
+   "hookId": "cold-shower",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TOMORROW MORNING", "kick": "STRENGTH STAT", "title": "COMFORT IS MAKING YOU <b>SOFT</b>", "sub": "5 hard things to do daily →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE EASY WAY, EVERY TIME", "text": "Every easy choice trains you to quit.", "sub": "Then big things feel impossible."},
+    {"kind": "point", "num": "01 / 05", "kick": "COLD FINISH", "text": "End your shower with 30 seconds cold.", "sub": "Do it when you don't want to."},
+    {"kind": "point", "num": "02 / 05", "kick": "BED MADE IN 60 SECONDS", "text": "First win before your feet hit the floor.", "sub": "Every single day."},
+    {"kind": "point", "num": "03 / 05", "kick": "WALK WITHOUT YOUR PHONE", "text": "Twenty minutes. No music. Just think and pray.", "sub": "Silence is a skill."},
+    {"kind": "point", "num": "04 / 05", "kick": "HARDEST TASK FIRST", "text": "Do the thing you're dreading before noon.", "sub": "The rest of the day gets lighter."},
+    {"kind": "point", "num": "05 / 05", "kick": "KEEP ONE PROMISE", "text": "Say you'll do it. Then do it.", "sub": "Trust yourself again."},
+    {"kind": "point", "tone": "gold", "num": "1 CORINTHIANS 9:27", "kick": "SCRIPTURE", "text": "“But I keep under my body, and bring it into subjection…”", "sub": "Discipline is training."},
+    {"kind": "cta", "title": "PICK ONE.<br><b>TOMORROW MORNING.</b>", "text": "The System turns hard things into daily quests with XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH ONE SCARES YOU?"}
+   ]
+  },
+  {
+   "id": "27-days-to-2027-goals",
+   "hookId": "2027-goals",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "2027 IS <i>27 DAYS</i> AWAY.", "show": "big", "big": "27", "small": "DAYS TO 2027", "dur": 2.0},
+    {"cap": "AND YOUR GOALS <i>AREN'T WRITTEN.</i>", "show": "none", "dur": 1.7},
+    {"cap": "\"I'LL FIGURE IT OUT <i>IN JANUARY.\"</i>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 1.9},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "NO PLAN = <i>SAME YEAR AGAIN.</i>", "show": "compare", "l": {"label": "2026", "fig": true}, "r": {"label": "2027", "fig": true}, "dur": 2.0},
+    {"cap": "THE FIX: <b>ONE GOAL PER STAT.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [9, 8, 8, 7, 8], "dur": 2.1},
+    {"cap": "WRITE THEM <b>THIS WEEKEND.</b>", "show": "none", "dur": 1.6},
+    {"cap": "START ONE <b>BEFORE JANUARY.</b>", "show": "none", "dur": 1.7},
+    {"cap": "\"WRITE THE VISION, AND MAKE IT PLAIN…\" <b>HAB 2:2</b>", "show": "none", "dur": 2.3},
+    {"cap": "BE A NEW PERSON <b>BY NEW YEAR'S.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "level-up-quietly-27-days",
+   "hookId": "level-up-quietly",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE THE WEEKEND", "kick": "GROWTH", "title": "LEVEL UP QUIETLY <b>IN THE NEXT 27 DAYS</b>", "sub": "Nobody needs to know →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "27", "title": "DAYS LEFT<br>IN 2026", "sub": "Including 4 weekends."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "ANNOUNCING, NOT DOING", "text": "You post the plan. Then you stop.", "sub": "Telling feels like progress."},
+    {"kind": "point", "num": "01 / 05", "kick": "WAKE UP 30 MIN EARLIER", "text": "Use it for prayer and planning.", "sub": "Before anyone needs you."},
+    {"kind": "point", "num": "02 / 05", "kick": "READ BEFORE YOU SCROLL", "text": "Ten pages before the first app.", "sub": "Feed your mind first."},
+    {"kind": "point", "num": "03 / 05", "kick": "TRAIN IN SILENCE", "text": "No gym selfies for 27 days.", "sub": "Let the results talk."},
+    {"kind": "point", "num": "04 / 05", "kick": "SAVE WITHOUT SAYING", "text": "Move a little money every Friday.", "sub": "Starting today."},
+    {"kind": "point", "num": "05 / 05", "kick": "DON'T EXPLAIN YOURSELF", "text": "Say no to plans that pull you back.", "sub": "Kindly. Then keep going."},
+    {"kind": "point", "tone": "gold", "num": "1 THESSALONIANS 4:11", "kick": "SCRIPTURE", "text": "“And that ye study to be quiet, and to do your own business…”", "sub": "Quiet work. Loud results."},
+    {"kind": "cta", "title": "START TONIGHT.<br><b>TELL NO ONE.</b>", "text": "The System tracks your quiet progress as stats. <b>Coming soon.</b>", "sub": "SAVE THIS · NOT MONDAY"}
+   ]
+  }
+ ]
+}
