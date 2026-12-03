@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-02 night run (for Dec 4, Friday)
+- Data: Metricool TikTok posts Nov 25 – Dec 2 returned no rows again, though Dec 1–2 auto posts went out. All-time board unchanged.
+- #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.
+- #2 5-stats-2027 (Nov 10): 749 views, 51 likes. Best like rate; self-rating question.
+- Remix pick: 5-stats-2027 (1pct was yesterday) → 10:00 explainer "27 days left. Stop fixing all 5 stats. Pick ONE", ending on "comment your one stat".
+- Least-recently-used picks: track every dollar with $5 × 365 math (08:00, 27-day countdown), Christian woman routine (12:00), app post "your life has stats" (14:00, ~3 days since the last app post), 5 hard things daily (16:00), 2027 goals in 27 days (18:00), level up quietly in 27 days (20:00, countdown). Library photo reuse still opens Dec 8, so 4 navy slideshows again.
+- Sounds from tokchart (Dec 1) + newengen December list: Go Go Go audio, You Spin Me Round (sped up), It's Time, Last Christmas, All I Want for Christmas Is You, Kung Fu Fighting (water-bottle challenge). Skipped Mozzy, Doja Cat and unlabelled audios (explicit lyrics or lyrics we couldn't check).
+
 ## 2026-12-01 night run (for Dec 3, Thursday)
 - Data: Metricool TikTok posts Nov 24 – Dec 1 returned no rows again. All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.

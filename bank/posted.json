@@ -2,6 +2,16 @@
  "posts": [
   {
    "date": "2026-11-10",
+   "time": "07:45",
+   "id": "p4-5-habits-to-quit",
+   "hook": "quit-5-habits",
+   "platforms": [
+    "tiktok"
+   ],
+   "note": "draft test"
+  },
+  {
+   "date": "2026-11-10",
    "time": "08:05",
    "id": "promo",
    "hook": "The System promo",
@@ -11,16 +21,6 @@
     "youtube",
     "facebook"
    ]
-  },
-  {
-   "date": "2026-11-10",
-   "time": "07:45",
-   "id": "p4-5-habits-to-quit",
-   "hook": "quit-5-habits",
-   "platforms": [
-    "tiktok"
-   ],
-   "note": "draft test"
   },
   {
    "date": "2026-11-10",
@@ -86,6 +86,20 @@
    ]
   },
   {
+   "date": "2026-11-10",
+   "time": "21:30",
+   "id": "what-rich-really-is",
+   "hook": "dream-life-rich",
+   "platforms": [
+    "tiktok"
+   ],
+   "photos": [
+    "faith-bibles-church-01.jpg",
+    "faith-saved-by-god-couple-01.jpg",
+    "family-mountains-behind-01.jpg"
+   ]
+  },
+  {
    "date": "2026-11-11",
    "time": "08:00",
    "id": "phone-before-bible-essay",
@@ -103,6 +117,16 @@
   },
   {
    "date": "2026-11-11",
+   "time": "09:00",
+   "id": "draft-life-is-a-game",
+   "hook": "life-is-a-game",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-11",
    "time": "10:00",
    "id": "start-on-wednesday",
    "hook": "start-monday-lie",
@@ -115,6 +139,21 @@
   },
   {
    "date": "2026-11-11",
+   "time": "11:22",
+   "id": "system-level-1-blocky",
+   "hook": "nahum-video",
+   "platforms": [
+    "tiktok",
+    "instagram-reel",
+    "facebook-reel",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "note": "Nahum's own video, posted on request"
+  },
+  {
+   "date": "2026-11-11",
    "time": "12:00",
    "id": "money-before-2027",
    "hook": "stats-boring-money",
@@ -123,6 +162,16 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-11",
+   "time": "13:00",
+   "id": "draft-quests-waiting",
+   "hook": "quests-waiting",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
   },
   {
    "date": "2026-11-11",
@@ -156,6 +205,16 @@
   },
   {
    "date": "2026-11-11",
+   "time": "17:00",
+   "id": "draft-one-percent-rule",
+   "hook": "one-percent-rule",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-11-11",
    "time": "18:00",
    "id": "stats-dropping-explained",
    "hook": "stats-screen-pov",
@@ -186,20 +245,6 @@
    ]
   },
   {
-   "date": "2026-11-10",
-   "time": "21:30",
-   "id": "what-rich-really-is",
-   "hook": "dream-life-rich",
-   "platforms": [
-    "tiktok"
-   ],
-   "photos": [
-    "faith-bibles-church-01.jpg",
-    "faith-saved-by-god-couple-01.jpg",
-    "family-mountains-behind-01.jpg"
-   ]
-  },
-  {
    "date": "2026-11-12",
    "time": "08:00",
    "id": "reset-before-2027",
@@ -219,14 +264,13 @@
   },
   {
    "date": "2026-11-12",
-   "time": "12:00",
-   "id": "man-family-brags-about",
-   "hook": "seven-stats-countdown",
+   "time": "09:00",
+   "id": "draft-read-20-pages",
+   "hook": "read-20-pages",
    "platforms": [
-    "tiktok",
-    "ig-story",
-    "fb-story"
-   ]
+    "tiktok-draft"
+   ],
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-12",
@@ -241,34 +285,25 @@
    ]
   },
   {
-   "date": "2026-11-11",
-   "time": "09:00",
-   "id": "draft-life-is-a-game",
-   "hook": "life-is-a-game",
+   "date": "2026-11-12",
+   "time": "12:00",
+   "id": "man-family-brags-about",
+   "hook": "seven-stats-countdown",
    "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-semdemora-01"
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-11-12",
    "time": "13:00",
-   "id": "draft-quests-waiting",
-   "hook": "quests-waiting",
+   "id": "draft-sneak-peek",
+   "hook": "app-sneak-peek",
    "platforms": [
     "tiktok-draft"
    ],
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-11-11",
-   "time": "17:00",
-   "id": "draft-one-percent-rule",
-   "hook": "one-percent-rule",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-12",
@@ -301,6 +336,16 @@
   },
   {
    "date": "2026-11-12",
+   "time": "17:00",
+   "id": "draft-plan-tomorrow",
+   "hook": "plan-tomorrow",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-11-12",
    "time": "18:00",
    "id": "seven-mondays-left",
    "hook": "start-monday-lie",
@@ -325,51 +370,6 @@
    ]
   },
   {
-   "date": "2026-11-12",
-   "time": "09:00",
-   "id": "draft-read-20-pages",
-   "hook": "read-20-pages",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-12",
-   "time": "13:00",
-   "id": "draft-sneak-peek",
-   "hook": "app-sneak-peek",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-12",
-   "time": "17:00",
-   "id": "draft-plan-tomorrow",
-   "hook": "plan-tomorrow",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-11",
-   "time": "11:22",
-   "id": "system-level-1-blocky",
-   "hook": "nahum-video",
-   "platforms": [
-    "tiktok",
-    "instagram-reel",
-    "facebook-reel",
-    "youtube",
-    "ig-story",
-    "fb-story"
-   ],
-   "note": "Nahum's own video, posted on request"
-  },
-  {
    "date": "2026-11-13",
    "time": "08:00",
    "id": "quiet-time-table",
@@ -383,6 +383,17 @@
    "photos": [
     "faith-bible-table-pov-01.jpg"
    ]
+  },
+  {
+   "date": "2026-11-13",
+   "time": "09:00",
+   "id": "draft-no-zero-days",
+   "hook": "never-zero-days",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-semdemora-01",
+   "manual": true
   },
   {
    "date": "2026-11-13",
@@ -413,6 +424,17 @@
   },
   {
    "date": "2026-11-13",
+   "time": "13:00",
+   "id": "draft-quest-complete",
+   "hook": "quest-complete-feeling",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01",
+   "manual": true
+  },
+  {
+   "date": "2026-11-13",
    "time": "14:00",
    "id": "stop-side-quests",
    "hook": "side-quests",
@@ -435,6 +457,17 @@
     "ig-story",
     "fb-story"
    ],
+   "manual": true
+  },
+  {
+   "date": "2026-11-13",
+   "time": "17:00",
+   "id": "draft-boss-fight",
+   "hook": "boss-fight",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01",
    "manual": true
   },
   {
@@ -464,39 +497,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-13",
-   "time": "09:00",
-   "id": "draft-no-zero-days",
-   "hook": "never-zero-days",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-semdemora-01",
-   "manual": true
-  },
-  {
-   "date": "2026-11-13",
-   "time": "13:00",
-   "id": "draft-quest-complete",
-   "hook": "quest-complete-feeling",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01",
-   "manual": true
-  },
-  {
-   "date": "2026-11-13",
-   "time": "17:00",
-   "id": "draft-boss-fight",
-   "hook": "boss-fight",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01",
-   "manual": true
-  },
-  {
    "date": "2026-11-14",
    "time": "08:00",
    "id": "stop-comparing-level-3",
@@ -508,6 +508,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-14",
+   "time": "09:00",
+   "id": "draft-discipline-streak",
+   "hook": "discipline-vs-motivation",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-14",
@@ -539,6 +551,18 @@
   },
   {
    "date": "2026-11-14",
+   "time": "13:00",
+   "id": "draft-how-leveling-works",
+   "hook": "level-system",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-14",
    "time": "14:00",
    "id": "day-one-or-one-day",
    "hook": "streak-day-1",
@@ -564,6 +588,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-14",
+   "time": "17:00",
+   "id": "draft-sunday-reset",
+   "hook": "weekend-reset",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-14",
@@ -595,42 +631,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-14",
-   "time": "09:00",
-   "id": "draft-discipline-streak",
-   "hook": "discipline-vs-motivation",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-14",
-   "time": "13:00",
-   "id": "draft-how-leveling-works",
-   "hook": "level-system",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-14",
-   "time": "17:00",
-   "id": "draft-sunday-reset",
-   "hook": "weekend-reset",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-15",
    "time": "08:00",
    "id": "church-doesnt-teach",
@@ -642,6 +642,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-15",
+   "time": "09:00",
+   "id": "draft-2-minute-rule",
+   "hook": "2-minute-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-15",
@@ -674,6 +686,18 @@
   },
   {
    "date": "2026-11-15",
+   "time": "13:00",
+   "id": "draft-small-wins-xp",
+   "hook": "xp-small-wins",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-15",
    "time": "14:00",
    "id": "why-im-building-the-system",
    "hook": "why-i-built-it",
@@ -699,6 +723,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-15",
+   "time": "17:00",
+   "id": "draft-one-thing-today",
+   "hook": "1-thing-today",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-15",
@@ -729,42 +765,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-15",
-   "time": "09:00",
-   "id": "draft-2-minute-rule",
-   "hook": "2-minute-rule",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-15",
-   "time": "13:00",
-   "id": "draft-small-wins-xp",
-   "hook": "xp-small-wins",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-15",
-   "time": "17:00",
-   "id": "draft-one-thing-today",
-   "hook": "1-thing-today",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-16",
    "time": "08:00",
    "id": "monday-phone-first",
@@ -777,6 +777,18 @@
    ],
    "manual": true,
    "remixOf": "phone-before-bible"
+  },
+  {
+   "date": "2026-11-16",
+   "time": "09:00",
+   "id": "draft-one-real-conversation",
+   "hook": "one-conversation",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-16",
@@ -808,6 +820,18 @@
   },
   {
    "date": "2026-11-16",
+   "time": "13:00",
+   "id": "draft-building-in-public",
+   "hook": "building-in-public",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-16",
    "time": "14:00",
    "id": "protect-your-mind",
    "hook": "mind-stat",
@@ -833,6 +857,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-16",
+   "time": "17:00",
+   "id": "draft-stack-your-habits",
+   "hook": "habit-stack",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-16",
@@ -863,42 +899,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-16",
-   "time": "09:00",
-   "id": "draft-one-real-conversation",
-   "hook": "one-conversation",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "13:00",
-   "id": "draft-building-in-public",
-   "hook": "building-in-public",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "17:00",
-   "id": "draft-stack-your-habits",
-   "hook": "habit-stack",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-17",
    "time": "08:00",
    "id": "walk-fixes-three",
@@ -910,6 +910,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-17",
+   "time": "09:00",
+   "id": "draft-hard-things-daily",
+   "hook": "cold-shower",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-17",
@@ -941,6 +953,18 @@
   },
   {
    "date": "2026-11-17",
+   "time": "13:00",
+   "id": "draft-habits-scoreboard",
+   "hook": "app-sneak-peek",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-17",
    "time": "14:00",
    "id": "5am-alarm-lie",
    "hook": "5am-vs-reality",
@@ -966,6 +990,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-17",
+   "time": "17:00",
+   "id": "draft-body-keeps-score",
+   "hook": "body-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-17",
@@ -997,42 +1033,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-17",
-   "time": "09:00",
-   "id": "draft-hard-things-daily",
-   "hook": "cold-shower",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "13:00",
-   "id": "draft-habits-scoreboard",
-   "hook": "app-sneak-peek",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "17:00",
-   "id": "draft-body-keeps-score",
-   "hook": "body-stat",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-18",
    "time": "08:00",
    "id": "fast-from-one-thing",
@@ -1044,6 +1044,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-18",
+   "time": "09:00",
+   "id": "draft-signs-leveling-up",
+   "hook": "signs-leveling-up",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-18",
@@ -1075,6 +1087,18 @@
   },
   {
    "date": "2026-11-18",
+   "time": "13:00",
+   "id": "draft-your-stats-screen",
+   "hook": "stats-screen-pov",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-18",
    "time": "14:00",
    "id": "3-quests-not-20-tasks",
    "hook": "todo-xp",
@@ -1100,6 +1124,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-18",
+   "time": "17:00",
+   "id": "draft-life-rpg",
+   "hook": "life-rpg",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-18",
@@ -1131,42 +1167,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-18",
-   "time": "09:00",
-   "id": "draft-signs-leveling-up",
-   "hook": "signs-leveling-up",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-18",
-   "time": "13:00",
-   "id": "draft-your-stats-screen",
-   "hook": "stats-screen-pov",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-18",
-   "time": "17:00",
-   "id": "draft-life-rpg",
-   "hook": "life-rpg",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-19",
    "time": "08:00",
    "id": "verses-before-you-quit",
@@ -1178,6 +1178,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-19",
+   "time": "09:00",
+   "id": "draft-nobody-claps",
+   "hook": "level-up-silent",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-19",
@@ -1209,6 +1221,18 @@
   },
   {
    "date": "2026-11-19",
+   "time": "13:00",
+   "id": "draft-winter-arc-starts",
+   "hook": "winter-arc-quests",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-19",
    "time": "14:00",
    "id": "same-person-scare",
    "hook": "same-person-last-year",
@@ -1234,6 +1258,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-19",
+   "time": "17:00",
+   "id": "draft-proverbs-lazy-man",
+   "hook": "proverbs-sluggard",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-19",
@@ -1265,42 +1301,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-19",
-   "time": "09:00",
-   "id": "draft-nobody-claps",
-   "hook": "level-up-silent",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-19",
-   "time": "13:00",
-   "id": "draft-winter-arc-starts",
-   "hook": "winter-arc-quests",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-19",
-   "time": "17:00",
-   "id": "draft-proverbs-lazy-man",
-   "hook": "proverbs-sluggard",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-20",
    "time": "08:00",
    "id": "christian-woman-routine-real",
@@ -1312,6 +1312,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-20",
+   "time": "09:00",
+   "id": "draft-level-3-vs-50",
+   "hook": "comparison-trap",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-20",
@@ -1344,6 +1356,18 @@
   },
   {
    "date": "2026-11-20",
+   "time": "13:00",
+   "id": "draft-weekend-decides-monday",
+   "hook": "weekend-reset",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-20",
    "time": "14:00",
    "id": "before-january-crowd-gym",
    "hook": "before-january-crowd",
@@ -1369,6 +1393,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-20",
+   "time": "17:00",
+   "id": "draft-boss-fight",
+   "hook": "boss-fight",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-20",
@@ -1399,42 +1435,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-20",
-   "time": "09:00",
-   "id": "draft-level-3-vs-50",
-   "hook": "comparison-trap",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "13:00",
-   "id": "draft-weekend-decides-monday",
-   "hook": "weekend-reset",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "17:00",
-   "id": "draft-boss-fight",
-   "hook": "boss-fight",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-21",
    "time": "08:00",
    "id": "focus-dropping-dopamine",
@@ -1446,6 +1446,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-21",
+   "time": "09:00",
+   "id": "draft-stop-waiting-motivation",
+   "hook": "discipline-vs-motivation",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-build-01"
   },
   {
    "date": "2026-11-21",
@@ -1477,6 +1489,18 @@
   },
   {
    "date": "2026-11-21",
+   "time": "13:00",
+   "id": "draft-small-wins-xp",
+   "hook": "xp-small-wins",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-21",
    "time": "14:00",
    "id": "show-up-anyway",
    "hook": "gym-not-feeling-it",
@@ -1502,6 +1526,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-21",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-21",
@@ -1532,42 +1568,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-21",
-   "time": "09:00",
-   "id": "draft-stop-waiting-motivation",
-   "hook": "discipline-vs-motivation",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-11-21",
-   "time": "13:00",
-   "id": "draft-small-wins-xp",
-   "hook": "xp-small-wins",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-21",
-   "time": "17:00",
-   "id": "draft-day-1-or-one-day",
-   "hook": "streak-day-1",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-22",
    "time": "08:00",
    "id": "sermon-forgotten-by-tuesday",
@@ -1579,6 +1579,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-22",
+   "time": "09:00",
+   "id": "draft-two-minute-start",
+   "hook": "2-minute-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-22",
@@ -1611,6 +1623,18 @@
   },
   {
    "date": "2026-11-22",
+   "time": "13:00",
+   "id": "draft-clear-every-quest",
+   "hook": "quest-complete-feeling",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
+  },
+  {
+   "date": "2026-11-22",
    "time": "14:00",
    "id": "life-has-stats-nobody-tracking",
    "hook": "why-i-built-it",
@@ -1636,6 +1660,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-22",
+   "time": "17:00",
+   "id": "draft-leveling-up-looks-boring",
+   "hook": "level-system",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-22",
@@ -1666,42 +1702,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-22",
-   "time": "09:00",
-   "id": "draft-two-minute-start",
-   "hook": "2-minute-rule",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "13:00",
-   "id": "draft-clear-every-quest",
-   "hook": "quest-complete-feeling",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "17:00",
-   "id": "draft-leveling-up-looks-boring",
-   "hook": "level-system",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-23",
    "time": "08:00",
    "id": "monday-dont-say-next-monday",
@@ -1713,6 +1713,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-23",
+   "time": "09:00",
+   "id": "draft-one-thing-today",
+   "hook": "1-thing-today",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-23",
@@ -1745,6 +1757,18 @@
   },
   {
    "date": "2026-11-23",
+   "time": "13:00",
+   "id": "draft-todo-list-gives-xp",
+   "hook": "todo-xp",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-23",
    "time": "14:00",
    "id": "protect-your-mind-stat",
    "hook": "mind-stat",
@@ -1770,6 +1794,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-23",
+   "time": "17:00",
+   "id": "draft-never-miss-twice",
+   "hook": "never-miss-twice",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-23",
@@ -1800,42 +1836,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-23",
-   "time": "09:00",
-   "id": "draft-one-thing-today",
-   "hook": "1-thing-today",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "13:00",
-   "id": "draft-todo-list-gives-xp",
-   "hook": "todo-xp",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "17:00",
-   "id": "draft-never-miss-twice",
-   "hook": "never-miss-twice",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-24",
    "time": "08:00",
    "id": "faith-stat-dropping",
@@ -1847,6 +1847,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-24",
+   "time": "09:00",
+   "id": "draft-black-friday-limit",
+   "hook": "budget-quest",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-24",
@@ -1879,6 +1891,18 @@
   },
   {
    "date": "2026-11-24",
+   "time": "13:00",
+   "id": "draft-level-up-in-silence",
+   "hook": "level-up-quietly",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-24",
    "time": "14:00",
    "id": "body-stat-sitting-still",
    "hook": "body-stat",
@@ -1904,6 +1928,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-24",
+   "time": "17:00",
+   "id": "draft-what-level-are-you",
+   "hook": "rank-check",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-build-01"
   },
   {
    "date": "2026-11-24",
@@ -1934,42 +1970,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-24",
-   "time": "09:00",
-   "id": "draft-black-friday-limit",
-   "hook": "budget-quest",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "13:00",
-   "id": "draft-level-up-in-silence",
-   "hook": "level-up-quietly",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "17:00",
-   "id": "draft-what-level-are-you",
-   "hook": "rank-check",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-build-01"
-  },
-  {
    "date": "2026-11-25",
    "time": "08:00",
    "id": "finish-the-gospels-36-days",
@@ -1981,6 +1981,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-25",
+   "time": "09:00",
+   "id": "draft-no-zero-days-thanksgiving",
+   "hook": "never-zero-days",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
   },
   {
    "date": "2026-11-25",
@@ -2010,6 +2022,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-25",
+   "time": "13:00",
+   "id": "draft-life-became-an-rpg",
+   "hook": "life-rpg",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-25",
@@ -2046,6 +2070,18 @@
     "wealth-plane-laptop-01.jpg",
     "wealth-snow-drive-pov-01.jpg"
    ]
+  },
+  {
+   "date": "2026-11-25",
+   "time": "17:00",
+   "id": "draft-discipline-will-show-up",
+   "hook": "discipline-vs-motivation",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-25",
@@ -2086,42 +2122,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-25",
-   "time": "09:00",
-   "id": "draft-no-zero-days-thanksgiving",
-   "hook": "never-zero-days",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "13:00",
-   "id": "draft-life-became-an-rpg",
-   "hook": "life-rpg",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "17:00",
-   "id": "draft-discipline-will-show-up",
-   "hook": "discipline-vs-motivation",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-26",
    "time": "08:00",
    "id": "thanksgiving-morning-before-the-house-wakes",
@@ -2133,6 +2133,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-26",
+   "time": "09:00",
+   "id": "draft-walk-after-the-meal",
+   "hook": "walk-daily",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-26",
@@ -2162,6 +2174,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-26",
+   "time": "13:00",
+   "id": "draft-inside-the-system",
+   "hook": "app-sneak-peek",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-26",
@@ -2199,6 +2223,18 @@
   },
   {
    "date": "2026-11-26",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-26",
    "time": "18:00",
    "id": "winter-starts-in-25-days",
    "hook": "rebuild-this-winter",
@@ -2226,42 +2262,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-26",
-   "time": "09:00",
-   "id": "draft-walk-after-the-meal",
-   "hook": "walk-daily",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "13:00",
-   "id": "draft-inside-the-system",
-   "hook": "app-sneak-peek",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "17:00",
-   "id": "draft-day-1-or-one-day",
-   "hook": "streak-day-1",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-27",
    "time": "08:00",
    "id": "stop-feeding-every-craving",
@@ -2273,6 +2273,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-27",
+   "time": "09:00",
+   "id": "draft-scrolling-deals",
+   "hook": "scroll-stop",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-27",
@@ -2302,6 +2314,18 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-11-27",
+   "time": "13:00",
+   "id": "draft-life-became-an-rpg",
+   "hook": "life-rpg",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-build-01"
   },
   {
    "date": "2026-11-27",
@@ -2340,6 +2364,18 @@
   },
   {
    "date": "2026-11-27",
+   "time": "17:00",
+   "id": "draft-never-miss-twice",
+   "hook": "never-miss-twice",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-27",
    "time": "18:00",
    "id": "same-person-34-days-left",
    "hook": "same-person-last-year",
@@ -2367,42 +2403,6 @@
    "manual": true
   },
   {
-   "date": "2026-11-27",
-   "time": "09:00",
-   "id": "draft-scrolling-deals",
-   "hook": "scroll-stop",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "13:00",
-   "id": "draft-life-became-an-rpg",
-   "hook": "life-rpg",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:00",
-   "id": "draft-never-miss-twice",
-   "hook": "never-miss-twice",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-28",
    "time": "08:00",
    "id": "before-9am-saturday",
@@ -2414,6 +2414,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "time": "09:00",
+   "id": "draft-still-in-bed-saturday",
+   "hook": "proverbs-sluggard",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-28",
@@ -2442,6 +2454,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "time": "13:00",
+   "id": "draft-habits-finally-have-stats",
+   "hook": "stats-screen-pov",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-28",
@@ -2476,6 +2500,18 @@
   },
   {
    "date": "2026-11-28",
+   "time": "17:00",
+   "id": "draft-saturday-quest-list",
+   "hook": "todo-xp",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-11-28",
    "time": "18:00",
    "id": "beat-the-january-crowd",
    "hook": "before-january-crowd",
@@ -2503,42 +2539,6 @@
    ]
   },
   {
-   "date": "2026-11-28",
-   "time": "09:00",
-   "id": "draft-still-in-bed-saturday",
-   "hook": "proverbs-sluggard",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-bipolar-01"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "13:00",
-   "id": "draft-habits-finally-have-stats",
-   "hook": "stats-screen-pov",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:00",
-   "id": "draft-saturday-quest-list",
-   "hook": "todo-xp",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "manual": true,
-   "sound": "hype-semdemora-01"
-  },
-  {
    "date": "2026-11-29",
    "time": "08:00",
    "id": "your-week-is-decided-today",
@@ -2550,6 +2550,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "time": "09:00",
+   "id": "draft-want-to-quit-read-this",
+   "hook": "verses-discipline",
+   "type": "explainer",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-29",
@@ -2578,6 +2590,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "time": "13:00",
+   "id": "draft-building-the-system",
+   "hook": "building-in-public",
+   "type": "montage",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
   },
   {
    "date": "2026-11-29",
@@ -2612,6 +2636,18 @@
   },
   {
    "date": "2026-11-29",
+   "time": "17:00",
+   "id": "draft-sunday-counts-too",
+   "hook": "never-zero-days",
+   "type": "video",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
+  },
+  {
+   "date": "2026-11-29",
    "time": "18:00",
    "id": "only-5-mondays-left",
    "hook": "mondays-left",
@@ -2639,42 +2675,6 @@
    ]
   },
   {
-   "date": "2026-11-29",
-   "time": "09:00",
-   "id": "draft-want-to-quit-read-this",
-   "hook": "verses-discipline",
-   "type": "explainer",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "13:00",
-   "id": "draft-building-the-system",
-   "hook": "building-in-public",
-   "type": "montage",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:00",
-   "id": "draft-sunday-counts-too",
-   "hook": "never-zero-days",
-   "type": "video",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-11-30",
    "time": "08:00",
    "id": "november-ends-tonight",
@@ -2686,6 +2686,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:00",
+   "id": "draft-nobody-claps-day-1",
+   "hook": "level-up-silent",
+   "type": "explainer",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-11-30",
@@ -2718,6 +2730,18 @@
   },
   {
    "date": "2026-11-30",
+   "time": "13:00",
+   "id": "draft-inside-the-system",
+   "hook": "app-sneak-peek",
+   "type": "montage",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-11-30",
    "time": "14:00",
    "id": "stop-waiting-for-january",
    "hook": "new-year-before-new-year",
@@ -2743,6 +2767,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "manual": true,
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-11-30",
@@ -2773,42 +2809,6 @@
    ]
   },
   {
-   "date": "2026-11-30",
-   "time": "09:00",
-   "id": "draft-nobody-claps-day-1",
-   "hook": "level-up-silent",
-   "type": "explainer",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "13:00",
-   "id": "draft-inside-the-system",
-   "hook": "app-sneak-peek",
-   "type": "montage",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:00",
-   "id": "draft-day-1-or-one-day",
-   "hook": "streak-day-1",
-   "type": "video",
-   "manual": true,
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-12-01",
    "time": "08:00",
    "id": "december-starts-now",
@@ -2819,6 +2819,17 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:00",
+   "id": "draft-faithful-in-least",
+   "hook": "level-system",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-12-01",
@@ -2849,6 +2860,17 @@
   },
   {
    "date": "2026-12-01",
+   "time": "13:00",
+   "id": "draft-your-stats-screen",
+   "hook": "stats-screen-pov",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-semdemora-01"
+  },
+  {
+   "date": "2026-12-01",
    "time": "14:00",
    "id": "habits-into-stats",
    "hook": "why-i-built-it",
@@ -2872,6 +2894,17 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:00",
+   "id": "draft-30-days-no-excuses",
+   "hook": "30-days",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-12-01",
@@ -2900,39 +2933,6 @@
    ]
   },
   {
-   "date": "2026-12-01",
-   "time": "09:00",
-   "id": "draft-faithful-in-least",
-   "hook": "level-system",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:00",
-   "id": "draft-your-stats-screen",
-   "hook": "stats-screen-pov",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-semdemora-01"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:00",
-   "id": "draft-30-days-no-excuses",
-   "hook": "30-days",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-12-02",
    "time": "08:00",
    "id": "2-minute-start",
@@ -2943,6 +2943,17 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:00",
+   "id": "draft-small-wins-stack",
+   "hook": "xp-small-wins",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-shizuku-01"
   },
   {
    "date": "2026-12-02",
@@ -2973,6 +2984,17 @@
   },
   {
    "date": "2026-12-02",
+   "time": "13:00",
+   "id": "draft-life-is-an-rpg",
+   "hook": "life-rpg",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "calm-build-01"
+  },
+  {
+   "date": "2026-12-02",
    "time": "14:00",
    "id": "boss-fight-first",
    "hook": "boss-fight",
@@ -2996,6 +3018,17 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "time": "17:00",
+   "id": "draft-stop-comparing",
+   "hook": "comparison-trap",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "sound": "hype-bipolar-01"
   },
   {
    "date": "2026-12-02",
@@ -3024,39 +3057,6 @@
    ]
   },
   {
-   "date": "2026-12-02",
-   "time": "09:00",
-   "id": "draft-small-wins-stack",
-   "hook": "xp-small-wins",
-   "type": "explainer",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-shizuku-01"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "13:00",
-   "id": "draft-life-is-an-rpg",
-   "hook": "life-rpg",
-   "type": "montage",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "calm-build-01"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:00",
-   "id": "draft-stop-comparing",
-   "hook": "comparison-trap",
-   "type": "video",
-   "platforms": [
-    "tiktok-draft"
-   ],
-   "sound": "hype-bipolar-01"
-  },
-  {
    "date": "2026-12-03",
    "time": "08:00",
    "id": "stack-your-habits",
@@ -3067,6 +3067,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:00",
+   "id": "draft-cleared-every-quest",
+   "hook": "quest-complete-feeling",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "The Feeling – Steve Lacy"
   },
   {
    "date": "2026-12-03",
@@ -3097,6 +3109,18 @@
   },
   {
    "date": "2026-12-03",
+   "time": "13:00",
+   "id": "draft-how-you-treat-people",
+   "hook": "heart-stat",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
+  },
+  {
+   "date": "2026-12-03",
    "time": "14:00",
    "id": "one-thing-dont-break-streak",
    "hook": "1-thing-today",
@@ -3121,6 +3145,18 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:00",
+   "id": "draft-faith-powers-all",
+   "hook": "faith-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Stolen From Each Other – Nova Charisma"
   },
   {
    "date": "2026-12-03",
@@ -3150,22 +3186,62 @@
    ]
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
+   "time": "08:00",
+   "id": "money-leaking-27-days",
+   "hook": "track-every-dollar",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "time": "09:00",
-   "id": "draft-cleared-every-quest",
-   "hook": "quest-complete-feeling",
+   "id": "draft-weakest-stat",
+   "hook": "weak-stat",
    "type": "montage",
    "platforms": [
     "tiktok-draft"
    ],
    "audio": "sfx",
-   "tiktokSound": "The Feeling – Steve Lacy"
+   "tiktokSound": "Last Christmas – Wham!"
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
+   "time": "10:00",
+   "id": "27-days-pick-one-stat",
+   "hook": "5-stats-2027",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "\"Go, Go, Go\" (the trending lip-sync audio)",
+   "remixOf": "5-stats-2027"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:00",
+   "id": "christian-woman-routine-real",
+   "hook": "christian-woman-routine",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "time": "13:00",
-   "id": "draft-how-you-treat-people",
-   "hook": "heart-stat",
+   "id": "draft-finish-the-bible",
+   "hook": "bible-plan",
    "type": "explainer",
    "platforms": [
     "tiktok-draft"
@@ -3174,16 +3250,70 @@
    "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
+   "time": "14:00",
+   "id": "life-has-stats-building",
+   "hook": "building-in-public",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "You Spin Me Round (Like a Record) (sped-up version)"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:00",
+   "id": "hard-things-daily",
+   "hook": "cold-shower",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "time": "17:00",
-   "id": "draft-faith-powers-all",
-   "hook": "faith-stat",
+   "id": "draft-friday-discipline",
+   "hook": "discipline-vs-motivation",
    "type": "video",
    "platforms": [
     "tiktok-draft"
    ],
    "audio": "sfx",
-   "tiktokSound": "Stolen From Each Other – Nova Charisma"
+   "tiktokSound": "Everybody Was Kung Fu Fighting (water bottle stacking challenge audio)"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:00",
+   "id": "27-days-to-2027-goals",
+   "hook": "2027-goals",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "id": "level-up-quietly-27-days",
+   "hook": "level-up-quietly",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
   }
  ]
 }
