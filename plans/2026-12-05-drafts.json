@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-05",
+ "posts": [
+  {
+   "id": "draft-todo-list-xp",
+   "hookId": "todo-xp",
+   "time": "09:00",
+   "type": "montage",
+   "hook": "YOUR TO-DO LIST<br>SHOULD BE<br><b>GIVING YOU XP.</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Every task <b>= XP.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% <b>a day.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Keep the <b>streak.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Level <b>up.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-go-to-the-ant",
+   "hookId": "proverbs-sluggard",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "PROVERBS HAS A WORD <i>FOR THE LAZY.</i>", "show": "none", "dur": 1.9},
+    {"cap": "\"GO TO THE ANT, THOU SLUGGARD…\" <b>PROV 6:6</b>", "show": "none", "dur": 2.3},
+    {"cap": "NO BOSS. NO COACH. <b>SHE STILL WORKS.</b>", "show": "crowd", "glow": false, "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "\"A LITTLE SLEEP, A LITTLE SLUMBER…\" <i>PROV 6:10</i>", "show": "none", "dur": 2.2},
+    {"cap": "IT'S NEVER ONE BIG FALL. <i>IT'S A LITTLE, DAILY.</i>", "show": "calendar", "months": ["OCT", "NOV", "DEC"], "dur": 2.1},
+    {"cap": "THE FIX: <b>ONE DILIGENT HOUR.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [7, 8, 7, 9, 6], "dur": 2.0},
+    {"cap": "\"THE SOUL OF THE DILIGENT SHALL BE MADE FAT\" <b>PROV 13:4</b>", "show": "none", "dur": 2.3},
+    {"cap": "BE <b>THE ANT</b> TODAY.", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "Jingle Bell Rock (Brazilian funk remix, \"Jingle Bell Rock Brazil\" audio)"
+  },
+  {
+   "id": "draft-reset-before-monday",
+   "hookId": "weekend-reset",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "STOP STARTING MONDAY<br>WITH A<br><b>MESSY WEEK.</b>",
+   "scenes": [0, 2, 3, 4, 5],
+   "tiktokSound": "Mistletoe – Justin Bieber"
+  }
+ ]
+}

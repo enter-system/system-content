@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-05",
+ "note": "Nightly run (Thu Dec 3 night, ET). Dec 4 already fully scheduled on Metricool, so this is Saturday Dec 5 (26 days left in 2026). Auto-posting on Metricool; TikTok videos go as drafts (Dec 2 sounds rule). No inbox photos and no library photo is 14+ days old (reuse opens Dec 8), so 4 navy slideshows and no mood montage. Metricool analytics back: Dec 1-2 rows. Remix is 2-minute-rule (246 views, 11 likes, best like rate this week) at 10:00. Last app post was Dec 4, so none today.",
+ "posts": [
+  {
+   "id": "reset-before-2027-saturday",
+   "hookId": "reset-life-essay",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS SATURDAY MORNING", "kick": "IDENTITY", "title": "RESET YOUR LIFE <b>BEFORE 2027</b>", "sub": "5 quests. One Saturday →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "26", "title": "DAYS LEFT<br>IN 2026", "sub": "Including 4 Saturdays."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "WAITING FOR JANUARY 1", "text": "You give December away to \"later.\"", "sub": "Then start 2027 already behind."},
+    {"kind": "point", "num": "QUEST 01 / 05", "kick": "CLEAR ONE SPACE", "text": "Clean your room or your desk first.", "sub": "Order outside, order inside."},
+    {"kind": "point", "num": "QUEST 02 / 05", "kick": "EMPTY YOUR HEAD", "text": "Write down everything you've been avoiding.", "sub": "One page. Every loose end."},
+    {"kind": "point", "num": "QUEST 03 / 05", "kick": "PICK 3, DROP THE REST", "text": "Circle three that matter before 2027.", "sub": "Cross out the rest. For now."},
+    {"kind": "point", "num": "QUEST 04 / 05", "kick": "SET ONE DAILY QUEST", "text": "One small habit for each circled item.", "sub": "Small enough to do tired."},
+    {"kind": "point", "num": "QUEST 05 / 05", "kick": "PRAY OVER IT", "text": "Give the plan to God before Sunday.", "sub": "Then show up Monday."},
+    {"kind": "point", "tone": "gold", "num": "ISAIAH 43:19", "kick": "SCRIPTURE", "text": "“Behold, I will do a new thing; now it shall spring forth…”", "sub": "New starts don't need January."},
+    {"kind": "cta", "title": "RESET TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns your reset into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · DO IT THIS MORNING"}
+   ]
+  },
+  {
+   "id": "too-tired-2-minutes",
+   "hookId": "2-minute-rule",
+   "remixOf": "2-minute-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "TOO TIRED TO START? <i>READ THIS.</i>", "show": "none", "dur": 1.8},
+    {"cap": "YOU SKIP THE HABIT <i>BECAUSE IT FEELS BIG.</i>", "show": "none", "dur": 2.0},
+    {"cap": "SO YOU DO <i>ZERO.</i>", "show": "big", "big": "0", "small": "MINUTES TODAY", "dur": 1.7},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "26 DAYS OF ZERO <i>IS STILL ZERO.</i>", "show": "big", "big": "26", "small": "DAYS LEFT", "dur": 2.0},
+    {"cap": "THE FIX: <b>DO 2 MINUTES.</b>", "show": "big", "big": "2:00", "small": "THAT'S ALL", "dur": 1.8},
+    {"cap": "2 PUSH-UPS. 2 PAGES. <b>2 MINUTES OF PRAYER.</b>", "show": "none", "dur": 2.2},
+    {"cap": "SHOWING UP <b>IS THE HABIT.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [8, 9, 8, 6, 7], "dur": 2.0},
+    {"cap": "\"DESPISE NOT THE DAY OF SMALL THINGS\" <b>ZECH 4:10</b>", "show": "none", "dur": 2.2},
+    {"cap": "START <b>2 MINUTES TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "saturday-like-the-man",
+   "hookId": "saturday-7-stats",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "HEART STAT", "title": "STOP WASTING <b>YOUR SATURDAYS</b>", "sub": "Spend it like this instead →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SLEEP, SCROLL, REPEAT", "text": "Noon wake-up. Five hours on a screen.", "sub": "Then Sunday night regret."},
+    {"kind": "point", "num": "01 / 05", "kick": "FAITH FIRST", "text": "Start with the Word before the weekend starts.", "sub": "Ten quiet minutes."},
+    {"kind": "point", "num": "02 / 05", "kick": "MOVE OUTSIDE", "text": "A long walk, a run, or a game.", "sub": "Sunlight counts as training."},
+    {"kind": "point", "num": "03 / 05", "kick": "FIX ONE THING", "text": "That leaky faucet. That messy closet.", "sub": "Done beats perfect."},
+    {"kind": "point", "num": "04 / 05", "kick": "BE PRESENT", "text": "Phone away at the table.", "sub": "Your people notice."},
+    {"kind": "point", "num": "05 / 05", "kick": "PREP FOR SUNDAY", "text": "Clothes out. Church plan set.", "sub": "Arrive rested, not rushed."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 118:24", "kick": "SCRIPTURE", "text": "“This is the day which the LORD hath made…”", "sub": "Saturdays count too."},
+    {"kind": "cta", "title": "PICK ONE.<br><b>START TODAY.</b>", "text": "The System turns your weekend into quests and XP. <b>Coming soon.</b>", "sub": "SAVE THIS · SEND IT TO HIM"}
+   ]
+  },
+  {
+   "id": "missed-once-never-twice",
+   "hookId": "never-miss-twice",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "MISSED A DAY?<br>FINE.<br><b>NEVER MISS TWICE.</b>",
+   "scenes": [0, 3, 2, 5],
+   "tiktokSound": "original sound (\"Huss Huss Huss\") – Zay"
+  },
+  {
+   "id": "sleep-dragging-every-stat",
+   "hookId": "sleep-stat",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE TONIGHT", "kick": "STRENGTH STAT", "title": "YOUR SLEEP IS DRAGGING <b>EVERY STAT DOWN</b>", "sub": "Fix it tonight →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "1 AM SCROLLING", "text": "Tired mind. Short temper. Skipped prayer.", "sub": "Every stat pays for it."},
+    {"kind": "point", "num": "01 / 05", "kick": "SAME BEDTIME", "text": "Pick one bedtime. Keep it weekends too.", "sub": "Yes, Saturday."},
+    {"kind": "point", "num": "02 / 05", "kick": "PHONE OUT OF REACH", "text": "Charge it across the room.", "sub": "Buy a $10 alarm clock."},
+    {"kind": "point", "num": "03 / 05", "kick": "NO CAFFEINE LATE", "text": "Last coffee before 2 PM.", "sub": "Your night starts at lunch."},
+    {"kind": "point", "num": "04 / 05", "kick": "DARK AND COOL", "text": "Lights low an hour before bed.", "sub": "Cool room. Quiet mind."},
+    {"kind": "point", "num": "05 / 05", "kick": "END WITH PRAYER", "text": "Hand tomorrow to God. Then close your eyes.", "sub": "Stop replaying today."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 4:8", "kick": "SCRIPTURE", "text": "“I will both lay me down in peace, and sleep…”", "sub": "Rest is not laziness."},
+    {"kind": "cta", "title": "TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System tracks sleep as a stat you level up. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT TIME IS YOUR BEDTIME?"}
+   ]
+  },
+  {
+   "id": "same-person-26-days",
+   "hookId": "same-person-last-year",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "IN 26 DAYS <i>IT'S 2027.</i>", "show": "big", "big": "26", "small": "DAYS TO 2027", "dur": 2.0},
+    {"cap": "ARE YOU <i>THE SAME PERSON</i> AS LAST YEAR?", "show": "compare", "l": {"label": "LAST YEAR", "fig": true}, "r": {"label": "THIS YEAR", "fig": true}, "dur": 2.2},
+    {"cap": "SAME HABITS. <i>SAME EXCUSES.</i>", "show": "none", "dur": 1.6},
+    {"cap": "365 DAYS. <i>SAME STATS.</i>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [4, 4, 4, 4, 4], "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "NEXT YEAR <i>LOOKS THE SAME</i> TOO.", "show": "calendar", "months": ["2025", "2026", "2027"], "dur": 1.9},
+    {"cap": "UNLESS YOU <b>START TODAY.</b>", "show": "none", "dur": 1.6},
+    {"cap": "ONE QUEST A DAY. <b>26 DAYS.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [10, 8, 8, 7, 9], "dur": 2.0},
+    {"cap": "\"BE YE TRANSFORMED BY THE RENEWING OF YOUR MIND\" <b>ROM 12:2</b>", "show": "none", "dur": 2.3},
+    {"cap": "BE <b>A DIFFERENT PERSON</b> BY 2027.", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "Boom Clap – Charli xcx"
+  },
+  {
+   "id": "dopamine-reset-signs",
+   "hookId": "dopamine-reset",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "INTELLECT STAT", "title": "SIGNS YOU NEED <b>A DOPAMINE RESET</b>", "sub": "Be honest →"},
+    {"kind": "point", "tone": "alert", "num": "SIGN 01", "kick": "BORED IN 10 SECONDS", "text": "Silence feels unbearable.", "sub": "You reach for your phone without thinking."},
+    {"kind": "point", "tone": "alert", "num": "SIGN 02", "kick": "CAN'T READ A PAGE", "text": "One paragraph and your mind drifts.", "sub": "Even the Bible feels slow."},
+    {"kind": "point", "tone": "alert", "num": "SIGN 03", "kick": "SATURDAY DISAPPEARS", "text": "Hours of scrolling. Nothing to show for it.", "sub": "Sound familiar tonight?"},
+    {"kind": "point", "num": "THE FIX · 01 / 03", "kick": "PHONE IN ANOTHER ROOM", "text": "One hour tonight. No exceptions.", "sub": "Start small."},
+    {"kind": "point", "num": "THE FIX · 02 / 03", "kick": "SIT IN SILENCE", "text": "Ten minutes. No input. Just pray.", "sub": "It gets easier."},
+    {"kind": "point", "num": "THE FIX · 03 / 03", "kick": "DELETE ONE APP", "text": "The one you open without deciding to.", "sub": "For 7 days."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 46:10", "kick": "SCRIPTURE", "text": "“Be still, and know that I am God…”", "sub": "Stillness is a skill."},
+    {"kind": "cta", "title": "START TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System turns focus into a stat you can grow. <b>Coming soon.</b>", "sub": "SAVE THIS · HOW MANY SIGNS?"}
+   ]
+  }
+ ]
+}
