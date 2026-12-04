@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-03 night run (for Dec 5, Saturday)
+- Data: Metricool TikTok posts Nov 26 – Dec 3 finally returned rows, but only for the Dec 1–2 auto posts that went out (Dec 3 not in yet). Fresh numbers, much lower than the Nov 10 board: on average ~150 views a post.
+- #1 1pct-rule (Dec 1 10:00, "30 days left. Do the math"): 258 views, 6 likes. The number in line one still wins on reach.
+- #2 2-minute-rule (Dec 2 08:00, "Do the 2-minute version tomorrow"): 246 views, 11 likes. Best like rate of the week (4.5%): a tiny, doable action beats a big promise.
+- Also: prayer-list 146 views / 8 likes (faith how-to gets likes); 5-stats grade 136 / 3; side-quests 95 / 0, boss-fight 79 / 1, friend-audit 69 / 1 (the abstract gaming metaphors and circle audit lag). No shares or comments yet on any Dec post.
+- Remix pick: 2-minute-rule → 10:00 explainer "Too tired to start? Do 2 minutes" (26 days of zero is still zero). Leaning on concrete small actions in every slideshow.
+- Least-recently-used picks: reset before 2027 (08:00, 26-day countdown), Saturday done right (12:00), never miss twice (14:00 video), sleep is a stat (16:00), same person as last year in 26 days (18:00), dopamine reset signs (20:00). Drafts: to-do list XP (app screens), Proverbs 6:6 ant, weekly reset before Monday. Library photo reuse still opens Dec 8.
+- Sounds from socialpilot (Dec 1–10 list) + tokchart worldwide (Dec 2): Numbers – TEMPOREX, Huss Huss Huss – Zay, Boom Clap – Charli xcx, Coming Up Roses – Harry Styles, Jingle Bell Rock Brazil, Mistletoe – Justin Bieber. Skipped Housewife and Can I Ride (lyrics not checked as clean).
+
 ## 2026-12-02 night run (for Dec 4, Friday)
 - Data: Metricool TikTok posts Nov 25 – Dec 2 returned no rows again, though Dec 1–2 auto posts went out. All-time board unchanged.
 - #1 1pct-rule (Nov 10): 946 views, 21 likes, 1 share. A hard number in line one.

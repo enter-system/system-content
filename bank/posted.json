@@ -3314,6 +3314,136 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "08:00",
+   "id": "reset-before-2027-saturday",
+   "hook": "reset-life-essay",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "09:00",
+   "id": "draft-todo-list-xp",
+   "hook": "todo-xp",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "10:00",
+   "id": "too-tired-2-minutes",
+   "hook": "2-minute-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Numbers – TEMPOREX",
+   "remixOf": "2-minute-rule"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "12:00",
+   "id": "saturday-like-the-man",
+   "hook": "saturday-7-stats",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "13:00",
+   "id": "draft-go-to-the-ant",
+   "hook": "proverbs-sluggard",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Jingle Bell Rock (Brazilian funk remix, \"Jingle Bell Rock Brazil\" audio)"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:00",
+   "id": "missed-once-never-twice",
+   "hook": "never-miss-twice",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "original sound (\"Huss Huss Huss\") – Zay"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "16:00",
+   "id": "sleep-dragging-every-stat",
+   "hook": "sleep-stat",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:00",
+   "id": "draft-reset-before-monday",
+   "hook": "weekend-reset",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Mistletoe – Justin Bieber"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "18:00",
+   "id": "same-person-26-days",
+   "hook": "same-person-last-year",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Boom Clap – Charli xcx"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:00",
+   "id": "dopamine-reset-signs",
+   "hook": "dopamine-reset",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
   }
  ]
 }
