@@ -3444,6 +3444,136 @@
     "ig-story",
     "fb-story"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "08:00",
+   "id": "bible-before-phone-sunday",
+   "hook": "phone-before-bible",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "09:00",
+   "id": "draft-inside-the-system",
+   "hook": "app-sneak-peek",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "10:00",
+   "id": "25-days-do-the-math",
+   "hook": "1pct-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "\"Go, Go, Go\" audio (urgent lip-sync trend)",
+   "remixOf": "1pct-rule"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "12:00",
+   "id": "sunday-walk-stat",
+   "hook": "walk-daily",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "13:00",
+   "id": "draft-5am-vs-reality",
+   "hook": "5am-vs-reality",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Late-night solitude piano Chopin – Sebastian Ardent"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:00",
+   "id": "scrolling-20-minutes-quest",
+   "hook": "scroll-stop",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Everybody Was Kung Fu Fighting (water bottle challenge audio)"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "id": "boring-money-habits",
+   "hook": "stats-boring-money",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "Overthinking audio (overanalyzing lip-sync trend)"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "18:00",
+   "id": "rank-yourself-25-days",
+   "hook": "rank-check",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "audio": "sfx",
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "20:00",
+   "id": "quit-these-before-2027",
+   "hook": "quit-5-habits",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
   }
  ]
 }

@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-04 night run (for Dec 6, Sunday)
+- Data: Metricool TikTok posts Nov 27 – Dec 4 returned the same 8 rows (Nov 30 – Dec 2); Dec 3–4 posts not in yet. No shares or comments on any Dec post so far.
+- #1 1pct-rule (Dec 1, "30 days left. Do the math"): 258 views, 6 likes. A hard number in line one still wins reach.
+- #2 2-minute-rule (Dec 2, "Do the 2-minute version"): 246 views, 11 likes. Best like rate (4.5%): tiny, doable action.
+- 2-minute-rule was remixed for Dec 5, so today's remix is 1pct-rule → 10:00 explainer "25 days left. Do the math" (1.01^25 = 1.28, 0.99^25 = 0.78), new angle "nobody notices the gap until January 1".
+- Least-recently-used picks, Sunday/Advent angle: Bible before phone before church (08:00, 25-day countdown), Sunday walk (12:00), scrolling 20 minutes quest (14:00 video), boring money habits with December gift cap (16:00), rank yourself in 25 days (18:00, "comment your weakest stat"), quit 5 habits before 2027 (20:00, countdown). Drafts: app sneak peek montage, 5 AM vs reality, Day 1 or one day. Next app post due Dec 7. Library photo reuse opens Dec 8.
+- Sounds from tokchart US (Dec 3) + newengen December list: Go Go Go audio, Kung Fu Fighting (water bottle), It's Time – Mariah Carey, All I Want for Christmas Is You, Late-night solitude piano Chopin – Sebastian Ardent, Overthinking audio. Skipped Paper Moon Static (lyrics unchecked), Whatcha Say (cheating theme), Kanye audio.
+
 ## 2026-12-03 night run (for Dec 5, Saturday)
 - Data: Metricool TikTok posts Nov 26 – Dec 3 finally returned rows, but only for the Dec 1–2 auto posts that went out (Dec 3 not in yet). Fresh numbers, much lower than the Nov 10 board: on average ~150 views a post.
 - #1 1pct-rule (Dec 1 10:00, "30 days left. Do the math"): 258 views, 6 likes. The number in line one still wins on reach.
