@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-06",
+ "note": "Nightly run (Fri Dec 4 morning UTC / Thu night ET). Dec 5 already fully scheduled on Metricool, so this is Sunday Dec 6 (25 days left in 2026, 2nd Sunday of Advent). Auto-posting on Metricool; TikTok videos go as drafts (Dec 2 sounds rule). No inbox photos and no library photo is 14+ days old (reuse opens Dec 8), so 4 navy slideshows and no mood montage. Metricool analytics: still only Nov 30 - Dec 2 rows. Remix is 1pct-rule (258 views, top by reach) at 10:00. Last app post was Dec 4, so the next one is Dec 7.",
+ "posts": [
+  {
+   "id": "bible-before-phone-sunday",
+   "hookId": "phone-before-bible",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE CHURCH", "kick": "FAITH STAT", "title": "STOP GRABBING YOUR PHONE <b>BEFORE GOD</b>", "sub": "Do this tomorrow morning →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "25", "title": "DAYS LEFT<br>IN 2026", "sub": "25 mornings to change the order."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "PHONE FIRST", "text": "News, texts, feeds before one word from God.", "sub": "Your day starts distracted."},
+    {"kind": "point", "num": "01 / 04", "kick": "CHARGE IT AWAY", "text": "Phone charges in another room tonight.", "sub": "Bible on the nightstand instead."},
+    {"kind": "point", "num": "02 / 04", "kick": "ONE CHAPTER", "text": "Read one chapter before any screen.", "sub": "Start with Luke for Advent."},
+    {"kind": "point", "num": "03 / 04", "kick": "ONE LINE", "text": "Write one verse you'll carry today.", "sub": "On paper, not your notes app."},
+    {"kind": "point", "num": "04 / 04", "kick": "THEN THE PHONE", "text": "Pray first. Unlock second.", "sub": "Same phone. Different order."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 5:3", "kick": "SCRIPTURE", "text": "“My voice shalt thou hear in the morning, O LORD…”", "sub": "Mornings belong to Him first."},
+    {"kind": "cta", "title": "TOMORROW MORNING.<br><b>NOT MONDAY.</b>", "text": "The System counts every morning with God as Faith XP. <b>Coming soon.</b>", "sub": "SAVE THIS · SEND IT TO YOUR CHURCH FRIEND"}
+   ]
+  },
+  {
+   "id": "25-days-do-the-math",
+   "hookId": "1pct-rule",
+   "remixOf": "1pct-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "25 DAYS LEFT. <i>DO THE MATH.</i>", "show": "big", "big": "25", "small": "DAYS LEFT IN 2026", "dur": 1.9},
+    {"cap": "TWO PEOPLE. <i>SAME 25 DAYS.</i>", "show": "compare", "l": {"label": "1% WORSE", "fig": true}, "r": {"label": "1% BETTER", "fig": true}, "dur": 2.1},
+    {"cap": "ONE SKIPS <i>A LITTLE</i> EVERY DAY.", "show": "big", "big": "0.78", "small": "0.99 ^ 25", "dur": 2.0},
+    {"cap": "ONE SHOWS UP <b>A LITTLE</b> EVERY DAY.", "show": "big", "big": "1.28", "small": "1.01 ^ 25", "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "NOBODY NOTICES <i>FOR WEEKS.</i>", "show": "calendar", "months": ["DEC 6", "DEC 20", "JAN 1"], "dur": 2.0},
+    {"cap": "THEN JANUARY 1 <i>SHOWS THE GAP.</i>", "show": "none", "dur": 1.7},
+    {"cap": "1% TODAY: <b>ONE CHAPTER. ONE WALK. ONE PRAYER.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [8, 7, 7, 6, 7], "dur": 2.2},
+    {"cap": "\"LET US NOT BE WEARY IN WELL DOING\" <b>GAL 6:9</b>", "show": "none", "dur": 2.0},
+    {"cap": "BE THE <b>1.28</b>. START TODAY.", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "\"Go, Go, Go\" audio (urgent lip-sync trend)"
+  },
+  {
+   "id": "sunday-walk-stat",
+   "hookId": "walk-daily",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS AFTER CHURCH", "kick": "STRENGTH STAT", "title": "YOUR BODY IS <b>DROPPING EVERY DAY YOU SIT</b>", "sub": "The easiest fix there is →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "COUCH TO DESK TO BED", "text": "Stiff back. Foggy head. Restless nights.", "sub": "Sitting adds up quietly."},
+    {"kind": "point", "num": "01 / 05", "kick": "WALK AFTER LUNCH", "text": "20 minutes after Sunday lunch.", "sub": "Bring the family."},
+    {"kind": "point", "num": "02 / 05", "kick": "LEAVE THE EARBUDS", "text": "One walk a week with no input.", "sub": "Think. Pray. Notice."},
+    {"kind": "point", "num": "03 / 05", "kick": "GET SUNLIGHT", "text": "Even a cold, grey sky counts.", "sub": "Winter is no excuse."},
+    {"kind": "point", "num": "04 / 05", "kick": "WALK AND TALK", "text": "Call someone you've been meaning to call.", "sub": "Two stats at once."},
+    {"kind": "point", "num": "05 / 05", "kick": "EVERY DAY THIS WEEK", "text": "Same time. Same route. Keep the streak.", "sub": "Boring is the point."},
+    {"kind": "point", "tone": "gold", "num": "1 CORINTHIANS 6:20", "kick": "SCRIPTURE", "text": "“Therefore glorify God in your body…”", "sub": "Your body is a stewardship."},
+    {"kind": "cta", "title": "WALK TODAY.<br><b>NOT MONDAY.</b>", "text": "The System turns every walk into Strength XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO ARE YOU WALKING WITH?"}
+   ]
+  },
+  {
+   "id": "scrolling-20-minutes-quest",
+   "hookId": "scroll-stop",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOU'VE BEEN SCROLLING<br>20 MINUTES.<br><b>HERE'S YOUR QUEST.</b>",
+   "scenes": [0, 2, 3, 5],
+   "tiktokSound": "Everybody Was Kung Fu Fighting (water bottle challenge audio)"
+  },
+  {
+   "id": "boring-money-habits",
+   "hookId": "stats-boring-money",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "WEALTH STAT", "title": "BORING MONEY HABITS <b>YOU NEED BEFORE 2027</b>", "sub": "Not exciting. Just true →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "NO PLAN IN DECEMBER", "text": "Gifts, food, \"it's Christmas\" spending.", "sub": "January pays the bill."},
+    {"kind": "point", "num": "01 / 05", "kick": "WRITE A DECEMBER CAP", "text": "One number for gifts. Before you shop.", "sub": "Not on the list? Not in the cart."},
+    {"kind": "point", "num": "02 / 05", "kick": "CHECK YOUR ACCOUNT DAILY", "text": "60 seconds every morning.", "sub": "What you watch, you manage."},
+    {"kind": "point", "num": "03 / 05", "kick": "GIVE FIRST", "text": "Set your giving before your spending.", "sub": "Generosity is a habit too."},
+    {"kind": "point", "num": "04 / 05", "kick": "WAIT 48 HOURS", "text": "Any want over $50 waits two days.", "sub": "Most of them fade."},
+    {"kind": "point", "num": "05 / 05", "kick": "AUTOMATE SAVING", "text": "Even $10 a week. Move it on payday.", "sub": "$10 × 52 = $520."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 21:5", "kick": "SCRIPTURE", "text": "“The thoughts of the diligent tend only to plenteousness…”", "sub": "Boring and diligent wins."},
+    {"kind": "cta", "title": "PICK ONE.<br><b>START TODAY.</b>", "text": "The System tracks Wealth like a stat you level up. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH ONE IS HARDEST?"}
+   ]
+  },
+  {
+   "id": "rank-yourself-25-days",
+   "hookId": "rank-check",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "RANK YOURSELF. <i>BE HONEST.</i>", "show": "none", "dur": 1.7},
+    {"cap": "25 DAYS LEFT <i>IN 2026.</i>", "show": "big", "big": "25", "small": "DAYS LEFT", "dur": 1.8},
+    {"cap": "FAITH. BODY. MIND. <b>WEALTH. HEART.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [0, 0, 0, 0, 0], "fill": [6, 3, 5, 4, 7], "dur": 2.2},
+    {"cap": "ONE OF THEM <i>IS DRAGGING THE REST.</i>", "show": "none", "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "YOU ALREADY KNOW <i>WHICH ONE.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "ONE QUEST A DAY. <b>THAT STAT ONLY.</b>", "show": "none", "dur": 1.8},
+    {"cap": "25 DAYS LATER: <b>A NEW RANK.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 3, 5, 4, 7], "fill": [7, 8, 6, 5, 8], "dur": 2.1},
+    {"cap": "\"EXAMINE YOURSELVES\" <b>2 COR 13:5</b>", "show": "none", "dur": 1.8},
+    {"cap": "COMMENT <b>YOUR WEAKEST STAT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "quit-these-before-2027",
+   "hookId": "quit-5-habits",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "DISCIPLINE", "title": "QUIT THESE 5 HABITS <b>BEFORE 2027</b>", "sub": "Or carry them into January →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "25", "title": "DAYS LEFT<br>IN 2026", "sub": "Enough time to drop one."},
+    {"kind": "point", "tone": "alert", "num": "QUIT 01", "kick": "SNOOZING", "text": "Every snooze is your first lost fight.", "sub": "Feet on the floor at the first alarm."},
+    {"kind": "point", "tone": "alert", "num": "QUIT 02", "kick": "PHONE IN BED", "text": "The scroll steals your sleep and your morning.", "sub": "Charge it across the room."},
+    {"kind": "point", "tone": "alert", "num": "QUIT 03", "kick": "\"I'LL START MONDAY\"", "text": "Monday never feels ready either.", "sub": "Start with 2 minutes today."},
+    {"kind": "point", "tone": "alert", "num": "QUIT 04", "kick": "COMPLAINING", "text": "Every complaint trains your mind to look for more.", "sub": "Swap one for a thank you."},
+    {"kind": "point", "tone": "alert", "num": "QUIT 05", "kick": "SKIPPING PRAYER", "text": "\"Too busy\" is the reason you need it.", "sub": "Two minutes still counts."},
+    {"kind": "point", "tone": "gold", "num": "HEBREWS 12:1", "kick": "SCRIPTURE", "text": "“…let us lay aside every weight…”", "sub": "Drop it before the new year."},
+    {"kind": "cta", "title": "QUIT ONE TONIGHT.<br><b>NOT JANUARY.</b>", "text": "The System tracks the habits you drop as streaks. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH ONE ARE YOU QUITTING?"}
+   ]
+  }
+ ]
+}

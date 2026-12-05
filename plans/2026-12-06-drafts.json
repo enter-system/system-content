@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-06",
+ "posts": [
+  {
+   "id": "draft-inside-the-system",
+   "hookId": "app-sneak-peek",
+   "time": "09:00",
+   "type": "montage",
+   "hook": "STOP GUESSING<br>IF YOU'RE GROWING.<br><b>SEE YOUR STATS.</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Choose your <b>form.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Daily quests <b>= XP.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Faith is <b>a stat.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Keep the <b>streak.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "All I Want for Christmas Is You – Mariah Carey"
+  },
+  {
+   "id": "draft-5am-vs-reality",
+   "hookId": "5am-vs-reality",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "STOP COPYING <i>5 AM ROUTINES.</i>", "show": "none", "dur": 1.8},
+    {"cap": "THE VIDEO: <i>ICE BATH, 10K, JOURNAL, SMOOTHIE.</i>", "show": "compare", "l": {"label": "THE VIDEO", "fig": true}, "r": {"label": "YOU, DAY 3", "fig": true}, "dur": 2.3},
+    {"cap": "YOU: <i>SNOOZE. GUILT. QUIT.</i>", "show": "big", "big": "0", "small": "DAYS KEPT", "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "YOU DECIDE <i>MORNINGS AREN'T FOR YOU.</i>", "show": "none", "dur": 1.9},
+    {"cap": "WHAT ACTUALLY WORKS: <b>3 THINGS.</b>", "show": "none", "dur": 1.6},
+    {"cap": "SAME WAKE TIME. <b>WATER. ONE CHAPTER.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [8, 6, 7, 5, 6], "dur": 2.2},
+    {"cap": "\"IN THE MORNING… HE WENT OUT… AND THERE PRAYED\" <b>MARK 1:35</b>", "show": "none", "dur": 2.3},
+    {"cap": "KEEP IT <b>SMALL. KEEP IT DAILY.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "Late-night solitude piano Chopin – Sebastian Ardent"
+  },
+  {
+   "id": "draft-day-1-or-one-day",
+   "hookId": "streak-day-1",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "STOP SAYING<br>\"ONE DAY.\"<br><b>MAKE IT DAY 1.</b>",
+   "scenes": [0, 1, 3, 4, 5],
+   "tiktokSound": "Overthinking audio (overanalyzing lip-sync trend)"
+  }
+ ]
+}
