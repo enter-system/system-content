@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-07",
+ "note": "Nightly run (Sat Dec 5 night ET). Dec 6 already fully scheduled on Metricool, so this is Monday Dec 7 (24 days left, 4 Mondays left incl. today). Auto-posting on Metricool; TikTok videos go as drafts (Dec 2 sounds rule). Inbox empty and the 3 oldest library photos were reused Nov 24 (reuse opens Dec 8), so 4 navy slideshows and no mood montage. Remix: prayer-list (227 views, 14 likes, best like rate) at 10:00. App post due today (14:00).",
+ "posts": [
+  {
+   "id": "only-4-mondays-left",
+   "hookId": "mondays-left",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE WORK", "kick": "DISCIPLINE", "title": "ONLY 4 MONDAYS <b>LEFT IN 2026</b>", "sub": "This is one of them →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "24", "title": "DAYS LEFT<br>IN 2026", "sub": "4 Mondays. Don't waste this one."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"NEXT MONDAY\"", "text": "You've said it all year. 4 are left.", "sub": "Then it's 2027's problem."},
+    {"kind": "point", "num": "01 / 04", "kick": "ONE QUEST BEFORE NOON", "text": "Do the task you've avoided first.", "sub": "Before email. Before the feed."},
+    {"kind": "point", "num": "02 / 04", "kick": "PRAY BEFORE YOU PLAN", "text": "Two minutes with God before the calendar.", "sub": "Then write the day."},
+    {"kind": "point", "num": "03 / 04", "kick": "MOVE TODAY", "text": "A 20-minute walk at lunch.", "sub": "Monday sets the week's pace."},
+    {"kind": "point", "num": "04 / 04", "kick": "SET UP TUESDAY", "text": "Lay out tomorrow before bed.", "sub": "Tuesday starts tonight."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "24 → 17", "text": "Start today: 24 days left. Wait for next Monday: 17."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 90:12", "kick": "SCRIPTURE", "text": "“So teach us to number our days…”", "sub": "Count them. Then use them."},
+    {"kind": "cta", "title": "THIS MONDAY.<br><b>NOT THE NEXT ONE.</b>", "text": "The System turns every Monday into a fresh quest log. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR MONDAY QUEST?"}
+   ]
+  },
+  {
+   "id": "said-ill-pray-for-you",
+   "hookId": "prayer-list",
+   "remixOf": "prayer-list",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOU SAID <i>\"I'LL PRAY FOR YOU.\"</i>", "show": "none", "dur": 1.8},
+    {"cap": "DID YOU? <i>BE HONEST.</i>", "show": "none", "dur": 1.5},
+    {"cap": "MOST OF US <i>FORGET BY DINNER.</i>", "show": "calendar", "months": ["8 AM", "NOON", "DINNER"], "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "24 DAYS LEFT. <i>HOW MANY NAMES DID YOU DROP?</i>", "show": "big", "big": "24", "small": "DAYS LEFT IN 2026", "dur": 2.1},
+    {"cap": "THE FIX: <b>ONE PAGE. NAME + NEED.</b>", "show": "none", "dur": 1.9},
+    {"cap": "SAME TIME. <b>EVERY DAY.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [8, 4, 5, 4, 7], "dur": 2.1},
+    {"cap": "MARK THE DAY <b>GOD ANSWERS.</b>", "show": "none", "dur": 1.8},
+    {"cap": "\"PRAY WITHOUT CEASING\" <b>1 THESS 5:17</b>", "show": "none", "dur": 1.9},
+    {"cap": "WRITE ONE NAME. <b>TONIGHT.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "20-pages-24-days",
+   "hookId": "read-20-pages",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "INTELLECT STAT", "title": "YOUR MIND IS <b>DROPPING EVERY DAY YOU SCROLL</b>", "sub": "Read this instead →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "FEED, NOT PAGES", "text": "Hours of clips. Zero chapters finished.", "sub": "Your focus is shrinking."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "20 × 24", "text": "20 pages a day until Dec 31 = 480 pages. About two full books."},
+    {"kind": "point", "num": "01 / 04", "kick": "BOOK ON YOUR PILLOW", "text": "Put it where your phone used to be.", "sub": "Make it the easy choice."},
+    {"kind": "point", "num": "02 / 04", "kick": "SAME SLOT DAILY", "text": "Lunch, or 20 minutes before bed.", "sub": "Same time builds the streak."},
+    {"kind": "point", "num": "03 / 04", "kick": "STOP AT 20", "text": "Hit 20 pages, then stop.", "sub": "Leave yourself wanting more."},
+    {"kind": "point", "num": "04 / 04", "kick": "ADD PROVERBS", "text": "One chapter of Proverbs a day.", "sub": "31 chapters. One a day."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 4:7", "kick": "SCRIPTURE", "text": "“Wisdom is the principal thing; therefore get wisdom…”", "sub": "Feed your mind on purpose."},
+    {"kind": "cta", "title": "20 PAGES TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns every page into Intellect XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT ARE YOU READING?"}
+   ]
+  },
+  {
+   "id": "track-steps-not-faith",
+   "hookId": "why-i-built-it",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOU TRACK YOUR STEPS.<br>WHY NOT<br><b>YOUR FAITH?</b>",
+   "scenes": [0, 1, 2, 4, 5],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "dont-have-to-feel-like-it",
+   "hookId": "gym-not-feeling-it",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TOMORROW MORNING", "kick": "STRENGTH STAT", "title": "YOU DON'T HAVE TO <b>FEEL LIKE IT.</b>", "sub": "You have to show up →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "WAITING FOR MOTIVATION", "text": "Cold, dark mornings. It never shows up.", "sub": "So the workout never happens."},
+    {"kind": "point", "num": "01 / 05", "kick": "LOWER THE BAR", "text": "10 push-ups counts. Start there.", "sub": "Small beats skipped."},
+    {"kind": "point", "num": "02 / 05", "kick": "CLOTHES OUT TONIGHT", "text": "Shoes by the door. No decisions at 6 AM.", "sub": "Remove the excuse."},
+    {"kind": "point", "num": "03 / 05", "kick": "TRAIN INDOORS", "text": "15 minutes of bodyweight in the living room.", "sub": "Winter is not a rest season."},
+    {"kind": "point", "num": "04 / 05", "kick": "SAME TIME DAILY", "text": "Your body learns the schedule.", "sub": "Then it stops arguing."},
+    {"kind": "point", "num": "05 / 05", "kick": "NEVER MISS TWICE", "text": "Missed today? Tomorrow is non-negotiable.", "sub": "One miss is an accident."},
+    {"kind": "point", "tone": "gold", "num": "1 CORINTHIANS 9:27", "kick": "SCRIPTURE", "text": "“But I keep under my body, and bring it into subjection…”", "sub": "Discipline before feelings."},
+    {"kind": "cta", "title": "SHOW UP TOMORROW.<br><b>NOT JANUARY.</b>", "text": "The System turns every workout into Strength XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT TIME ARE YOU TRAINING?"}
+   ]
+  },
+  {
+   "id": "3-quests-before-noon-24",
+   "hookId": "3-daily-quests",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "DO THESE 3 <i>BEFORE NOON.</i>", "show": "none", "dur": 1.7},
+    {"cap": "24 DAYS LEFT. <i>NO MORE WARM-UPS.</i>", "show": "big", "big": "24", "small": "DAYS LEFT IN 2026", "dur": 1.9},
+    {"cap": "QUEST 1: <b>ONE CHAPTER BEFORE YOUR PHONE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [6, 2, 2, 2, 2], "dur": 2.1},
+    {"cap": "QUEST 2: <b>MOVE FOR 20 MINUTES.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 2, 2, 2, 2], "fill": [6, 6, 3, 2, 2], "dur": 2.0},
+    {"cap": "QUEST 3: <b>DO THE TASK YOU'RE AVOIDING.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 6, 3, 2, 2], "fill": [6, 6, 6, 5, 3], "dur": 2.1},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "SKIP THEM, AND <i>THE DAY RUNS YOU.</i>", "show": "none", "dur": 1.8},
+    {"cap": "DO THEM, AND <b>YOU RUN THE DAY.</b>", "show": "compare", "l": {"label": "SKIPPED", "fig": true}, "r": {"label": "3/3 DONE", "fig": true}, "dur": 2.1},
+    {"cap": "\"WHATSOEVER THY HAND FINDETH TO DO, DO IT WITH THY MIGHT\" <b>ECCL 9:10</b>", "show": "none", "dur": 2.4},
+    {"cap": "3 QUESTS. <b>TOMORROW, BEFORE NOON.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "plan-tuesday-tonight",
+   "hookId": "plan-tomorrow",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE BED", "kick": "PRODUCTIVITY", "title": "STOP WAKING UP <b>WITH NO PLAN</b>", "sub": "Plan tomorrow tonight →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "NO PLAN", "text": "You wake up and your phone decides the day.", "sub": "Reactive all morning."},
+    {"kind": "point", "num": "01 / 05", "kick": "WRITE 3 THINGS", "text": "Three tasks. Most important first.", "sub": "On paper, before bed."},
+    {"kind": "point", "num": "02 / 05", "kick": "PICK THE FIRST MOVE", "text": "Know your first 10 minutes.", "sub": "No thinking at 6 AM."},
+    {"kind": "point", "num": "03 / 05", "kick": "SET THE ROOM", "text": "Clothes out. Bible open. Phone across the room.", "sub": "Set the stage."},
+    {"kind": "point", "num": "04 / 05", "kick": "CHECK TODAY", "text": "What got done? What moves to tomorrow?", "sub": "60 seconds of honesty."},
+    {"kind": "point", "num": "05 / 05", "kick": "PRAY OVER IT", "text": "Hand tomorrow to God before you sleep.", "sub": "Then actually sleep."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 16:3", "kick": "SCRIPTURE", "text": "“Commit thy works unto the LORD, and thy thoughts shall be established.”", "sub": "Plan it. Then trust Him with it."},
+    {"kind": "cta", "title": "PLAN IT TONIGHT.<br><b>WIN TOMORROW.</b>", "text": "The System turns tomorrow's plan into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S #1 ON YOUR LIST?"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-07",
+ "posts": [
+  {
+   "id": "draft-all-quests-cleared",
+   "hookId": "quest-complete-feeling",
+   "time": "09:00",
+   "type": "montage",
+   "hook": "THE BEST FEELING<br>YOU'RE SKIPPING:<br><b>ALL QUESTS CLEARED.</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Clear the <b>quests.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Faith <b>XP.</b>"},
+    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Body <b>XP.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Streak <b>alive.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Kicked up <b>a notch.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Rockin' Around The Christmas Tree – Brenda Lee"
+  },
+  {
+   "id": "draft-nobody-claps-day-47",
+   "hookId": "level-up-silent",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "NOBODY CLAPS <i>FOR DAY 47.</i>", "show": "none", "dur": 1.8},
+    {"cap": "DAY 1 GETS <b>THE LIKES.</b>", "show": "big", "big": "1", "small": "DAY", "dur": 1.6},
+    {"cap": "DAY 47 GETS <i>NOTHING.</i>", "show": "big", "big": "47", "small": "DAY", "dur": 1.7},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "MOST PEOPLE QUIT <i>WHEN THE CLAPPING STOPS.</i>", "show": "crowd", "glow": false, "dur": 2.0},
+    {"cap": "BUT DAY 47 IS <b>WHERE IT CHANGES.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [7, 7, 6, 5, 6], "dur": 2.1},
+    {"cap": "\"THY FATHER WHICH SEETH IN SECRET SHALL REWARD THEE\" <b>MATT 6:6</b>", "show": "none", "dur": 2.3},
+    {"cap": "24 DAYS LEFT. <i>KEEP GOING QUIETLY.</i>", "show": "big", "big": "24", "small": "DAYS LEFT IN 2026", "dur": 1.8},
+    {"cap": "DO IT ANYWAY. <b>NO AUDIENCE NEEDED.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "Nocturne – Feinberg"
+  },
+  {
+   "id": "draft-no-zero-days",
+   "hookId": "never-zero-days",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "NO ZERO DAYS.<br>2 MINUTES<br><b>STILL COUNTS.</b>",
+   "scenes": [0, 2, 3, 5],
+   "tiktokSound": "Last Christmas – Wham!"
+  }
+ ]
+}
