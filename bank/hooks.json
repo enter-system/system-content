@@ -1,924 +1,934 @@
 {
- "note": "Hook ideas for nightly posts. 'used' lists the date each was posted; prefer unused, then repeat proven winners with new angles.",
- "hooks": [
-  {
-   "id": "quit-5-habits",
-   "pillar": "discipline",
-   "format": "slides",
-   "hook": "5 habits to quit if you want to level up",
-   "used": [
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-26",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "1pct-rule",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "The 1% rule: 1.01^365 = 37.8",
-   "used": [
-    "2026-11-10",
-    "2026-11-13",
-    "2026-11-17",
-    "2026-11-20",
-    "2026-11-24",
-    "2026-11-27",
-    "2026-11-29",
-    "2026-12-01",
-    "2026-12-03",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "5-stats-2027",
-   "pillar": "identity",
-   "format": "slides",
-   "hook": "5 stats to level up before 2027",
-   "used": [
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-21",
-    "2026-11-25",
-    "2026-11-28",
-    "2026-11-30",
-    "2026-12-02",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "3-daily-quests",
-   "pillar": "routine",
-   "format": "slides",
-   "hook": "3 quests to start tomorrow",
-   "used": [
-    "2026-11-10",
-    "2026-11-15",
-    "2026-11-19",
-    "2026-11-23"
-   ]
-  },
-  {
-   "id": "life-rpg",
-   "pillar": "identity",
-   "format": "video",
-   "hook": "POV: your life just became an RPG",
-   "used": [
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-11-27",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "todo-xp",
-   "pillar": "productivity",
-   "format": "video",
-   "hook": "Your to-do list… but it gives you XP",
-   "used": [
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-23",
-    "2026-11-28",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "30-days",
-   "pillar": "consistency",
-   "format": "video",
-   "hook": "What 30 days of consistency looks like",
-   "used": [
-    "2026-11-10",
-    "2026-11-19",
-    "2026-11-28",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "never-miss-twice",
-   "pillar": "consistency",
-   "format": "video",
-   "hook": "Miss once. Never miss twice.",
-   "used": [
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-23",
-    "2026-11-27",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "phone-before-bible",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "What happens when you open your Bible before your phone",
-   "used": [
-    "2026-11-11",
-    "2026-11-16",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "5am-vs-reality",
-   "pillar": "routine",
-   "format": "slides",
-   "hook": "5 AM routine: expectation vs what actually works",
-   "used": [
-    "2026-11-17",
-    "2026-11-26",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "weak-stat",
-   "pillar": "identity",
-   "format": "slides",
-   "hook": "Your weakest stat is holding the rest back",
-   "used": [
-    "2026-11-13",
-    "2026-11-23",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "discipline-vs-motivation",
-   "pillar": "discipline",
-   "format": "video",
-   "hook": "Motivation gets you started. Discipline gets you a streak.",
-   "used": [
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-25",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "7-day-reset",
-   "pillar": "routine",
-   "format": "slides",
-   "hook": "7-day reset to get your life back on track",
-   "used": [
-    "2026-11-15",
-    "2026-11-23",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "signs-leveling-up",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "Signs you're leveling up (even if it doesn't feel like it)",
-   "used": [
-    "2026-11-11",
-    "2026-11-18",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "stats-boring-money",
-   "pillar": "wealth",
-   "format": "slides",
-   "hook": "Boring money habits that quietly make you rich",
-   "used": [
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "track-every-dollar",
-   "pillar": "wealth",
-   "format": "slides",
-   "hook": "I tracked every dollar for 30 days: what to look for",
-   "used": [
-    "2026-11-16",
-    "2026-11-23",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "verses-discipline",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "5 Bible verses for when you want to quit",
-   "used": [
-    "2026-11-11",
-    "2026-11-19",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "proverbs-sluggard",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "What Proverbs says about the lazy man (it's convicting)",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-28",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "night-routine",
-   "pillar": "routine",
-   "format": "slides",
-   "hook": "The 4-step night routine that makes mornings easy",
-   "used": [
-    "2026-11-14",
-    "2026-11-24",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "gym-not-feeling-it",
-   "pillar": "body",
-   "format": "video",
-   "hook": "You don't have to feel like it. You have to show up.",
-   "used": [
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "start-monday-lie",
-   "pillar": "discipline",
-   "format": "video",
-   "hook": "\"I'll start Monday\" is the most expensive lie",
-   "used": [
-    "2026-11-11",
-    "2026-11-12",
-    "2026-11-23",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "stats-screen-pov",
-   "pillar": "identity",
-   "format": "video",
-   "hook": "If your life had a stats screen, what would yours say?",
-   "used": [
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-28",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "level-up-quietly",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "How to level up quietly in the next 90 days",
-   "used": [
-    "2026-11-15",
-    "2026-11-24",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "dopamine-reset",
-   "pillar": "mind",
-   "format": "slides",
-   "hook": "Signs you need a dopamine reset",
-   "used": [
-    "2026-11-15",
-    "2026-11-21",
-    "2026-11-28",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "read-20-pages",
-   "pillar": "mind",
-   "format": "slides",
-   "hook": "Read 20 pages a day and this happens in a year",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "walk-daily",
-   "pillar": "body",
-   "format": "slides",
-   "hook": "Why a daily walk is the most underrated stat boost",
-   "used": [
-    "2026-11-17",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "sleep-stat",
-   "pillar": "body",
-   "format": "slides",
-   "hook": "Sleep is a stat. Here's how to level it up",
-   "used": [
-    "2026-11-16",
-    "2026-11-21",
-    "2026-11-28",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "friend-audit",
-   "pillar": "heart",
-   "format": "slides",
-   "hook": "5 types of friends that level you up",
-   "used": [
-    "2026-11-16",
-    "2026-11-21",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "one-conversation",
-   "pillar": "heart",
-   "format": "slides",
-   "hook": "Start one real conversation a day. Here's why.",
-   "used": [
-    "2026-11-16",
-    "2026-11-22",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "prayer-quest",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "A 5-minute prayer routine for busy mornings",
-   "used": [
-    "2026-11-14",
-    "2026-11-23",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "fasting-discipline",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "What fasting teaches you about discipline",
-   "used": [
-    "2026-11-18",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "habit-stack",
-   "pillar": "productivity",
-   "format": "slides",
-   "hook": "How to stack habits so they actually stick",
-   "used": [
-    "2026-11-16",
-    "2026-11-22",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "2-minute-rule",
-   "pillar": "productivity",
-   "format": "slides",
-   "hook": "The 2-minute rule for people who procrastinate",
-   "used": [
-    "2026-11-15",
-    "2026-11-22",
-    "2026-12-02",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "plan-tomorrow",
-   "pillar": "productivity",
-   "format": "video",
-   "hook": "Plan tomorrow tonight. Wake up already winning.",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "quest-complete-feeling",
-   "pillar": "consistency",
-   "format": "video",
-   "hook": "The feeling of clearing every quest today",
-   "used": [
-    "2026-11-13",
-    "2026-11-22",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "streak-day-1",
-   "pillar": "consistency",
-   "format": "video",
-   "hook": "Day 1 or one day. You decide.",
-   "used": [
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-26",
-    "2026-11-30",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "level-up-silent",
-   "pillar": "growth",
-   "format": "video",
-   "hook": "Nobody claps for day 47. Do it anyway.",
-   "used": [
-    "2026-11-11",
-    "2026-11-19",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "boss-fight",
-   "pillar": "identity",
-   "format": "slides",
-   "hook": "Treat your hardest task like a boss fight",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "side-quests",
-   "pillar": "productivity",
-   "format": "slides",
-   "hook": "Stop doing side quests. Do the main quest.",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "xp-small-wins",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "Small wins that give you the most XP",
-   "used": [
-    "2026-11-15",
-    "2026-11-21",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "comparison-trap",
-   "pillar": "mind",
-   "format": "slides",
-   "hook": "Stop comparing your level 3 to someone's level 50",
-   "used": [
-    "2026-11-14",
-    "2026-11-20",
-    "2026-11-26",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "faith-stat",
-   "pillar": "faith",
-   "format": "video",
-   "hook": "Faith is the stat that powers all the others",
-   "used": [
-    "2026-11-17",
-    "2026-11-24",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "money-stat",
-   "pillar": "wealth",
-   "format": "video",
-   "hook": "Your bank account is a stat too",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-27",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "body-stat",
-   "pillar": "body",
-   "format": "video",
-   "hook": "Your body keeps score. So should you.",
-   "used": [
-    "2026-11-17",
-    "2026-11-24",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "mind-stat",
-   "pillar": "mind",
-   "format": "video",
-   "hook": "Protect your mind like it's your highest stat",
-   "used": [
-    "2026-11-16",
-    "2026-11-23",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "heart-stat",
-   "pillar": "heart",
-   "format": "video",
-   "hook": "The most underrated stat: how you treat people",
-   "used": [
-    "2026-11-17",
-    "2026-11-24",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "2027-goals",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "Set these 5 goals before 2027 starts",
-   "used": [
-    "2026-11-14",
-    "2026-11-25",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "new-year-before-new-year",
-   "pillar": "growth",
-   "format": "slides",
-   "hook": "Don't wait for January. Start your new year now.",
-   "used": [
-    "2026-11-12",
-    "2026-11-24",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "christian-man-routine",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "A Christian man's daily routine (realistic version)",
-   "used": [
-    "2026-11-18",
-    "2026-11-28"
-   ]
-  },
-  {
-   "id": "christian-woman-routine",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "A Christian woman's daily routine (realistic version)",
-   "used": [
-    "2026-11-20",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "habits-church-doesnt-teach",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "Habits nobody teaches you at church but should",
-   "used": [
-    "2026-11-15",
-    "2026-11-22",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "scroll-stop",
-   "pillar": "mind",
-   "format": "video",
-   "hook": "You've been scrolling for 20 minutes. Here's your quest.",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-27",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "1-thing-today",
-   "pillar": "productivity",
-   "format": "video",
-   "hook": "If you only do one thing today, do this",
-   "used": [
-    "2026-11-15",
-    "2026-11-23",
-    "2026-12-03"
-   ]
-  },
-  {
-   "id": "never-zero-days",
-   "pillar": "consistency",
-   "format": "slides",
-   "hook": "No zero days: the smallest version still counts",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-25",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "level-system",
-   "pillar": "identity",
-   "format": "slides",
-   "hook": "How leveling up actually works in real life",
-   "used": [
-    "2026-11-14",
-    "2026-11-22",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "rank-check",
-   "pillar": "identity",
-   "format": "slides",
-   "hook": "Rank yourself honestly: which level are you?",
-   "used": [
-    "2026-11-14",
-    "2026-11-24",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "weekend-reset",
-   "pillar": "routine",
-   "format": "slides",
-   "hook": "Sunday reset that sets up your whole week",
-   "used": [
-    "2026-11-14",
-    "2026-11-20",
-    "2026-11-29",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "cold-shower",
-   "pillar": "body",
-   "format": "slides",
-   "hook": "Hard things you can do daily to build discipline",
-   "used": [
-    "2026-11-17",
-    "2026-11-27",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "budget-quest",
-   "pillar": "wealth",
-   "format": "slides",
-   "hook": "Your first money quest: the 50/30/20 check",
-   "used": [
-    "2026-11-15",
-    "2026-11-21",
-    "2026-11-24",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "bible-plan",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "How to actually finish reading the Bible",
-   "used": [
-    "2026-11-16",
-    "2026-11-25",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "prayer-list",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "Keep a prayer list. Here's how.",
-   "used": [
-    "2026-11-17",
-    "2026-11-21",
-    "2026-12-02"
-   ]
-  },
-  {
-   "id": "app-sneak-peek",
-   "pillar": "app",
-   "format": "video",
-   "hook": "Sneak peek: what The System looks like inside",
-   "used": [
-    "2026-11-12",
-    "2026-11-17",
-    "2026-11-26",
-    "2026-11-30",
-    "2026-12-06"
-   ]
-  },
-  {
-   "id": "building-in-public",
-   "pillar": "app",
-   "format": "video",
-   "hook": "Building an app that turns your life into a game. Day X.",
-   "used": [
-    "2026-11-16",
-    "2026-11-25",
-    "2026-11-29",
-    "2026-12-04"
-   ]
-  },
-  {
-   "id": "why-i-built-it",
-   "pillar": "app",
-   "format": "slides",
-   "hook": "Why I'm building The System",
-   "used": [
-    "2026-11-15",
-    "2026-11-22",
-    "2026-12-01"
-   ]
-  },
-  {
-   "id": "dream-life-rich",
-   "pillar": "faith",
-   "format": "whisper",
-   "hook": "Dream life whisper: faith and family are the real rich",
-   "used": [
-    "2026-11-10",
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "reset-life-essay",
-   "pillar": "identity",
-   "format": "essay",
-   "hook": "How to reset your life before 2027",
-   "used": [
-    "2026-11-12",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "seven-stats-countdown",
-   "pillar": "app",
-   "format": "rank",
-   "hook": "How to become the man your family brags about (7 stats countdown)",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "same-person-last-year",
-   "pillar": "identity",
-   "format": "explainer",
-   "hook": "If you're the same person you were last year, that should scare you",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-27",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "rebuild-this-winter",
-   "pillar": "identity",
-   "format": "essay",
-   "hook": "How to quietly rebuild your life this winter (body, mind, environment, money, character, faith)",
-   "used": [
-    "2026-11-17",
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "winter-arc-quests",
-   "pillar": "consistency",
-   "format": "essay",
-   "hook": "Your winter arc starts now: 5 quests before 2027",
-   "used": [
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "before-january-crowd",
-   "pillar": "body",
-   "format": "essay",
-   "hook": "Do this before the January crowd shows up",
-   "used": [
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-28"
-   ]
-  },
-  {
-   "id": "quiet-time-table",
-   "pillar": "faith",
-   "hook": "How to set up a quiet time you won't skip",
-   "used": [
-    "2026-11-13",
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "mondays-left",
-   "pillar": "discipline",
-   "hook": "It's Monday. Only 7 Mondays left in 2026.",
-   "used": [
-    "2026-11-16",
-    "2026-11-22",
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "thankful-for",
-   "pillar": "heart",
-   "format": "whisper",
-   "hook": "Thanksgiving-week whisper: thankful for… answered prayers, the ones who stayed",
-   "used": [
-    "2026-11-24"
-   ]
-  },
-  {
-   "id": "finish-2026-quietly",
-   "pillar": "mind",
-   "format": "essay-quiet",
-   "hook": "How to finish 2026 quietly (wake first, read before you scroll, train in silence, pray on the drive)",
-   "used": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "discipline-mood",
-   "pillar": "consistency",
-   "format": "mood-montage",
-   "hook": "'discipline' quiet mood video: dark calm photos, one tiny word",
-   "used": [
-    "2026-11-25"
-   ]
-  },
-  {
-   "id": "holiday-weekend-streak",
-   "pillar": "consistency",
-   "format": "slides",
-   "hook": "Don't let one holiday meal become 4 zero days (Thu–Sun streak plan)",
-   "used": [
-    "2026-11-26"
-   ]
-  },
-  {
-   "id": "i-love-discipline",
-   "pillar": "consistency",
-   "hook": "'my favorite part of discipline…' whisper cover, then POV photos with no text (Bible, treadmill, meal prep, coffee by the laptop)",
-   "used": [
-    "2026-11-27"
-   ]
-  },
-  {
-   "id": "saturday-7-stats",
-   "pillar": "heart",
-   "format": "slides",
-   "hook": "How to spend Saturday like the man your family brags about (Bible approved)",
-   "used": [
-    "2026-11-28",
-    "2026-12-05"
-   ]
-  },
-  {
-   "id": "advent-luke-plan",
-   "pillar": "faith",
-   "format": "slides",
-   "hook": "Advent starts today: read Luke before Christmas (24 chapters, 26 days)",
-   "used": [
-    "2026-11-29"
-   ]
-  },
-  {
-   "id": "november-ends-tonight",
-   "pillar": "consistency",
-   "format": "slides",
-   "hook": "November ends tonight: don't drag it into December (one habit, 31 days, start today)",
-   "used": [
-    "2026-11-30"
-   ]
-  },
-  {
-   "id": "december-day-1",
-   "pillar": "consistency",
-   "format": "slides",
-   "hook": "The last month of 2026 starts now: one habit, 30 days, never miss twice",
-   "used": [
-    "2026-12-01"
-   ]
-  }
- ]
+  "note": "Hook ideas for nightly posts. 'used' lists the date each was posted; prefer unused, then repeat proven winners with new angles.",
+  "hooks": [
+    {
+      "id": "quit-5-habits",
+      "pillar": "discipline",
+      "format": "slides",
+      "hook": "5 habits to quit if you want to level up",
+      "used": [
+        "2026-11-10",
+        "2026-11-18",
+        "2026-11-26",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "1pct-rule",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "The 1% rule: 1.01^365 = 37.8",
+      "used": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-17",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-27",
+        "2026-11-29",
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "5-stats-2027",
+      "pillar": "identity",
+      "format": "slides",
+      "hook": "5 stats to level up before 2027",
+      "used": [
+        "2026-11-10",
+        "2026-11-18",
+        "2026-11-21",
+        "2026-11-25",
+        "2026-11-28",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "3-daily-quests",
+      "pillar": "routine",
+      "format": "slides",
+      "hook": "3 quests to start tomorrow",
+      "used": [
+        "2026-11-10",
+        "2026-11-15",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "life-rpg",
+      "pillar": "identity",
+      "format": "video",
+      "hook": "POV: your life just became an RPG",
+      "used": [
+        "2026-11-10",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "todo-xp",
+      "pillar": "productivity",
+      "format": "video",
+      "hook": "Your to-do list… but it gives you XP",
+      "used": [
+        "2026-11-10",
+        "2026-11-18",
+        "2026-11-23",
+        "2026-11-28",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "30-days",
+      "pillar": "consistency",
+      "format": "video",
+      "hook": "What 30 days of consistency looks like",
+      "used": [
+        "2026-11-10",
+        "2026-11-19",
+        "2026-11-28",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "never-miss-twice",
+      "pillar": "consistency",
+      "format": "video",
+      "hook": "Miss once. Never miss twice.",
+      "used": [
+        "2026-11-10",
+        "2026-11-18",
+        "2026-11-23",
+        "2026-11-27",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "phone-before-bible",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "What happens when you open your Bible before your phone",
+      "used": [
+        "2026-11-11",
+        "2026-11-16",
+        "2026-11-22",
+        "2026-11-26",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "5am-vs-reality",
+      "pillar": "routine",
+      "format": "slides",
+      "hook": "5 AM routine: expectation vs what actually works",
+      "used": [
+        "2026-11-17",
+        "2026-11-26",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "weak-stat",
+      "pillar": "identity",
+      "format": "slides",
+      "hook": "Your weakest stat is holding the rest back",
+      "used": [
+        "2026-11-13",
+        "2026-11-23",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "discipline-vs-motivation",
+      "pillar": "discipline",
+      "format": "video",
+      "hook": "Motivation gets you started. Discipline gets you a streak.",
+      "used": [
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-25",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "7-day-reset",
+      "pillar": "routine",
+      "format": "slides",
+      "hook": "7-day reset to get your life back on track",
+      "used": [
+        "2026-11-15",
+        "2026-11-23",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "signs-leveling-up",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "Signs you're leveling up (even if it doesn't feel like it)",
+      "used": [
+        "2026-11-11",
+        "2026-11-18",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "stats-boring-money",
+      "pillar": "wealth",
+      "format": "slides",
+      "hook": "Boring money habits that quietly make you rich",
+      "used": [
+        "2026-11-11",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "track-every-dollar",
+      "pillar": "wealth",
+      "format": "slides",
+      "hook": "I tracked every dollar for 30 days: what to look for",
+      "used": [
+        "2026-11-16",
+        "2026-11-23",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "verses-discipline",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "5 Bible verses for when you want to quit",
+      "used": [
+        "2026-11-11",
+        "2026-11-19",
+        "2026-11-29"
+      ]
+    },
+    {
+      "id": "proverbs-sluggard",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "What Proverbs says about the lazy man (it's convicting)",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-28",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "night-routine",
+      "pillar": "routine",
+      "format": "slides",
+      "hook": "The 4-step night routine that makes mornings easy",
+      "used": [
+        "2026-11-14",
+        "2026-11-24",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "gym-not-feeling-it",
+      "pillar": "body",
+      "format": "video",
+      "hook": "You don't have to feel like it. You have to show up.",
+      "used": [
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-29",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "start-monday-lie",
+      "pillar": "discipline",
+      "format": "video",
+      "hook": "\"I'll start Monday\" is the most expensive lie",
+      "used": [
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-23",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "stats-screen-pov",
+      "pillar": "identity",
+      "format": "video",
+      "hook": "If your life had a stats screen, what would yours say?",
+      "used": [
+        "2026-11-11",
+        "2026-11-18",
+        "2026-11-28",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "level-up-quietly",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "How to level up quietly in the next 90 days",
+      "used": [
+        "2026-11-15",
+        "2026-11-24",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "dopamine-reset",
+      "pillar": "mind",
+      "format": "slides",
+      "hook": "Signs you need a dopamine reset",
+      "used": [
+        "2026-11-15",
+        "2026-11-21",
+        "2026-11-28",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "read-20-pages",
+      "pillar": "mind",
+      "format": "slides",
+      "hook": "Read 20 pages a day and this happens in a year",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-29",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "walk-daily",
+      "pillar": "body",
+      "format": "slides",
+      "hook": "Why a daily walk is the most underrated stat boost",
+      "used": [
+        "2026-11-17",
+        "2026-11-22",
+        "2026-11-26",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "sleep-stat",
+      "pillar": "body",
+      "format": "slides",
+      "hook": "Sleep is a stat. Here's how to level it up",
+      "used": [
+        "2026-11-16",
+        "2026-11-21",
+        "2026-11-28",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "friend-audit",
+      "pillar": "heart",
+      "format": "slides",
+      "hook": "5 types of friends that level you up",
+      "used": [
+        "2026-11-16",
+        "2026-11-21",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "one-conversation",
+      "pillar": "heart",
+      "format": "slides",
+      "hook": "Start one real conversation a day. Here's why.",
+      "used": [
+        "2026-11-16",
+        "2026-11-22",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "prayer-quest",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "A 5-minute prayer routine for busy mornings",
+      "used": [
+        "2026-11-14",
+        "2026-11-23",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "fasting-discipline",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "What fasting teaches you about discipline",
+      "used": [
+        "2026-11-18",
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": "habit-stack",
+      "pillar": "productivity",
+      "format": "slides",
+      "hook": "How to stack habits so they actually stick",
+      "used": [
+        "2026-11-16",
+        "2026-11-22",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "2-minute-rule",
+      "pillar": "productivity",
+      "format": "slides",
+      "hook": "The 2-minute rule for people who procrastinate",
+      "used": [
+        "2026-11-15",
+        "2026-11-22",
+        "2026-12-02",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "plan-tomorrow",
+      "pillar": "productivity",
+      "format": "video",
+      "hook": "Plan tomorrow tonight. Wake up already winning.",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-27",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "quest-complete-feeling",
+      "pillar": "consistency",
+      "format": "video",
+      "hook": "The feeling of clearing every quest today",
+      "used": [
+        "2026-11-13",
+        "2026-11-22",
+        "2026-12-03",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "streak-day-1",
+      "pillar": "consistency",
+      "format": "video",
+      "hook": "Day 1 or one day. You decide.",
+      "used": [
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "level-up-silent",
+      "pillar": "growth",
+      "format": "video",
+      "hook": "Nobody claps for day 47. Do it anyway.",
+      "used": [
+        "2026-11-11",
+        "2026-11-19",
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "boss-fight",
+      "pillar": "identity",
+      "format": "slides",
+      "hook": "Treat your hardest task like a boss fight",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "side-quests",
+      "pillar": "productivity",
+      "format": "slides",
+      "hook": "Stop doing side quests. Do the main quest.",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "xp-small-wins",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "Small wins that give you the most XP",
+      "used": [
+        "2026-11-15",
+        "2026-11-21",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "comparison-trap",
+      "pillar": "mind",
+      "format": "slides",
+      "hook": "Stop comparing your level 3 to someone's level 50",
+      "used": [
+        "2026-11-14",
+        "2026-11-20",
+        "2026-11-26",
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "faith-stat",
+      "pillar": "faith",
+      "format": "video",
+      "hook": "Faith is the stat that powers all the others",
+      "used": [
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "money-stat",
+      "pillar": "wealth",
+      "format": "video",
+      "hook": "Your bank account is a stat too",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-27",
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "body-stat",
+      "pillar": "body",
+      "format": "video",
+      "hook": "Your body keeps score. So should you.",
+      "used": [
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "mind-stat",
+      "pillar": "mind",
+      "format": "video",
+      "hook": "Protect your mind like it's your highest stat",
+      "used": [
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "heart-stat",
+      "pillar": "heart",
+      "format": "video",
+      "hook": "The most underrated stat: how you treat people",
+      "used": [
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "2027-goals",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "Set these 5 goals before 2027 starts",
+      "used": [
+        "2026-11-14",
+        "2026-11-25",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "new-year-before-new-year",
+      "pillar": "growth",
+      "format": "slides",
+      "hook": "Don't wait for January. Start your new year now.",
+      "used": [
+        "2026-11-12",
+        "2026-11-24",
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "christian-man-routine",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "A Christian man's daily routine (realistic version)",
+      "used": [
+        "2026-11-18",
+        "2026-11-28"
+      ]
+    },
+    {
+      "id": "christian-woman-routine",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "A Christian woman's daily routine (realistic version)",
+      "used": [
+        "2026-11-20",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "habits-church-doesnt-teach",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "Habits nobody teaches you at church but should",
+      "used": [
+        "2026-11-15",
+        "2026-11-22",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "scroll-stop",
+      "pillar": "mind",
+      "format": "video",
+      "hook": "You've been scrolling for 20 minutes. Here's your quest.",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-27",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "1-thing-today",
+      "pillar": "productivity",
+      "format": "video",
+      "hook": "If you only do one thing today, do this",
+      "used": [
+        "2026-11-15",
+        "2026-11-23",
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "never-zero-days",
+      "pillar": "consistency",
+      "format": "slides",
+      "hook": "No zero days: the smallest version still counts",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-25",
+        "2026-11-29",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "level-system",
+      "pillar": "identity",
+      "format": "slides",
+      "hook": "How leveling up actually works in real life",
+      "used": [
+        "2026-11-14",
+        "2026-11-22",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "rank-check",
+      "pillar": "identity",
+      "format": "slides",
+      "hook": "Rank yourself honestly: which level are you?",
+      "used": [
+        "2026-11-14",
+        "2026-11-24",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "weekend-reset",
+      "pillar": "routine",
+      "format": "slides",
+      "hook": "Sunday reset that sets up your whole week",
+      "used": [
+        "2026-11-14",
+        "2026-11-20",
+        "2026-11-29",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "cold-shower",
+      "pillar": "body",
+      "format": "slides",
+      "hook": "Hard things you can do daily to build discipline",
+      "used": [
+        "2026-11-17",
+        "2026-11-27",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "budget-quest",
+      "pillar": "wealth",
+      "format": "slides",
+      "hook": "Your first money quest: the 50/30/20 check",
+      "used": [
+        "2026-11-15",
+        "2026-11-21",
+        "2026-11-24",
+        "2026-12-01"
+      ]
+    },
+    {
+      "id": "bible-plan",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "How to actually finish reading the Bible",
+      "used": [
+        "2026-11-16",
+        "2026-11-25",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "prayer-list",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "Keep a prayer list. Here's how.",
+      "used": [
+        "2026-11-17",
+        "2026-11-21",
+        "2026-12-02",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "app-sneak-peek",
+      "pillar": "app",
+      "format": "video",
+      "hook": "Sneak peek: what The System looks like inside",
+      "used": [
+        "2026-11-12",
+        "2026-11-17",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": "building-in-public",
+      "pillar": "app",
+      "format": "video",
+      "hook": "Building an app that turns your life into a game. Day X.",
+      "used": [
+        "2026-11-16",
+        "2026-11-25",
+        "2026-11-29",
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "why-i-built-it",
+      "pillar": "app",
+      "format": "slides",
+      "hook": "Why I'm building The System",
+      "used": [
+        "2026-11-15",
+        "2026-11-22",
+        "2026-12-01",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "dream-life-rich",
+      "pillar": "faith",
+      "format": "whisper",
+      "hook": "Dream life whisper: faith and family are the real rich",
+      "used": [
+        "2026-11-10",
+        "2026-11-26"
+      ]
+    },
+    {
+      "id": "reset-life-essay",
+      "pillar": "identity",
+      "format": "essay",
+      "hook": "How to reset your life before 2027",
+      "used": [
+        "2026-11-12",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "seven-stats-countdown",
+      "pillar": "app",
+      "format": "rank",
+      "hook": "How to become the man your family brags about (7 stats countdown)",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "same-person-last-year",
+      "pillar": "identity",
+      "format": "explainer",
+      "hook": "If you're the same person you were last year, that should scare you",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-27",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "rebuild-this-winter",
+      "pillar": "identity",
+      "format": "essay",
+      "hook": "How to quietly rebuild your life this winter (body, mind, environment, money, character, faith)",
+      "used": [
+        "2026-11-17",
+        "2026-11-26"
+      ]
+    },
+    {
+      "id": "winter-arc-quests",
+      "pillar": "consistency",
+      "format": "essay",
+      "hook": "Your winter arc starts now: 5 quests before 2027",
+      "used": [
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-29"
+      ]
+    },
+    {
+      "id": "before-january-crowd",
+      "pillar": "body",
+      "format": "essay",
+      "hook": "Do this before the January crowd shows up",
+      "used": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-28"
+      ]
+    },
+    {
+      "id": "quiet-time-table",
+      "pillar": "faith",
+      "hook": "How to set up a quiet time you won't skip",
+      "used": [
+        "2026-11-13",
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "mondays-left",
+      "pillar": "discipline",
+      "hook": "It's Monday. Only 7 Mondays left in 2026.",
+      "used": [
+        "2026-11-16",
+        "2026-11-22",
+        "2026-11-29",
+        "2026-12-07"
+      ]
+    },
+    {
+      "id": "thankful-for",
+      "pillar": "heart",
+      "format": "whisper",
+      "hook": "Thanksgiving-week whisper: thankful for… answered prayers, the ones who stayed",
+      "used": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "id": "finish-2026-quietly",
+      "pillar": "mind",
+      "format": "essay-quiet",
+      "hook": "How to finish 2026 quietly (wake first, read before you scroll, train in silence, pray on the drive)",
+      "used": [
+        "2026-11-25"
+      ]
+    },
+    {
+      "id": "discipline-mood",
+      "pillar": "consistency",
+      "format": "mood-montage",
+      "hook": "'discipline' quiet mood video: dark calm photos, one tiny word",
+      "used": [
+        "2026-11-25"
+      ]
+    },
+    {
+      "id": "holiday-weekend-streak",
+      "pillar": "consistency",
+      "format": "slides",
+      "hook": "Don't let one holiday meal become 4 zero days (Thu–Sun streak plan)",
+      "used": [
+        "2026-11-26"
+      ]
+    },
+    {
+      "id": "i-love-discipline",
+      "pillar": "consistency",
+      "hook": "'my favorite part of discipline…' whisper cover, then POV photos with no text (Bible, treadmill, meal prep, coffee by the laptop)",
+      "used": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": "saturday-7-stats",
+      "pillar": "heart",
+      "format": "slides",
+      "hook": "How to spend Saturday like the man your family brags about (Bible approved)",
+      "used": [
+        "2026-11-28",
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "advent-luke-plan",
+      "pillar": "faith",
+      "format": "slides",
+      "hook": "Advent starts today: read Luke before Christmas (24 chapters, 26 days)",
+      "used": [
+        "2026-11-29"
+      ]
+    },
+    {
+      "id": "november-ends-tonight",
+      "pillar": "consistency",
+      "format": "slides",
+      "hook": "November ends tonight: don't drag it into December (one habit, 31 days, start today)",
+      "used": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "id": "december-day-1",
+      "pillar": "consistency",
+      "format": "slides",
+      "hook": "The last month of 2026 starts now: one habit, 30 days, never miss twice",
+      "used": [
+        "2026-12-01"
+      ]
+    }
+  ]
 }

@@ -1,6 +1,14 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-05 night run (for Dec 7, Monday)
+- Data: Metricool TikTok posts Nov 28 – Dec 5 returned the same 8 rows (Nov 30 – Dec 2); Dec 3–5 posts still not in. No shares or comments on any Dec post.
+- #1 2-minute-rule (Dec 2, "Do the 2-minute version"): 262 views, 12 likes. Tiny, doable action.
+- #2 1pct-rule (Dec 1, "30 days left. Do the math"): 259 views, 6 likes. A number in line one.
+- Best like rate: prayer-list (Dec 2, "I'll pray for you… then you forget"): 227 views, 14 likes (6.2%). Both top 2 were remixed Dec 5–6, so today's remix is prayer-list → 10:00 explainer "You said I'll pray for you. Did you?"
+- Picks: only 4 Mondays left (08:00, 24-day countdown + 24→17 math), 20 pages × 24 days = 480 (12:00), app post "You track your steps. Why not your faith?" (14:00), don't have to feel like it, winter training (16:00), 3 quests before noon (18:00), plan Tuesday tonight (20:00). Drafts: all quests cleared (app screens), nobody claps for day 47, no zero days. Library photo reuse opens Dec 8.
+- Sounds from tokchart US (Dec 5) + socialpilot December list: I'm with You – Avril Lavigne, Numbers – TEMPOREX, Huss Huss Huss – Zay, Rockin' Around The Christmas Tree – Brenda Lee, Nocturne – Feinberg, Last Christmas – Wham!. Skipped DOD (JT), Housewife, Can I Ride (lyrics not checked as clean).
+
 ## 2026-12-04 night run (for Dec 6, Sunday)
 - Data: Metricool TikTok posts Nov 27 – Dec 4 returned the same 8 rows (Nov 30 – Dec 2); Dec 3–4 posts not in yet. No shares or comments on any Dec post so far.
 - #1 1pct-rule (Dec 1, "30 days left. Do the math"): 258 views, 6 likes. A hard number in line one still wins reach.
