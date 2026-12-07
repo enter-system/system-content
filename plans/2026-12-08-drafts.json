@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-08",
+ "posts": [
+  {
+   "id": "draft-stats-screen-pov",
+   "hookId": "stats-screen-pov",
+   "time": "09:00",
+   "type": "montage",
+   "hook": "IF YOUR LIFE<br>HAD A STATS SCREEN,<br><b>WHAT WOULD IT SAY?</b>",
+   "kicker": "SYSTEM ALERT",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Choose your <b>form.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% a <b>day.</b>"},
+    {"photo": "photos/app/06-recovery-map.jpg", "text": "Track your <b>body.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Level your <b>faith.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Keep the <b>streak.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+  },
+  {
+   "id": "draft-level-3-vs-50",
+   "hookId": "comparison-trap",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "STOP COMPARING <i>YOUR LEVEL 3</i>", "show": "none", "dur": 1.7},
+    {"cap": "TO SOMEONE'S <i>LEVEL 50.</i>", "show": "compare", "l": {"label": "LEVEL 3", "fig": true}, "r": {"label": "LEVEL 50", "fig": true}, "dur": 2.0},
+    {"cap": "YOU SEE <i>THEIR HIGHLIGHT REEL.</i>", "show": "none", "dur": 1.6},
+    {"cap": "NOT THEIR <b>1,000 BORING DAYS.</b>", "show": "big", "big": "1000", "small": "DAYS", "dur": 1.9},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "COMPARING <i>MAKES YOU QUIT.</i>", "show": "crowd", "glow": false, "dur": 1.7},
+    {"cap": "\"LET EVERY MAN PROVE HIS OWN WORK\" <b>GAL 6:4</b>", "show": "none", "dur": 2.2},
+    {"cap": "BEAT <b>YESTERDAY'S YOU.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [4, 4, 4, 4, 4], "dur": 1.9},
+    {"cap": "LEVEL 4 <b>IS THE GOAL TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-small-wins-xp",
+   "hookId": "xp-small-wins",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "ALERT",
+   "hook": "SMALL WINS<br>GIVE YOU<br><b>THE MOST XP.</b>",
+   "scenes": [0, 2, 4, 5],
+   "tiktokSound": "It's Time – Mariah Carey"
+  }
+ ]
+}

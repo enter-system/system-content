@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-08",
+ "note": "Nightly run (Sun Dec 6 night ET). Dec 7 already fully scheduled on Metricool, so this is Tuesday Dec 8 (23 days left). Auto-posting on Metricool; TikTok videos go as drafts (Dec 2 sounds rule). Inbox empty; the 3 library photos last used Nov 24 open today, so the one photo slot is a 3-photo dream-life whisper. Not enough 14+ day photos for a mood montage. Remix: 2-minute-rule (262 views, 12 likes, still #1) at 18:00. Last app post Dec 7, next due ~Dec 10.",
+ "posts": [
+  {
+   "id": "before-the-january-crowd-23",
+   "hookId": "before-january-crowd",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "STRENGTH STAT", "title": "START BEFORE <b>THE JANUARY CROWD</b>", "sub": "They show up in 23 days →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "23", "title": "DAYS LEFT<br>IN 2026", "sub": "Your head start is right now."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "WAITING FOR JAN 1", "text": "You start with everyone. You quit with everyone.", "sub": "Most are gone by February."},
+    {"kind": "point", "num": "01 / 04", "kick": "PICK YOUR 3 DAYS", "text": "Mon, Wed, Fri. Same time each week.", "sub": "Put them in your calendar."},
+    {"kind": "point", "num": "02 / 04", "kick": "30 MINUTES ONLY", "text": "Short enough that you never skip.", "sub": "Consistency over intensity."},
+    {"kind": "point", "num": "03 / 04", "kick": "LEARN 3 LIFTS", "text": "Squat, push-up, row. Learn them now.", "sub": "Be confident before it's crowded."},
+    {"kind": "point", "num": "04 / 04", "kick": "WRITE IT DOWN", "text": "Log every session. Watch the number climb.", "sub": "Proof beats feelings."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "3 × 3", "text": "3 sessions a week for 3 weeks = 9 workouts before January."},
+    {"kind": "point", "tone": "gold", "num": "1 CORINTHIANS 6:19", "kick": "SCRIPTURE", "text": "“…know ye not that your body is the temple of the Holy Ghost…”", "sub": "Take care of the temple."},
+    {"kind": "cta", "title": "START TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns every workout into Strength XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH 3 DAYS ARE YOURS?"}
+   ]
+  },
+  {
+   "id": "read-this-before-you-quit",
+   "hookId": "verses-discipline",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "READ THIS <i>BEFORE YOU QUIT.</i>", "show": "none", "dur": 1.7},
+    {"cap": "DAY 8 FEELS <i>LIKE NOTHING'S CHANGING.</i>", "show": "big", "big": "8", "small": "DAY", "dur": 1.9},
+    {"cap": "THAT'S WHEN <i>MOST PEOPLE STOP.</i>", "show": "crowd", "glow": false, "dur": 1.8},
+    {"cap": "\"LET US NOT BE WEARY IN WELL DOING\" <b>GAL 6:9</b>", "show": "none", "dur": 2.2},
+    {"cap": "\"IN DUE SEASON WE SHALL REAP, <b>IF WE FAINT NOT.\"</b>", "show": "none", "dur": 2.2},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "QUIT NOW, AND <i>YOU NEVER SEE THE SEASON.</i>", "show": "calendar", "months": ["DEC", "JAN", "FEB"], "dur": 2.0},
+    {"cap": "\"THEY SHALL RUN, AND NOT BE WEARY\" <b>ISAIAH 40:31</b>", "show": "none", "dur": 2.2},
+    {"cap": "KEEP GOING. <b>STATS RISE SLOWLY.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [8, 6, 6, 5, 7], "dur": 2.1},
+    {"cap": "23 DAYS LEFT. <b>DON'T QUIT TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.9}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "wealth-stat-23-days",
+   "hookId": "money-stat",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "WEALTH STAT", "title": "YOUR BANK ACCOUNT <b>IS A STAT TOO</b>", "sub": "And December drains it →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "\"IT'S CHRISTMAS\"", "text": "Little buys add up. January sends the bill.", "sub": "You won't remember most of them."},
+    {"kind": "point", "num": "01 / 04", "kick": "CHECK YOUR BALANCE", "text": "Look at it today. Every day.", "sub": "What you watch, you manage."},
+    {"kind": "point", "num": "02 / 04", "kick": "SET A GIFT CAP", "text": "One number for all gifts. Write it down.", "sub": "Love isn't measured in dollars."},
+    {"kind": "point", "num": "03 / 04", "kick": "24-HOUR RULE", "text": "Want it? Wait a day. Still want it? Okay.", "sub": "Most urges fade by morning."},
+    {"kind": "point", "num": "04 / 04", "kick": "SAVE FIRST", "text": "Move $5 to savings before you spend.", "sub": "Pay future you first."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "$5 × 23", "text": "$5 a day until Dec 31 = $115 saved before 2027."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 21:20", "kick": "SCRIPTURE", "text": "“There is treasure to be desired and oil in the dwelling of the wise…”", "sub": "Build, don't burn."},
+    {"kind": "cta", "title": "$5 TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns money habits into Wealth XP. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR GIFT CAP?"}
+   ]
+  },
+  {
+   "id": "mind-highest-stat",
+   "hookId": "mind-stat",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "PROTECT YOUR MIND<br>LIKE IT'S YOUR<br><b>HIGHEST STAT.</b>",
+   "scenes": [0, 1, 3, 5],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "the-real-rich-whisper",
+   "hookId": "dream-life-rich",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "whisper", "bg": "photos/library/faith-bibles-church-01.jpg", "text": "rich, to me…", "y": 30},
+    {"kind": "whisper", "bg": "photos/library/faith-saved-by-god-couple-01.jpg", "text": "God first. always.", "y": 24},
+    {"kind": "whisper", "bg": "photos/library/family-mountains-behind-01.jpg", "text": "peace. family. enough.", "y": 20},
+    {"kind": "cta", "title": "THE REAL<br><b>RICH.</b>", "text": "Faith and family first. Level up the stats that last. The System. <b>Coming soon.</b>", "sub": "FOLLOW TO JOIN"}
+   ]
+  },
+  {
+   "id": "2-minutes-23-days",
+   "hookId": "2-minute-rule",
+   "remixOf": "2-minute-rule",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "STOP SAYING <i>\"I DON'T HAVE TIME.\"</i>", "show": "none", "dur": 1.8},
+    {"cap": "YOU HAVE <b>2 MINUTES.</b>", "show": "big", "big": "2", "small": "MINUTES", "dur": 1.6},
+    {"cap": "FAITH: <b>PRAY FOR 2 MINUTES.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [5, 2, 2, 2, 2], "dur": 1.9},
+    {"cap": "BODY: <b>20 PUSH-UPS.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 2, 2, 2, 2], "fill": [5, 5, 2, 2, 2], "dur": 1.8},
+    {"cap": "MIND: <b>2 PAGES.</b> MONEY: <b>CHECK YOUR BALANCE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 2, 2, 2], "fill": [5, 5, 5, 5, 2], "dur": 2.2},
+    {"cap": "HEART: <b>TEXT ONE PERSON.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [5, 5, 5, 5, 2], "fill": [5, 5, 5, 5, 5], "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "SKIP IT FOR 23 DAYS <i>AND NOTHING MOVES.</i>", "show": "big", "big": "23", "small": "DAYS LEFT IN 2026", "dur": 2.0},
+    {"cap": "DO IT AND <b>ALL 5 STATS RISE.</b>", "show": "compare", "l": {"label": "SKIPPED", "fig": true}, "r": {"label": "2 MIN A DAY", "fig": true}, "dur": 2.0},
+    {"cap": "START TONIGHT. <b>NOT MONDAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "rebuild-this-winter-navy",
+   "hookId": "rebuild-this-winter",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE 2027", "kick": "YOUR WINTER ARC", "title": "QUIETLY REBUILD <b>YOUR LIFE THIS WINTER</b>", "sub": "One stat at a time →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "HIBERNATING", "text": "Dark by 5 PM. Couch by 6. Repeat.", "sub": "Winter quietly lowers every stat."},
+    {"kind": "point", "num": "01 / 05", "kick": "FAITH", "text": "Bible before phone. Every morning.", "sub": "First thing, not leftover thing."},
+    {"kind": "point", "num": "02 / 05", "kick": "STRENGTH", "text": "Train indoors 3 times a week.", "sub": "No weather excuses."},
+    {"kind": "point", "num": "03 / 05", "kick": "INTELLECT", "text": "Trade one show for one chapter.", "sub": "Long nights, more pages."},
+    {"kind": "point", "num": "04 / 05", "kick": "WEALTH", "text": "Write down every dollar this month.", "sub": "Start 2027 knowing your numbers."},
+    {"kind": "point", "num": "05 / 05", "kick": "HEART", "text": "Call one person you've been avoiding.", "sub": "Relationships are a stat too."},
+    {"kind": "point", "tone": "gold", "num": "ISAIAH 43:19", "kick": "SCRIPTURE", "text": "“Behold, I will do a new thing; now it shall spring forth…”", "sub": "Rebuilding starts quiet."},
+    {"kind": "cta", "title": "START TONIGHT.<br><b>NOT JANUARY.</b>", "text": "The System turns your winter arc into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH STAT FIRST?"}
+   ]
+  }
+ ]
+}
