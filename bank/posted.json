@@ -3681,6 +3681,141 @@
         "ig-story",
         "fb-story"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:00",
+      "id": "before-the-january-crowd-23",
+      "hook": "before-january-crowd",
+      "type": "slides",
+      "platforms": [
+        "tiktok",
+        "ig-story",
+        "fb-story"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "09:00",
+      "id": "draft-stats-screen-pov",
+      "hook": "stats-screen-pov",
+      "type": "montage",
+      "platforms": [
+        "tiktok-draft"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "10:00",
+      "id": "read-this-before-you-quit",
+      "hook": "verses-discipline",
+      "type": "explainer",
+      "platforms": [
+        "tiktok-draft",
+        "youtube",
+        "ig-story",
+        "fb-story"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "I'm with You – Avril Lavigne"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "12:00",
+      "id": "wealth-stat-23-days",
+      "hook": "money-stat",
+      "type": "slides",
+      "platforms": [
+        "tiktok",
+        "ig-story",
+        "fb-story"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "13:00",
+      "id": "draft-level-3-vs-50",
+      "hook": "comparison-trap",
+      "type": "explainer",
+      "platforms": [
+        "tiktok-draft"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "Coming Up Roses – Harry Styles"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "14:00",
+      "id": "mind-highest-stat",
+      "hook": "mind-stat",
+      "type": "video",
+      "platforms": [
+        "tiktok-draft",
+        "youtube",
+        "ig-story",
+        "fb-story"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "Numbers – TEMPOREX"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "16:00",
+      "id": "the-real-rich-whisper",
+      "hook": "dream-life-rich",
+      "type": "slides",
+      "platforms": [
+        "tiktok",
+        "ig-story",
+        "fb-story"
+      ],
+      "photos": [
+        "photos/library/faith-bibles-church-01.jpg",
+        "photos/library/faith-saved-by-god-couple-01.jpg",
+        "photos/library/family-mountains-behind-01.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:00",
+      "id": "draft-small-wins-xp",
+      "hook": "xp-small-wins",
+      "type": "video",
+      "platforms": [
+        "tiktok-draft"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "It's Time – Mariah Carey"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "18:00",
+      "id": "2-minutes-23-days",
+      "hook": "2-minute-rule",
+      "type": "explainer",
+      "platforms": [
+        "tiktok-draft",
+        "youtube",
+        "ig-story",
+        "fb-story"
+      ],
+      "audio": "sfx",
+      "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)",
+      "remixOf": "2-minute-rule"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "20:00",
+      "id": "rebuild-this-winter-navy",
+      "hook": "rebuild-this-winter",
+      "type": "slides",
+      "platforms": [
+        "tiktok",
+        "ig-story",
+        "fb-story"
+      ]
     }
   ]
 }

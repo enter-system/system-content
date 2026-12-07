@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-06 night run (for Dec 8, Tuesday)
+- Dec 7 was already fully scheduled, so this pack is Dec 8 (23 days left).
+- Data: Metricool TikTok posts Nov 29 – Dec 6 still returns only the same 8 rows (Nov 30 – Dec 2); Dec 3–6 posts aren't in yet. Still no shares or comments on any Dec post.
+- #1 2-minute-rule (Dec 2, "Do the 2-minute version"): 262 views, 12 likes. Tiny, doable action.
+- #2 1pct-rule (Dec 1, "30 days left. Do the math"): 259 views, 6 likes. A number in line one.
+- Remix: 2-minute-rule → 18:00 explainer "You don't have time? You have 2 minutes." New angle: one 2-minute quest per stat (pray, 20 push-ups, 2 pages, check balance, text one person).
+- Picks: before the January crowd, 3 × 3 = 9 workouts (08:00, 23-day countdown), read this before you quit, Gal 6:9 / Isa 40:31 (10:00 explainer), wealth stat $5 × 23 = $115 (12:00), protect your mind (14:00 video), "rich, to me…" whisper on the 3 library photos last used Nov 24 (16:00, the day's one photo slot), rebuild this winter, one stat per slide (20:00). Drafts: stats-screen POV (app screens), level 3 vs level 50 (Gal 6:4), small wins XP. Not enough 14+ day photos for a mood montage (most library photos open Dec 9–13). Next app post due ~Dec 10.
+- Sounds from socialpilot (Dec 1–10 list) + virlo December trends: I'm with You – Avril Lavigne, Numbers – TEMPOREX, Zay "Huss Huss Huss" chant, Jingle Bell Rock Brazil, Coming Up Roses – Harry Styles, It's Time – Mariah Carey. Skipped Housewife and Can I Ride (lyrics not checked as clean).
+
 ## 2026-12-05 night run (for Dec 7, Monday)
 - Data: Metricool TikTok posts Nov 28 – Dec 5 returned the same 8 rows (Nov 30 – Dec 2); Dec 3–5 posts still not in. No shares or comments on any Dec post.
 - #1 2-minute-rule (Dec 2, "Do the 2-minute version"): 262 views, 12 likes. Tiny, doable action.
