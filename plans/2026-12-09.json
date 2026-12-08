@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-09",
+ "note": "Nightly run (Mon Dec 7 night ET). Dec 8 already fully scheduled, so this is Wednesday Dec 9 (22 days left, 16 to Christmas). Inbox empty; the 14 library photos last used Nov 25 open today: 7 gritty ones for a 'winter arc' mood montage (18:00), 7 calm ones for the quiet-life essay (20:00, the day's one photo slideshow). Remix: 1pct-rule (259 views) as '1% of your day is 14 minutes' at 10:00. App post goes in the 09:00 draft.",
+ "posts": [
+  {
+   "id": "dont-wait-for-january-22",
+   "hookId": "new-year-before-new-year",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DON'T SCROLL PAST THIS",
+     "kick": "YOUR NEW YEAR",
+     "title": "DON'T WAIT FOR <b>JANUARY 1</b>",
+     "sub": "Your new year starts today →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "22",
+     "title": "DAYS LEFT<br>IN 2026",
+     "sub": "That's a head start, not a write-off."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "WAITING FOR A DATE",
+     "text": "22 days of nothing. Then starting from zero.",
+     "sub": "January doesn't hand out XP."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 04",
+     "kick": "PICK ONE STAT",
+     "text": "Choose the one that's lowest right now.",
+     "sub": "Faith, body, mind, wealth or heart."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 04",
+     "kick": "ONE QUEST A DAY",
+     "text": "Small enough to do on your worst day.",
+     "sub": "10 push-ups. 1 chapter. 1 call."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 04",
+     "kick": "TRACK IT",
+     "text": "Mark it done every night.",
+     "sub": "A streak you can see is one you keep."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 04",
+     "kick": "NEVER MISS TWICE",
+     "text": "Missed a day? Back on it tomorrow.",
+     "sub": "Grace, then get up."
+    },
+    {
+     "kind": "math",
+     "tone": "alert",
+     "kick": "DO THE MATH",
+     "big": "1 × 22",
+     "text": "One quest a day = 22 done before 2027."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "ECCLESIASTES 11:4",
+     "kick": "SCRIPTURE",
+     "text": "“He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.”",
+     "sub": "Stop waiting for perfect conditions."
+    },
+    {
+     "kind": "cta",
+     "title": "START TODAY.<br><b>NOT JANUARY.</b>",
+     "text": "The System turns one quest a day into XP. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHICH STAT FIRST?"
+    }
+   ]
+  },
+  {
+   "id": "one-percent-14-minutes",
+   "hookId": "1pct-rule",
+   "remixOf": "1pct-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "STOP SAYING <i>YOU'RE TOO BUSY.</i>",
+     "show": "none",
+     "dur": 1.7
+    },
+    {
+     "cap": "A DAY HAS <b>1,440 MINUTES.</b>",
+     "show": "big",
+     "big": "1440",
+     "small": "MINUTES IN A DAY",
+     "dur": 1.9
+    },
+    {
+     "cap": "1% OF THAT IS <b>14 MINUTES.</b>",
+     "show": "big",
+     "big": "14",
+     "small": "MINUTES",
+     "dur": 1.8
+    },
+    {
+     "cap": "FAITH: <b>PRAY AND READ.</b> 5 MIN.",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      5,
+      2,
+      2,
+      2,
+      2
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "BODY: <b>MOVE.</b> 5 MIN.",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      5,
+      2,
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      5,
+      5,
+      2,
+      2,
+      2
+     ],
+     "dur": 1.7
+    },
+    {
+     "cap": "MIND: <b>PLAN TOMORROW.</b> 4 MIN.",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      5,
+      5,
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      5,
+      5,
+      5,
+      2,
+      2
+     ],
+     "dur": 1.8
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "SKIP IT FOR 22 DAYS <i>AND 5 HOURS ARE GONE.</i>",
+     "show": "big",
+     "big": "5",
+     "small": "HOURS",
+     "dur": 2.1
+    },
+    {
+     "cap": "DO IT AND <b>START 2027 AHEAD.</b>",
+     "show": "compare",
+     "l": {
+      "label": "SKIPPED",
+      "fig": true
+     },
+     "r": {
+      "label": "14 MIN A DAY",
+      "fig": true
+     },
+     "dur": 2.0
+    },
+    {
+     "cap": "14 MINUTES. <b>START NOW.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "fast-from-one-thing",
+   "hookId": "fasting-discipline",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "CHECK YOURSELF RIGHT NOW",
+     "kick": "FAITH STAT",
+     "title": "WHAT CAN'T YOU <b>GO A DAY WITHOUT?</b>",
+     "sub": "That's what to fast from →"
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "NEVER SAYING NO",
+     "text": "If you can't say no to it, it's in charge.",
+     "sub": "Cravings get louder when you feed them."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 04",
+     "kick": "NAME IT",
+     "text": "Phone, sugar, social media, shows.",
+     "sub": "The thing you reach for first."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 04",
+     "kick": "PICK A WINDOW",
+     "text": "One day this week. Morning to evening.",
+     "sub": "Food fast? Check with your doctor first."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 04",
+     "kick": "PRAY INSTEAD",
+     "text": "Every time you want it, pray.",
+     "sub": "The craving becomes a reminder."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 04",
+     "kick": "KEEP IT QUIET",
+     "text": "Don't announce it. Just do it.",
+     "sub": "It's between you and God."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "MATTHEW 6:17-18",
+     "kick": "SCRIPTURE",
+     "text": "“But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast…”",
+     "sub": "Fast in secret."
+    },
+    {
+     "kind": "cta",
+     "title": "PICK THE DAY.<br><b>TODAY.</b>",
+     "text": "The System turns faith habits into daily quests. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT ARE YOU FASTING FROM?"
+    }
+   ]
+  },
+  {
+   "id": "stack-it-or-forget-it",
+   "hookId": "habit-stack",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "STACK IT<br>OR YOU'LL<br><b>FORGET IT.</b>",
+   "scenes": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "call-them-before-christmas",
+   "hookId": "one-conversation",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DO THIS BEFORE CHRISTMAS",
+     "kick": "HEART STAT",
+     "title": "CALL THEM <b>BEFORE CHRISTMAS</b>",
+     "sub": "You already know who →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "16",
+     "title": "DAYS UNTIL<br>CHRISTMAS",
+     "sub": "Enough time, if you start today."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "WAITING FOR THEM",
+     "text": "You both wait. Another year goes by.",
+     "sub": "Silence gets harder to break."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 04",
+     "kick": "WRITE ONE NAME",
+     "text": "The person you keep thinking about.",
+     "sub": "Not safe to reach out? Pray for them instead."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 04",
+     "kick": "GO FIRST",
+     "text": "Send a short text today.",
+     "sub": "“Thinking of you. Can we talk?”"
+    },
+    {
+     "kind": "point",
+     "num": "03 / 04",
+     "kick": "LISTEN MORE",
+     "text": "You don't have to win the call.",
+     "sub": "Ask, then listen."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 04",
+     "kick": "PRAY FIRST",
+     "text": "Pray for them before you dial.",
+     "sub": "It softens your heart first."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "ROMANS 12:18",
+     "kick": "SCRIPTURE",
+     "text": "“If it be possible, as much as lieth in you, live peaceably with all men.”",
+     "sub": "Do your part. Leave the rest to God."
+    },
+    {
+     "kind": "cta",
+     "title": "TEXT THEM TODAY.<br><b>NOT CHRISTMAS EVE.</b>",
+     "text": "The System makes relationships a stat: Heart. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHO CAME TO MIND?"
+    }
+   ]
+  },
+  {
+   "id": "winter-arc-mood",
+   "hookId": "winter-arc-mood",
+   "time": "18:00",
+   "type": "montage",
+   "mood": true,
+   "word": "winter arc",
+   "dur": 0.9,
+   "speed": 1,
+   "end": false,
+   "frames": [
+    {
+     "photo": "photos/library/body-fog-run-behind-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-dark-gym-rest-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-hooded-gym-01.jpg"
+    },
+    {
+     "photo": "photos/library/identity-night-luggage-walk-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-fog-run-masked-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-dark-kitchen-back-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-gym-towel-rest-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-fog-run-behind-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-dark-gym-rest-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-hooded-gym-01.jpg"
+    },
+    {
+     "photo": "photos/library/identity-night-luggage-walk-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-fog-run-masked-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-dark-kitchen-back-01.jpg"
+    },
+    {
+     "photo": "photos/library/body-gym-towel-rest-01.jpg"
+    }
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "become-unbothered",
+   "hookId": "become-unbothered",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/wealth-city-desk-01.jpg",
+     "y": 44,
+     "title": "How to become unbothered."
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/faith-alarm-phone-bed-01.jpg",
+     "y": 42,
+     "title": "Don't open the phone first",
+     "paras": [
+      "Their opinions can wait. Talk to God first."
+     ]
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/mind-laptop-breakfast-book-01.jpg",
+     "y": 42,
+     "title": "Feed your mind on purpose",
+     "paras": [
+      "Read what builds you. Mute what drains you."
+     ]
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/mind-hooded-window-sea-01.jpg",
+     "y": 42,
+     "title": "Stop explaining yourself",
+     "paras": [
+      "Not everyone needs the full story."
+     ]
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/mind-desk-night-discipline-01.jpg",
+     "y": 42,
+     "title": "Keep a quiet plan",
+     "paras": [
+      "Write tomorrow down. Then rest."
+     ]
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/wealth-snow-drive-pov-01.jpg",
+     "y": 42,
+     "title": "Cast your care",
+     "paras": [
+      "“Casting all your care upon him; for he careth for you.” 1 Peter 5:7"
+     ]
+    },
+    {
+     "kind": "essay",
+     "mono": true,
+     "small": true,
+     "bg": "photos/library/wealth-plane-laptop-01.jpg",
+     "y": 42,
+     "title": "Let your work talk",
+     "paras": [
+      "No announcements. Just results."
+     ]
+    },
+    {
+     "kind": "logo",
+     "sub": "COMING SOON"
+    }
+   ]
+  }
+ ]
+}

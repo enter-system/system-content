@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-09",
+ "posts": [
+  {
+   "id": "draft-habits-gave-xp",
+   "hookId": "level-system",
+   "time": "09:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "WHAT IF YOUR HABITS<br>GAVE YOU<br><b>XP?</b>",
+   "frames": [
+    {
+     "photo": "photos/app/01-home-level-up.jpg",
+     "text": "Level <b>up.</b>"
+    },
+    {
+     "photo": "photos/app/07-guided-stretch.jpg",
+     "text": "Daily <b>quests.</b>"
+    },
+    {
+     "photo": "photos/app/05-scripture-game.jpg",
+     "text": "Faith <b>XP.</b>"
+    },
+    {
+     "photo": "photos/app/03-kicked-up-a-notch.jpg",
+     "text": "Kick it up a <b>notch.</b>"
+    },
+    {
+     "photo": "photos/app/02-streak.jpg",
+     "text": "Keep the <b>streak.</b>"
+    },
+    {
+     "photo": "photos/app/08-your-world.jpg",
+     "text": "Coming <b>soon.</b>"
+    }
+   ],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+  },
+  {
+   "id": "draft-john-before-2027",
+   "hookId": "bible-plan",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "READ THIS <i>BEFORE 2027.</i>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "THE GOSPEL OF JOHN HAS <b>21 CHAPTERS.</b>",
+     "show": "big",
+     "big": "21",
+     "small": "CHAPTERS",
+     "dur": 1.9
+    },
+    {
+     "cap": "THERE ARE <b>22 DAYS LEFT</b> IN 2026.",
+     "show": "big",
+     "big": "22",
+     "small": "DAYS LEFT",
+     "dur": 1.9
+    },
+    {
+     "cap": "ONE CHAPTER A DAY. <b>DONE BEFORE 2027.</b>",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "SCROLL INSTEAD <i>AND 2026 ENDS WITH NOTHING READ.</i>",
+     "show": "crowd",
+     "glow": false,
+     "dur": 2.1
+    },
+    {
+     "cap": "\"IN THE BEGINNING WAS THE WORD\" <b>JOHN 1:1</b>",
+     "show": "none",
+     "dur": 2.1
+    },
+    {
+     "cap": "10 MINUTES A DAY. <b>FAITH STAT RISES.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "fill": [
+      8,
+      3,
+      3,
+      3,
+      3
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "START CHAPTER 1 <b>TONIGHT.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "draft-motivation-leaves",
+   "hookId": "discipline-vs-motivation",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "MOTIVATION LEAVES.<br>DISCIPLINE<br><b>STAYS.</b>",
+   "scenes": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  }
+ ]
+}
