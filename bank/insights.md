@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-07 night run (for Dec 9, Wednesday)
+- Dec 8 was already fully scheduled, so this pack is Dec 9 (22 days left, 16 to Christmas).
+- Data: Metricool TikTok posts Nov 30 – Dec 7 still returns only the same 8 rows (Nov 30 – Dec 2); Dec 3–7 posts aren't in yet. Still no shares or comments.
+- #1 2-minute-rule (Dec 2, "Do the 2-minute version"): 262 views, 12 likes. Tiny, doable action.
+- #2 1pct-rule (Dec 1, "30 days left. Do the math"): 259 views, 6 likes. A number in line one.
+- Remix: 1pct-rule → 10:00 explainer "1% of your day is 14 minutes" (1,440 min/day; 14 × 22 days ≈ 5 hours). 2-minute-rule was remixed Dec 8.
+- Picks: don't wait for January 1, 22-day countdown + 1 × 22 (08:00), fast from one thing, Matt 6:17-18 (12:00), habit stacking (14:00 video), call them before Christmas, 16-day countdown + Rom 12:18 (16:00), "winter arc" mood montage on the 7 gritty Nov 25 library photos (18:00), "How to become unbothered" quiet-life essay on the 7 calm ones (20:00). Drafts: what if your habits gave you XP (app screens, the app post), John's 21 chapters in 22 days, motivation leaves / discipline stays.
+- Sounds from socialpilot (Dec 1–10) + virlo December trends: Numbers – TEMPOREX, Huss Huss Huss – Zay, The Night We Met instrumental ("Nostalgic POV"), Jingle Bell Rock Brazil, I'm with You – Avril Lavigne, It's Time – Mariah Carey. Skipped Housewife and Can I Ride (lyrics not checked as clean).
+
 ## 2026-12-06 night run (for Dec 8, Tuesday)
 - Dec 7 was already fully scheduled, so this pack is Dec 8 (23 days left).
 - Data: Metricool TikTok posts Nov 29 – Dec 6 still returns only the same 8 rows (Nov 30 – Dec 2); Dec 3–6 posts aren't in yet. Still no shares or comments on any Dec post.
