@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-10",
+ "posts": [
+  {
+   "id": "draft-life-into-a-game",
+   "hookId": "building-in-public",
+   "time": "09:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "I'M BUILDING AN APP<br>THAT TURNS YOUR LIFE<br><b>INTO A GAME.</b>",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Build your <b>character.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "Quests from your <b>weakest stats.</b>"},
+    {"photo": "photos/app/06-recovery-map.jpg", "text": "Track your <b>recovery.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Remember your <b>people.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Keep the <b>streak.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "draft-signs-leveling-up",
+   "hookId": "signs-leveling-up",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOU'RE LEVELING UP <i>EVEN IF IT DOESN'T FEEL LIKE IT.</i>", "show": "none", "dur": 2.0},
+    {"cap": "SIGN 1: <b>YOU NOTICE WHEN YOU SKIP.</b>", "show": "none", "dur": 1.8},
+    {"cap": "SIGN 2: <b>YOUR EXCUSES GOT QUIETER.</b>", "show": "none", "dur": 1.8},
+    {"cap": "SIGN 3: <b>YOU PRAY BEFORE YOU PANIC.</b>", "show": "none", "dur": 1.9},
+    {"cap": "SIGN 4: <b>OLD HABITS FEEL BORING.</b>", "show": "none", "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "MOST PEOPLE <i>QUIT RIGHT HERE.</i>", "show": "crowd", "glow": false, "dur": 1.8},
+    {"cap": "SLOW PROGRESS <b>IS STILL XP.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [5, 4, 5, 4, 5], "dur": 1.9},
+    {"cap": "KEEP GOING. <b>21 DAYS LEFT.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "draft-one-thing-today",
+   "hookId": "1-thing-today",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "ONLY DO<br>ONE THING TODAY?<br><b>DO THIS.</b>",
+   "scenes": [0, 2, 3, 5],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+  }
+ ]
+}

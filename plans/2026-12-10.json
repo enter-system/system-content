@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-10",
+ "note": "Nightly run (Tue Dec 8 night ET). Dec 9 already fully scheduled, so this is Thursday Dec 10 (21 days left, 15 to Christmas). Inbox empty; the 4 library photos last used Nov 26 open today for the one photo slot (20:00 whisper). Remix: prayer-list (268 views, 17 likes, the week's leader) as an 18:00 explainer 'one name a day until Christmas'. App post goes in the 09:00 draft.",
+ "posts": [
+  {
+   "id": "money-check-before-christmas",
+   "hookId": "budget-quest",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE YOU BUY ONE MORE GIFT", "kick": "WEALTH STAT", "title": "CHECK YOUR MONEY <b>BEFORE CHRISTMAS DOES</b>", "sub": "One money check. 15 minutes →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "21", "title": "DAYS LEFT<br>IN 2026", "sub": "Finish the year with a plan."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SPENDING WITHOUT A NUMBER", "text": "No limit means December decides for you.", "sub": "January gets the bill."},
+    {"kind": "point", "num": "01 / 04", "kick": "WRITE THE GIFT LIST", "text": "Every name. One price cap each.", "sub": "Decide before the store does."},
+    {"kind": "point", "num": "02 / 04", "kick": "THE 50 / 30 / 20 CHECK", "text": "Needs 50%. Wants 30%. Save 20%.", "sub": "Rough is fine. Just look."},
+    {"kind": "point", "num": "03 / 04", "kick": "TRACK FOR 21 DAYS", "text": "Write down every purchase until Dec 31.", "sub": "Your notes app works."},
+    {"kind": "point", "num": "04 / 04", "kick": "GIVE FIRST", "text": "Set aside your giving before the shopping.", "sub": "Generous on purpose."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "$10 × 21", "text": "Skip one $10 impulse buy a day = $210 by 2027."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 21:5", "kick": "SCRIPTURE", "text": "“The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want.”", "sub": "Plan it. Don't rush it."},
+    {"kind": "cta", "title": "SET THE CAP TODAY.<br><b>NOT IN JANUARY.</b>", "text": "The System makes money a stat: Wealth. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR GIFT CAP?"}
+   ]
+  },
+  {
+   "id": "21-days-21-reps",
+   "hookId": "30-days",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "21 DAYS LEFT <i>IN 2026.</i>", "show": "big", "big": "21", "small": "DAYS LEFT", "dur": 1.8},
+    {"cap": "MOST PEOPLE <i>WRITE THEM OFF.</i>", "show": "crowd", "glow": false, "dur": 1.7},
+    {"cap": "\"I'LL START <i>IN JANUARY.</i>\"", "show": "none", "dur": 1.6},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "ON JANUARY 1 <i>YOU'RE THE SAME PERSON.</i>", "show": "compare", "l": {"label": "TODAY", "fig": true}, "r": {"label": "JAN 1 (WAITED)", "fig": true}, "dur": 2.1},
+    {"cap": "OR: <b>21 DAYS. 21 REPS.</b>", "show": "big", "big": "21", "small": "REPS", "dur": 1.8},
+    {"cap": "ONE QUEST A DAY. <b>STATS RISE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [5, 5, 4, 4, 5], "dur": 1.9},
+    {"cap": "YOU WALK INTO 2027 <b>ALREADY MOVING.</b>", "show": "compare", "l": {"label": "WAITED", "fig": true}, "r": {"label": "21 REPS", "fig": true}, "dur": 2.1},
+    {"cap": "REP 1. <b>TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "luke-before-christmas",
+   "hookId": "advent-luke-plan",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "START THIS TONIGHT", "kick": "FAITH STAT", "title": "READ LUKE <b>BEFORE CHRISTMAS</b>", "sub": "24 chapters. 15 days →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "15", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "Enough time, if you start today."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "ONLY HEARING IT ONCE A YEAR", "text": "Another Christmas without reading the story yourself.", "sub": "Don't let the season pass you."},
+    {"kind": "point", "num": "01 / 04", "kick": "2 CHAPTERS A DAY", "text": "About 15 minutes. Morning or night.", "sub": "Luke 1 and 2 tonight."},
+    {"kind": "point", "num": "02 / 04", "kick": "SAME TIME, SAME PLACE", "text": "Attach it to coffee or bedtime.", "sub": "No decision needed."},
+    {"kind": "point", "num": "03 / 04", "kick": "WRITE ONE LINE", "text": "One verse that stood out, every day.", "sub": "Your own Christmas journal."},
+    {"kind": "point", "num": "04 / 04", "kick": "BEHIND? CATCH UP", "text": "Missed a day? Read 3 tomorrow.", "sub": "Grace, then get back on it."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "2 × 12", "text": "2 chapters a day = Luke done by Dec 21."},
+    {"kind": "point", "tone": "gold", "num": "LUKE 2:11", "kick": "SCRIPTURE", "text": "“For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”", "sub": "Read it in context this year."},
+    {"kind": "cta", "title": "LUKE 1 TONIGHT.<br><b>NOT CHRISTMAS EVE.</b>", "text": "The System turns Bible reading into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · COMMENT “LUKE 1”"}
+   ]
+  },
+  {
+   "id": "body-keeps-score",
+   "hookId": "body-stat",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "YOUR BODY<br>KEEPS<br><b>SCORE.</b>",
+   "scenes": [0, 1, 4, 5],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "morning-decided-tonight",
+   "hookId": "night-routine",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TONIGHT", "kick": "NIGHT ROUTINE", "title": "YOUR MORNING <b>IS DECIDED TONIGHT</b>", "sub": "4 steps before bed →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SCROLLING UNTIL 1 AM", "text": "Late phone. Late alarm. Rushed day.", "sub": "Then you repeat it."},
+    {"kind": "point", "num": "01 / 04", "kick": "PLAN TOMORROW", "text": "Write 3 quests for tomorrow.", "sub": "Takes 3 minutes."},
+    {"kind": "point", "num": "02 / 04", "kick": "PHONE OUT OF REACH", "text": "Charge it across the room.", "sub": "The alarm makes you stand up."},
+    {"kind": "point", "num": "03 / 04", "kick": "SET IT OUT", "text": "Gym clothes, Bible, keys. Ready.", "sub": "Fewer choices in the morning."},
+    {"kind": "point", "num": "04 / 04", "kick": "PRAY, THEN SLEEP", "text": "End the day with God, not the feed.", "sub": "Lights out on time."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "21", "text": "21 nights left in 2026 = 21 better mornings."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 4:8", "kick": "SCRIPTURE", "text": "“I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.”", "sub": "Rest is part of the plan."},
+    {"kind": "cta", "title": "START TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System turns your routine into daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH STEP DO YOU SKIP?"}
+   ]
+  },
+  {
+   "id": "one-name-a-day-christmas",
+   "hookId": "prayer-list",
+   "remixOf": "prayer-list",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOU SAID <i>\"I'LL PRAY FOR YOU.\"</i>", "show": "none", "dur": 1.8},
+    {"cap": "THEN YOU <i>FORGOT.</i>", "show": "crowd", "glow": false, "dur": 1.5},
+    {"cap": "15 DAYS <b>UNTIL CHRISTMAS.</b>", "show": "big", "big": "15", "small": "DAYS", "dur": 1.8},
+    {"cap": "PRAY FOR <b>ONE PERSON A DAY.</b>", "show": "none", "dur": 1.7},
+    {"cap": "WRITE 15 NAMES <b>TONIGHT.</b>", "show": "big", "big": "15", "small": "NAMES", "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "NOBODY ELSE <i>MAY BE PRAYING FOR THEM.</i>", "show": "crowd", "glow": false, "dur": 2.0},
+    {"cap": "\"PRAY ONE FOR ANOTHER\" <b>JAMES 5:16</b>", "show": "none", "dur": 2.0},
+    {"cap": "FAITH AND HEART <b>STATS RISE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 2], "fill": [7, 3, 3, 3, 7], "dur": 1.9},
+    {"cap": "FIRST NAME. <b>RIGHT NOW.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "2027-god-willing-whisper",
+   "hookId": "god-willing-2027",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "whisper", "bg": "photos/library/wealth-skyline-cars-behind-01.jpg", "text": "2027, God willing.", "y": 22},
+    {"kind": "whisper", "bg": "photos/library/family-couple-house-cars-behind-01.jpg", "text": "a home that prays together.", "y": 20},
+    {"kind": "whisper", "bg": "photos/library/body-cooking-night-back-01.jpg", "text": "slow nights. clean food.", "y": 22},
+    {"kind": "whisper", "bg": "photos/library/wealth-lake-robe-laptop-01.jpg", "text": "peace over pressure.", "y": 30},
+    {"kind": "cta", "title": "PRAY FOR IT.<br><b>THEN BUILD IT.</b>", "text": "Faith, body, money and family as daily quests. The System. <b>Coming soon.</b>", "sub": "FOLLOW TO JOIN"}
+   ]
+  }
+ ]
+}
