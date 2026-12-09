@@ -3964,6 +3964,136 @@
     "photos/library/wealth-snow-drive-pov-01.jpg",
     "photos/library/wealth-plane-laptop-01.jpg"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:00",
+   "id": "money-check-before-christmas",
+   "hook": "budget-quest",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:00",
+   "id": "draft-life-into-a-game",
+   "hook": "building-in-public",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00",
+   "id": "21-days-21-reps",
+   "hook": "30-days",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:00",
+   "id": "luke-before-christmas",
+   "hook": "advent-luke-plan",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:00",
+   "id": "draft-signs-leveling-up",
+   "hook": "signs-leveling-up",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:00",
+   "id": "body-keeps-score",
+   "hook": "body-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:00",
+   "id": "morning-decided-tonight",
+   "hook": "night-routine",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:00",
+   "id": "draft-one-thing-today",
+   "hook": "1-thing-today",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:00",
+   "id": "one-name-a-day-christmas",
+   "hook": "prayer-list",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne",
+   "remixOf": "prayer-list"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:00",
+   "id": "2027-god-willing-whisper",
+   "hook": "god-willing-2027",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "photos": [
+    "photos/library/wealth-skyline-cars-behind-01.jpg",
+    "photos/library/family-couple-house-cars-behind-01.jpg",
+    "photos/library/body-cooking-night-back-01.jpg",
+    "photos/library/wealth-lake-robe-laptop-01.jpg"
+   ]
   }
  ]
 }

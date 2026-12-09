@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-08 night run (for Dec 10, Thursday)
+- Dec 9 was already fully scheduled, so this pack is Dec 10 (21 days left, 15 to Christmas). Auto-posting on Metricool (20 scheduled items: 7 TikTok, 3 YouTube Shorts, 7 IG/FB Stories, 3 TikTok drafts).
+- Data: Metricool TikTok posts Dec 1–8 still returns only the Dec 1–2 rows; Dec 3+ posts aren't in yet. Still no shares or comments.
+- #1 prayer-list (Dec 2, "I'll pray for you… then you forget"): 268 views, 17 likes (6.3%). Personal faith habit with a named failure everyone recognises.
+- #2 2-minute-rule (Dec 2, "Do the 2-minute version"): 262 views, 12 likes. Tiny, doable action. (1pct-rule 260 / 6 close behind.)
+- Remix: prayer-list → 18:00 explainer "15 days to Christmas: pray for one person a day, write 15 names tonight" (James 5:16).
+- Picks: money check before Christmas, 21-day countdown + $10 × 21 (08:00), 21 days = 21 reps (10:00 explainer), read Luke before Christmas, 2 × 12 = done Dec 21 (12:00), your body keeps score (14:00 video), your morning is decided tonight + Psalm 4:8 (16:00), "2027, God willing" whisper on the 4 library photos last used Nov 26 (20:00, the day's one photo slot; new hook god-willing-2027). Drafts: building an app that turns your life into a game (app screens, the app post), signs you're leveling up, only do one thing today.
+- Sounds from socialpilot (Dec 1–10) + virlo December trends: Numbers – TEMPOREX, Huss Huss Huss – Zay, I'm with You – Avril Lavigne, It's Time – Mariah Carey, The Night We Met instrumental, Jingle Bell Rock Brazil. Skipped Housewife and Can I Ride (lyrics not checked as clean).
+
 ## 2026-12-07 night run (for Dec 9, Wednesday)
 - Dec 8 was already fully scheduled, so this pack is Dec 9 (22 days left, 16 to Christmas).
 - Data: Metricool TikTok posts Nov 30 – Dec 7 still returns only the same 8 rows (Nov 30 – Dec 2); Dec 3–7 posts aren't in yet. Still no shares or comments.
