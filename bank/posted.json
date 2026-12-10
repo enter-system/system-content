@@ -4094,6 +4094,147 @@
     "photos/library/body-cooking-night-back-01.jpg",
     "photos/library/wealth-lake-robe-laptop-01.jpg"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:00",
+   "id": "stop-saying-monday-friday",
+   "hook": "start-monday-lie",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:00",
+   "id": "draft-life-became-rpg",
+   "hook": "life-rpg",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "It's Time – Mariah Carey",
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:00",
+   "id": "weakest-stat-20-days",
+   "hook": "5-stats-2027",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Numbers – TEMPOREX",
+   "remixOf": "5-stats-2027"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:00",
+   "id": "quiet-time-keeps-getting-skipped",
+   "hook": "quiet-time-table",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "13:00",
+   "id": "draft-dont-miss-two",
+   "hook": "never-miss-twice",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne",
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "14:00",
+   "id": "phone-farming-your-xp",
+   "hook": "dopamine-reset",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "16:00",
+   "id": "money-leaks-on-weekends",
+   "hook": "stats-boring-money",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "17:00",
+   "id": "draft-day-1-or-one-day",
+   "hook": "streak-day-1",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)",
+   "manual": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "18:00",
+   "id": "one-hard-thing-before-8",
+   "hook": "cold-shower",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:00",
+   "id": "quietly-win-last-20-days",
+   "hook": "finish-2026-quietly",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "photos": [
+    "photos/library/wealth-pool-breakfast-laptop-01.jpg",
+    "photos/library/faith-bible-table-pov-01.jpg",
+    "photos/library/body-treadmill-garage-01.jpg",
+    "photos/library/body-meal-prep-plan-01.jpg",
+    "photos/library/wealth-cafe-cars-pov-01.jpg"
+   ]
   }
  ]
 }

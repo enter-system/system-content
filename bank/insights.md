@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-09 night run (for Dec 11, Friday)
+- Dec 10 was already fully scheduled, so this pack is Dec 11 (20 days left, 14 to Christmas, 3 Mondays left).
+- **Metricool scheduling failed:** "the blog has already reached the limit of 200 posts scheduled for the month" (failed twice). Nothing for Dec 11 is on Metricool; the whole pack went to Nahum by hand (logged `manual: true`). Each day uses 20 Metricool items (7 TikTok + 3 YouTube + 7 Stories + 3 drafts), so 200/month runs out around the 10th. Dec 12+ will hit the same wall until the plan is upgraded or the count resets Jan 1.
+- Data: Metricool TikTok posts Dec 2–9 still returns only the Dec 2 rows; Dec 3+ aren't in yet. Still no shares or comments.
+- #1 prayer-list (Dec 2): 268 views, 17 likes. #2 2-minute-rule (Dec 2): 262 views, 12 likes. Both already remixed (Dec 10, Dec 8).
+- Remix: #3 row, 5-stats-2027 ("Grade your 5 stats", 150 views / 4 likes) → 10:00 explainer "20 days left. Give your weakest stat all 20."
+- Picks: stop saying "I'll start Monday", 20 vs 17 days (08:00, countdown), quiet time keeps getting skipped, 10 × 14 = 140 min (12:00), phone is farming your XP (14:00 video), money leaks on weekends, $25 × 2 (16:00, 14-day countdown), one hard thing before 8 AM (18:00 explainer), "How to quietly win the last 20 days of 2026" essay on the 5 library photos last used Nov 27 (20:00, the day's one photo slot). Drafts: POV your life became an RPG (app screens), don't miss two, day 1 or one day.
+- Sounds from socialpilot (Dec 1–10) + virlo (Dec 9): Numbers – TEMPOREX, The Night We Met instrumental, Huss Huss Huss – Zay, It's Time – Mariah Carey, I'm with You – Avril Lavigne, Jingle Bell Rock Brazil. Skipped Housewife, Can I Ride and SZA's Living So Good (lyrics not checked as clean).
+
 ## 2026-12-08 night run (for Dec 10, Thursday)
 - Dec 9 was already fully scheduled, so this pack is Dec 10 (21 days left, 15 to Christmas). Auto-posting on Metricool (20 scheduled items: 7 TikTok, 3 YouTube Shorts, 7 IG/FB Stories, 3 TikTok drafts).
 - Data: Metricool TikTok posts Dec 1–8 still returns only the Dec 1–2 rows; Dec 3+ posts aren't in yet. Still no shares or comments.
