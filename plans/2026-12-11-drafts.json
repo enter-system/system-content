@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-11",
+ "posts": [
+  {
+   "id": "draft-life-became-rpg",
+   "hookId": "life-rpg",
+   "time": "09:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "POV: YOUR LIFE<br>JUST BECAME<br><b>AN RPG.</b>",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Choose your <b>form.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Scripture becomes <b>a quest.</b>"},
+    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Training gives <b>XP.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Streaks <b>kick it up.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Your people are <b>your party.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "draft-dont-miss-two",
+   "hookId": "never-miss-twice",
+   "time": "13:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "MISSED A DAY? <i>DON'T MISS TWO.</i>", "show": "none", "dur": 1.9},
+    {"cap": "ONE MISS <b>IS AN ACCIDENT.</b>", "show": "none", "dur": 1.6},
+    {"cap": "TWO MISSES <i>IS A NEW HABIT.</i>", "show": "none", "dur": 1.7},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "ONE MISS BECOMES <i>A WEEK.</i>", "show": "big", "big": "7", "small": "DAYS", "dur": 1.7},
+    {"cap": "A WEEK BECOMES <i>\"I'LL START IN JANUARY.\"</i>", "show": "crowd", "glow": false, "dur": 2.0},
+    {"cap": "SO SHRINK IT. <b>2 MINUTES COUNTS.</b>", "show": "none", "dur": 1.7},
+    {"cap": "ONE PAGE. ONE PRAYER. <b>ONE WALK.</b>", "show": "none", "dur": 1.8},
+    {"cap": "STREAK SURVIVES. <b>STATS RISE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [5, 5, 4, 4, 5], "dur": 1.9},
+    {"cap": "MISSED TODAY? <b>2 MINUTES. NOW.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "draft-day-1-or-one-day",
+   "hookId": "streak-day-1",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "DAY 1<br>OR ONE DAY.<br><b>YOU DECIDE.</b>",
+   "scenes": [0, 3, 4, 5],
+   "tiktokSound": "Jingle Bell Rock Brazil (funk remix)"
+  }
+ ]
+}

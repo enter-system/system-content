@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-11",
+ "note": "Nightly run (Wed Dec 9 night ET). Dec 10 already fully scheduled, so this is Friday Dec 11 (20 days left, 14 to Christmas, 3 Mondays left). Inbox empty; the 5 library photos last used Nov 27 open today for the one photo slot (20:00 essay). Metricool still only returns Dec 2 rows: prayer-list (remixed Dec 10) and 2-minute-rule (remixed Dec 8) lead, so the remix is the #3 row, 5-stats-2027 ('Grade your 5 stats', 150 views) as the 10:00 explainer. Next app post due ~Dec 13.",
+ "posts": [
+  {
+   "id": "stop-saying-monday-friday",
+   "hookId": "start-monday-lie",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "CONSISTENCY", "title": "STOP SAYING <b>“I'LL START MONDAY”</b>", "sub": "It's Friday. Read this →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "20", "title": "DAYS LEFT<br>IN 2026", "sub": "Only 3 Mondays left."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE MONDAY LOOP", "text": "Wait for Monday. Skip the weekend. Repeat.", "sub": "That's how a year disappears."},
+    {"kind": "point", "num": "01 / 04", "kick": "START TONIGHT", "text": "One small quest before bed.", "sub": "Monday you is still you."},
+    {"kind": "point", "num": "02 / 04", "kick": "PROTECT SATURDAY", "text": "Same wake time as a weekday.", "sub": "No 11 AM restart."},
+    {"kind": "point", "num": "03 / 04", "kick": "SUNDAY IS PLAN DAY", "text": "Church, rest, then plan the week.", "sub": "15 minutes is enough."},
+    {"kind": "point", "num": "04 / 04", "kick": "KEEP ONE STREAK ALIVE", "text": "Pick one habit. Do it all weekend.", "sub": "2 minutes still counts."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "20 vs 17", "text": "Start tonight: 20 days. Wait for Monday: 17."},
+    {"kind": "point", "tone": "gold", "num": "ECCLESIASTES 11:4", "kick": "SCRIPTURE", "text": "“He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.”", "sub": "Perfect conditions never come."},
+    {"kind": "cta", "title": "START TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System turns your days into quests and streaks. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT ARE YOU STARTING?"}
+   ]
+  },
+  {
+   "id": "weakest-stat-20-days",
+   "hookId": "5-stats-2027",
+   "remixOf": "5-stats-2027",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "20 DAYS LEFT <i>IN 2026.</i>", "show": "big", "big": "20", "small": "DAYS LEFT", "dur": 1.8},
+    {"cap": "GRADE YOUR 5 STATS. <b>BE HONEST.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [0, 0, 0, 0, 0], "fill": [6, 3, 5, 2, 4], "dur": 2.0},
+    {"cap": "ONE OF THEM <i>IS DRAGGING THE REST.</i>", "show": "none", "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "IGNORE IT AND <i>2027 STARTS THE SAME.</i>", "show": "compare", "l": {"label": "TODAY", "fig": true}, "r": {"label": "JAN 1 (IGNORED)", "fig": true}, "dur": 2.1},
+    {"cap": "GIVE YOUR WEAKEST STAT <b>ALL 20 DAYS.</b>", "show": "big", "big": "20", "small": "QUESTS", "dur": 1.9},
+    {"cap": "ONE QUEST A DAY. <b>THAT'S IT.</b>", "show": "none", "dur": 1.6},
+    {"cap": "WEAK STAT RISES. <b>THE REST FOLLOW.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [6, 3, 5, 2, 4], "fill": [7, 4, 6, 6, 5], "dur": 2.0},
+    {"cap": "COMMENT YOUR <b>WEAKEST STAT.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "quiet-time-keeps-getting-skipped",
+   "hookId": "quiet-time-table",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "FAITH STAT", "title": "YOUR QUIET TIME <b>KEEPS GETTING SKIPPED</b>", "sub": "Fix the setup, not your willpower →"},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "PHONE FIRST, GOD LATER", "text": "Later turns into never.", "sub": "Then guilt. Then repeat."},
+    {"kind": "point", "num": "01 / 04", "kick": "SAME CHAIR", "text": "One spot. Bible already open.", "sub": "Set it up tonight."},
+    {"kind": "point", "num": "02 / 04", "kick": "BEFORE THE PHONE", "text": "Phone stays across the room.", "sub": "Pray first. Scroll later."},
+    {"kind": "point", "num": "03 / 04", "kick": "SMALL ON PURPOSE", "text": "One chapter. One prayer. 10 minutes.", "sub": "Short and daily beats long and rare."},
+    {"kind": "point", "num": "04 / 04", "kick": "WRITE ONE LINE", "text": "One verse. One sentence back to God.", "sub": "A notebook is enough."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "10 × 14", "text": "10 minutes a day until Christmas = 140 minutes with God."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 5:3", "kick": "SCRIPTURE", "text": "“My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up.”", "sub": "Morning first."},
+    {"kind": "cta", "title": "SET IT UP TONIGHT.<br><b>NOT “SOMEDAY.”</b>", "text": "The System turns quiet time into a daily quest. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT TIME IS YOURS?"}
+   ]
+  },
+  {
+   "id": "phone-farming-your-xp",
+   "hookId": "dopamine-reset",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR PHONE<br>IS FARMING<br><b>YOUR XP.</b>",
+   "scenes": [0, 1, 2, 5],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "money-leaks-on-weekends",
+   "hookId": "stats-boring-money",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE THE WEEKEND", "kick": "WEALTH STAT", "title": "YOUR MONEY LEAKS <b>ON WEEKENDS</b>", "sub": "Plug these 4 tonight →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "14", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "Two weekends left to plan or to leak."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SPENDING ON AUTOPILOT", "text": "Food runs. Small buys. “It's only $12.”", "sub": "Monday you finds out."},
+    {"kind": "point", "num": "01 / 04", "kick": "SET A WEEKEND NUMBER", "text": "One cap for Friday to Sunday.", "sub": "Write it before you leave."},
+    {"kind": "point", "num": "02 / 04", "kick": "PLAN THE FOOD", "text": "Groceries first. Takeout once, on purpose.", "sub": "Hungry is expensive."},
+    {"kind": "point", "num": "03 / 04", "kick": "REMOVE SAVED CARDS", "text": "Take your card out of shopping apps.", "sub": "A little friction saves a lot."},
+    {"kind": "point", "num": "04 / 04", "kick": "CHECK SUNDAY NIGHT", "text": "Open the bank app. Look at the number.", "sub": "5 minutes. No shame."},
+    {"kind": "math", "tone": "alert", "kick": "DO THE MATH", "big": "$25 × 2", "text": "Save $25 each weekend until Christmas = $50 more to give."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 27:23", "kick": "SCRIPTURE", "text": "“Be thou diligent to know the state of thy flocks, and look well to thy herds.”", "sub": "Know your numbers."},
+    {"kind": "cta", "title": "SET THE NUMBER TONIGHT.<br><b>NOT ON MONDAY.</b>", "text": "The System makes money a stat: Wealth. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR WEEKEND CAP?"}
+   ]
+  },
+  {
+   "id": "one-hard-thing-before-8",
+   "hookId": "cold-shower",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "DO ONE HARD THING <i>BEFORE 8 AM.</i>", "show": "none", "dur": 1.9},
+    {"cap": "MOST PEOPLE START THE DAY <i>ON EASY MODE.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "SNOOZE. SCROLL. <i>SNACK.</i>", "show": "none", "dur": 1.6},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "EASY MORNINGS <i>BUILD A SOFT YEAR.</i>", "show": "compare", "l": {"label": "EASY MODE", "fig": true}, "r": {"label": "HARD THING FIRST", "fig": true}, "dur": 2.1},
+    {"cap": "COLD SHOWER. <b>20 PUSH-UPS.</b>", "show": "none", "dur": 1.7},
+    {"cap": "A WALK <b>IN THE DARK.</b>", "show": "none", "dur": 1.6},
+    {"cap": "14 DAYS TO CHRISTMAS. <b>14 HARD THINGS.</b>", "show": "big", "big": "14", "small": "HARD THINGS", "dur": 1.9},
+    {"cap": "STRENGTH STAT <b>RISES.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 2, 3, 3, 3], "fill": [4, 7, 4, 3, 4], "dur": 1.9},
+    {"cap": "SET THE ALARM. <b>TONIGHT.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "quietly-win-last-20-days",
+   "hookId": "finish-2026-quietly",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "essay", "bg": "photos/library/wealth-pool-breakfast-laptop-01.jpg", "center": true, "y": 20, "tag": "20 DAYS LEFT IN 2026", "title": "How to quietly win the last 20 days of 2026:"},
+    {"kind": "essay", "bg": "photos/library/faith-bible-table-pov-01.jpg", "tag": "QUEST 01", "num": "01", "title": "Start with God", "paras": ["Before the phone, before the news, before the group chat. Open your Bible at the same table every morning.", "One chapter and one honest prayer is enough. You don't need a perfect plan, you need a first move that isn't the feed."], "last": "Faith first. Everything else after.", "xp": 20},
+    {"kind": "essay", "bg": "photos/library/body-treadmill-garage-01.jpg", "tag": "QUEST 02", "num": "02", "title": "Move every day", "paras": ["Cold mornings are when most people stop. Don't wait for January to train.", "A 20-minute walk, a short workout, a run on the treadmill. Pick the version you'll actually do on your worst day and do it daily."], "last": "Small reps. No zero days.", "xp": 40},
+    {"kind": "essay", "bg": "photos/library/body-meal-prep-plan-01.jpg", "tag": "QUEST 03", "num": "03", "title": "Plan your food", "paras": ["December is full of parties and snacks. You don't have to skip them.", "Just decide your normal meals ahead of time. Cook two or three simple meals on Sunday so the easy choice is already in the fridge."], "last": "Decide before you're hungry.", "xp": 60},
+    {"kind": "essay", "bg": "photos/library/wealth-cafe-cars-pov-01.jpg", "tag": "QUEST 04", "num": "04", "title": "Know your numbers", "paras": ["Most people find out what December cost them in January.", "Open your bank app once a week. Write down what's coming in, what's going out, and what you're giving. Clarity beats guilt, and it's free."], "last": "Look at it. Then plan it.", "xp": 80},
+    {"kind": "essay", "bg": "photos/library/faith-bible-table-pov-01.jpg", "center": true, "y": 18, "tag": "THE SYSTEM", "title": "Save this and start one quest today.", "paras": ["The System turns faith, body, mind and money into daily quests, streaks and level-ups."], "last": "Coming soon · Follow to join.", "xp": 100}
+   ]
+  }
+ ]
+}
