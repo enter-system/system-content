@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-10 night run (for Dec 12, Saturday)
+- Dec 11 was already made and handed over by hand on Dec 9, so this pack is Dec 12 (19 days left, 13 to Christmas, 3 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`). This will repeat every night until the plan is upgraded or the count resets Jan 1.
+- Data: Metricool TikTok posts Dec 3–10 returns no rows; Nov 26 – Dec 10 still only shows Nov 30 – Dec 2. Hand-posted videos never show up, so Dec 3+ results have to come from TikTok's own analytics.
+- #1 prayer-list (Dec 2): 268 views, 17 likes. #2 2-minute-rule (Dec 2): 262 views, 12 likes. prayer-list was remixed Dec 10, so the remix is 2-minute-rule → 10:00 Saturday explainer "Don't take a zero day. You have 2 minutes" (one 2-min quest per stat, 10 min × 19 days = 190 min).
+- Only 1 library photo was 14+ days old (wealth-house-cars-behind), so no photo slideshow today: all 4 slideshows are navy originals. Most library photos open again Dec 22–25.
+- Picks: weekend reset + 19-day countdown (08:00), Proverbs on the sluggard, KJV 6:9 / 26:14 / 20:4 / 13:4 / 6:6 (12:00), sleep is draining your stats (14:00 video), track every dollar until Christmas + 13-day countdown, Luke 16:10 (16:00), same person as January? (18:00 explainer, strongest hook), quit these 5 before 2027, Heb 12:1 (20:00). Drafts: nobody claps for day 47, sneak peek inside The System (app screens, the app post), how you treat people is a stat.
+- Sounds (socialpilot Dec 1–10 + virlo December list, unchanged this week): Huss Huss Huss – Zay, The Night We Met instrumental, Numbers – TEMPOREX, I'm with You – Avril Lavigne, Coming Up Roses – Harry Styles, Jingle Bell Rock Brazil.
+
 ## 2026-12-09 night run (for Dec 11, Friday)
 - Dec 10 was already fully scheduled, so this pack is Dec 11 (20 days left, 14 to Christmas, 3 Mondays left).
 - **Metricool scheduling failed:** "the blog has already reached the limit of 200 posts scheduled for the month" (failed twice). Nothing for Dec 11 is on Metricool; the whole pack went to Nahum by hand (logged `manual: true`). Each day uses 20 Metricool items (7 TikTok + 3 YouTube + 7 Stories + 3 drafts), so 200/month runs out around the 10th. Dec 12+ will hit the same wall until the plan is upgraded or the count resets Jan 1.
