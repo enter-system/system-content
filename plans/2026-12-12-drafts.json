@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-12",
+ "posts": [
+  {
+   "id": "draft-nobody-claps-day-47",
+   "hookId": "level-up-silent",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "NOBODY CLAPS <i>FOR DAY 47.</i>", "show": "big", "big": "47", "small": "DAYS", "dur": 1.9},
+    {"cap": "DAY 1 GETS <b>THE HYPE.</b>", "show": "crowd", "glow": false, "dur": 1.6},
+    {"cap": "DAY 47 IS <i>JUST YOU.</i>", "show": "none", "dur": 1.5},
+    {"cap": "NO LIKES. <i>NO APPLAUSE.</i>", "show": "none", "dur": 1.5},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "MOST PEOPLE <i>QUIT RIGHT HERE.</i>", "show": "crowd", "glow": false, "dur": 1.8},
+    {"cap": "BUT DAY 47 IS WHERE <b>IT STARTS WORKING.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [6, 5, 5, 4, 6], "dur": 2.0},
+    {"cap": "GOD SEES <b>THE QUIET REPS.</b>", "show": "none", "dur": 1.6},
+    {"cap": "DO IT ANYWAY. <b>TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "draft-sneak-peek-inside",
+   "hookId": "app-sneak-peek",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "SNEAK PEEK<br>INSIDE<br><b>THE SYSTEM.</b>",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Your life, <b>as stats.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Every day <b>keeps the streak.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Scripture as <b>a quest.</b>"},
+    {"photo": "photos/app/06-recovery-map.jpg", "text": "Rest is <b>part of the map.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% better, <b>every day.</b>"},
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-treat-people-stat",
+   "hookId": "heart-stat",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "HOW YOU<br>TREAT PEOPLE<br><b>IS A STAT.</b>",
+   "scenes": [0, 1, 4, 5],
+   "tiktokSound": "Jingle Bell Rock (Brazilian funk remix)"
+  }
+ ]
+}
