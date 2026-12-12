@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-11 night run (for Dec 13, Sunday)
+- Dec 12 was already made and handed over by hand on Dec 10, so this pack is Dec 13 (18 days left, 12 to Christmas, 3 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Dec 4–11 returns no rows; Nov 27 – Dec 11 still only shows Nov 30 – Dec 2. Hand-posted Dec 3+ results have to come from TikTok's own analytics.
+- #1 prayer-list (Dec 2): 314 views, 26 likes (up from 268 / 17, still growing 9 days later). #2 2-minute-rule (Dec 2): 263 views, 12 likes. Both remixed recently (Dec 10, Dec 12), so the remix is 1pct-rule (260 views) → 10:00 explainer "18 days left. Do the math" (1.01^18 = 1.20, 0.99^18 = 0.83).
+- Only 2 library photos were 14+ days old, so again no photo slideshow: all 4 slideshows are navy originals.
+- Picks: habits church doesn't teach, read before church + 18-day countdown, Ps 5:3 (08:00), weakest stat with Luke 2:52 warning signs per stat (12:00), stop skipping your daily walk (14:00 video), 3 Mondays left: name your main quest, Phil 3:13 (16:00), level up quietly before the January crowd, Matt 6:6 (18:00 explainer), 7-day reset before Christmas + 12-day countdown, Lam 3:23 (20:00). Drafts: Bible before phone (Ps 119:105), to-do list gives XP (app screens, the app post), you've been scrolling 20 minutes.
+- Sounds (socialpilot Dec 1–10 + virlo Dec 11): Numbers – TEMPOREX, Huss Huss Huss – Zay, The Night We Met instrumental, I'm with You – Avril Lavigne, Coming Up Roses – Harry Styles, It's Time – Mariah Carey. Skipped Housewife, Can I Ride, Living So Good (lyrics not checked as clean).
+
 ## 2026-12-10 night run (for Dec 12, Saturday)
 - Dec 11 was already made and handed over by hand on Dec 9, so this pack is Dec 12 (19 days left, 13 to Christmas, 3 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`). This will repeat every night until the plan is upgraded or the count resets Jan 1.

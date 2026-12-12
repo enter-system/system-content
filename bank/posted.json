@@ -4369,6 +4369,140 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "08:00",
+   "id": "habits-church-before-sunday",
+   "hook": "habits-church-doesnt-teach",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "09:00",
+   "id": "draft-bible-before-phone",
+   "hook": "phone-before-bible",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "10:00",
+   "id": "18-days-do-the-math",
+   "hook": "1pct-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Numbers – TEMPOREX",
+   "remixOf": "1pct-rule"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:00",
+   "id": "weakest-stat-luke-2-52",
+   "hook": "weak-stat",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "13:00",
+   "id": "draft-todo-list-gives-xp",
+   "hook": "todo-xp",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:00",
+   "id": "stop-skipping-the-walk",
+   "hook": "walk-daily",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "id": "3-mondays-one-main-quest",
+   "hook": "side-quests",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:00",
+   "id": "draft-scrolling-20-minutes",
+   "hook": "scroll-stop",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "id": "level-up-quietly-18-days",
+   "hook": "level-up-quietly",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:00",
+   "id": "7-day-reset-before-christmas",
+   "hook": "7-day-reset",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
   }
  ]
 }
