@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-13",
+ "posts": [
+  {
+   "id": "draft-bible-before-phone",
+   "hookId": "phone-before-bible",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOUR PHONE GETS <i>YOUR FIRST MINUTE.</i>", "show": "none", "dur": 1.9},
+    {"cap": "NEWS. TEXTS. <i>EVERYONE ELSE'S LIFE.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "BY 7 AM YOUR MIND IS <i>ALREADY LOUD.</i>", "show": "none", "dur": 1.9},
+    {"cap": "NOW FLIP IT.", "show": "none", "dur": 1.3},
+    {"cap": "BIBLE FIRST. <b>PHONE SECOND.</b>", "show": "compare", "l": {"label": "BEFORE", "box": "PHONE"}, "r": {"label": "AFTER", "box": "BIBLE"}, "dur": 2.0},
+    {"cap": "ONE CHAPTER. <b>5 MINUTES.</b>", "show": "big", "big": "5", "small": "MINUTES", "dur": 1.7},
+    {"cap": "“THY WORD IS A LAMP UNTO MY FEET.” <b>PSALM 119:105</b>", "show": "none", "dur": 2.3},
+    {"cap": "FAITH STAT <b>GOES UP.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 3, 3, 3, 3], "fill": [6, 4, 4, 3, 4], "dur": 1.9},
+    {"cap": "TRY IT <b>TOMORROW.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "draft-todo-list-gives-xp",
+   "hookId": "todo-xp",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR TO-DO LIST<br>SHOULD GIVE<br><b>YOU XP.</b>",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Every task <b>is a quest.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Every quest <b>gives XP.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Every day <b>builds a streak.</b>"},
+    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Body quests <b>count.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "Your life, <b>leveling up.</b>"},
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-scrolling-20-minutes",
+   "hookId": "scroll-stop",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "ALERT",
+   "hook": "YOU'VE BEEN<br>SCROLLING FOR<br><b>20 MINUTES.</b>",
+   "scenes": [0, 2, 4, 5],
+   "tiktokSound": "It's Time – Mariah Carey"
+  }
+ ]
+}

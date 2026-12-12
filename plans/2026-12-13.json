@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-13",
+ "note": "Nightly run (Fri Dec 11 night ET). Dec 12 pack was already made and handed to Nahum on Dec 10, so this is Sunday Dec 13 (18 days left, 12 to Christmas, 3 Mondays left). Inbox empty and only 2 library photos are 14+ days old, so no photo slideshow: all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 – Dec 2 rows; prayer-list (314 views) and 2-minute-rule (263) lead but were remixed Dec 10 and Dec 12, so the remix is 1pct-rule (260 views, last remixed Dec 9) as the 10:00 explainer.",
+ "posts": [
+  {
+   "id": "habits-church-before-sunday",
+   "hookId": "habits-church-doesnt-teach",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE CHURCH", "kick": "FAITH STAT", "title": "HABITS CHURCH DOESN'T TEACH <b>BUT SHOULD</b>", "sub": "Sunday isn't the whole week →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "18", "title": "DAYS LEFT<br>IN 2026", "sub": "Only 2 more Sundays after today."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "SUNDAY-ONLY FAITH", "text": "Fired up Sunday. Running on empty by Wednesday.", "sub": "One meal a week doesn't feed anyone."},
+    {"kind": "point", "num": "01 / 05", "kick": "BIBLE BEFORE PHONE", "text": "One chapter before the first scroll.", "sub": "Phone charges outside the bedroom."},
+    {"kind": "point", "num": "02 / 05", "kick": "WRITE THE SERMON DOWN", "text": "One line from today. Read it Monday.", "sub": "Notes app is fine."},
+    {"kind": "point", "num": "03 / 05", "kick": "PRAY WITH A LIST", "text": "Names and needs. Mark the answers.", "sub": "You'll see God's faithfulness on paper."},
+    {"kind": "point", "num": "04 / 05", "kick": "TRAIN YOUR BODY", "text": "Your body is part of your worship.", "sub": "20 minutes counts."},
+    {"kind": "point", "num": "05 / 05", "kick": "GIVE ON PURPOSE", "text": "Decide the amount before the plate comes.", "sub": "Planned, not pressured."},
+    {"kind": "point", "tone": "gold", "num": "PSALM 5:3", "kick": "SCRIPTURE", "text": "“In the morning will I direct my prayer unto thee, and will look up.”", "sub": "Every morning, not just Sunday."},
+    {"kind": "cta", "title": "START TOMORROW MORNING.<br><b>NOT NEXT SUNDAY.</b>", "text": "The System turns your faith habits into daily quests and streaks. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH ONE DO YOU SKIP?"}
+   ]
+  },
+  {
+   "id": "18-days-do-the-math",
+   "hookId": "1pct-rule",
+   "remixOf": "1pct-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "18 DAYS LEFT. <i>DO THE MATH.</i>", "show": "big", "big": "18", "small": "DAYS", "dur": 2.0},
+    {"cap": "1% BETTER EVERY DAY.", "show": "none", "dur": 1.5},
+    {"cap": "1.01 TO THE 18th = <b>1.20</b>", "show": "big", "big": "1.20", "small": "YOU", "dur": 2.0},
+    {"cap": "1% WORSE EVERY DAY.", "show": "none", "dur": 1.5},
+    {"cap": "0.99 TO THE 18th = <i>0.83</i>", "show": "big", "big": "0.83", "small": "YOU", "dur": 2.0},
+    {"cap": "SAME 18 DAYS.", "show": "compare", "l": {"label": "1% WORSE", "box": "0.83"}, "r": {"label": "1% BETTER", "box": "1.20"}, "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "DOING NOTHING <i>ISN'T ZERO.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "IT'S <i>MINUS ONE.</i>", "show": "none", "dur": 1.4},
+    {"cap": "ONE SMALL QUEST. <b>EVERY DAY.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [5, 4, 4, 4, 5], "dur": 1.9},
+    {"cap": "START <b>TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "weakest-stat-luke-2-52",
+   "hookId": "weak-stat",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "STAT CHECK", "title": "YOUR WEAKEST STAT <b>IS HOLDING THE REST BACK</b>", "sub": "Find yours →"},
+    {"kind": "point", "tone": "gold", "num": "LUKE 2:52", "kick": "SCRIPTURE", "text": "“Jesus increased in wisdom and stature, and in favour with God and man.”", "sub": "Mind. Body. Faith. People. All of it grew."},
+    {"kind": "point", "tone": "alert", "num": "FAITH IS LOW IF…", "kick": "WARNING SIGN", "text": "You haven't opened your Bible since Sunday.", "sub": "Fix: one chapter before the phone."},
+    {"kind": "point", "tone": "alert", "num": "BODY IS LOW IF…", "kick": "WARNING SIGN", "text": "Stairs wind you. Sleep is random.", "sub": "Fix: a 20-minute walk daily."},
+    {"kind": "point", "tone": "alert", "num": "MIND IS LOW IF…", "kick": "WARNING SIGN", "text": "You can't read 10 pages without your phone.", "sub": "Fix: 10 pages, phone in another room."},
+    {"kind": "point", "tone": "alert", "num": "WEALTH IS LOW IF…", "kick": "WARNING SIGN", "text": "You don't know your balance right now.", "sub": "Fix: check it every night."},
+    {"kind": "point", "tone": "alert", "num": "HEART IS LOW IF…", "kick": "WARNING SIGN", "text": "Nobody's heard from you in weeks.", "sub": "Fix: text one person a day."},
+    {"kind": "math", "kick": "THE FIX", "big": "1 × 18", "text": "One quest a day for your weakest stat. 18 days left."},
+    {"kind": "cta", "title": "PICK ONE.<br><b>START TODAY.</b>", "text": "The System shows every stat so the weak one can't hide. <b>Coming soon.</b>", "sub": "COMMENT YOUR WEAKEST STAT"}
+   ]
+  },
+  {
+   "id": "stop-skipping-the-walk",
+   "hookId": "walk-daily",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "STOP SKIPPING<br>YOUR DAILY<br><b>WALK.</b>",
+   "scenes": [0, 1, 3, 5],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "3-mondays-one-main-quest",
+   "hookId": "side-quests",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS TONIGHT", "kick": "MAIN QUEST", "title": "STOP DOING SIDE QUESTS. <b>NAME YOUR MAIN QUEST.</b>", "sub": "Before Monday hits →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "3", "title": "MONDAYS LEFT<br>IN 2026", "sub": "Tomorrow is one of them."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "BUSY ALL WEEK", "text": "50 small tasks done. The one that matters isn't.", "sub": "Busy isn't progress."},
+    {"kind": "point", "num": "01 / 04", "kick": "WRITE EVERYTHING DOWN", "text": "Every task in your head. On paper.", "sub": "5 minutes. Get it out."},
+    {"kind": "point", "num": "02 / 04", "kick": "CIRCLE ONE", "text": "Which one makes the rest easier?", "sub": "That's your main quest."},
+    {"kind": "point", "num": "03 / 04", "kick": "DO IT FIRST", "text": "Monday, before email and before the phone.", "sub": "Side quests wait."},
+    {"kind": "point", "num": "04 / 04", "kick": "SAME QUEST ALL WEEK", "text": "Don't switch on Wednesday.", "sub": "Finish it or shrink it."},
+    {"kind": "point", "tone": "gold", "num": "PHILIPPIANS 3:13", "kick": "SCRIPTURE", "text": "“This one thing I do… reaching forth unto those things which are before.”", "sub": "One thing."},
+    {"kind": "cta", "title": "NAME IT TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System puts your main quest first, every day. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR MAIN QUEST?"}
+   ]
+  },
+  {
+   "id": "level-up-quietly-18-days",
+   "hookId": "level-up-quietly",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "EVERYONE'S WAITING FOR <i>JANUARY 1.</i>", "show": "calendar", "months": ["OCT", "NOV", "DEC", "JAN"], "dur": 2.1},
+    {"cap": "BIG GOALS. <i>BIG POSTS.</i>", "show": "crowd", "glow": false, "dur": 1.6},
+    {"cap": "GONE BY <i>FEBRUARY.</i>", "show": "none", "dur": 1.5},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "THEY START <i>FROM ZERO.</i>", "show": "big", "big": "0", "small": "DAYS", "dur": 1.7},
+    {"cap": "YOU DON'T HAVE TO.", "show": "none", "dur": 1.4},
+    {"cap": "START TODAY. <b>TELL NOBODY.</b>", "show": "none", "dur": 1.7},
+    {"cap": "18 DAYS OF <b>QUIET REPS.</b>", "show": "big", "big": "18", "small": "DAYS AHEAD", "dur": 1.9},
+    {"cap": "BY JANUARY 1, YOU'RE <b>ALREADY MOVING.</b>", "show": "compare", "l": {"label": "THEM", "box": "DAY 0"}, "r": {"label": "YOU", "box": "DAY 18"}, "dur": 2.2},
+    {"cap": "YOUR FATHER SEES IN SECRET. <b>MATT 6:6</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [6, 5, 5, 4, 5], "dur": 2.2},
+    {"cap": "LEVEL UP <b>QUIETLY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "7-day-reset-before-christmas",
+   "hookId": "7-day-reset",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "START TOMORROW MORNING", "kick": "7-DAY RESET", "title": "DO THIS 7-DAY RESET <b>BEFORE CHRISTMAS</b>", "sub": "One day at a time →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "12", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "7 to reset. 5 to enjoy it."},
+    {"kind": "point", "num": "DAY 1 · MONDAY", "kick": "CLEAN ONE ROOM", "text": "The room you wake up in.", "sub": "A clear room, a clear head."},
+    {"kind": "point", "num": "DAY 2 · TUESDAY", "kick": "FIX YOUR SLEEP", "text": "Same bedtime. Phone out of the room.", "sub": "Keep it all week."},
+    {"kind": "point", "num": "DAY 3 · WEDNESDAY", "kick": "MOVE", "text": "30-minute walk or workout.", "sub": "Then do it again Thursday."},
+    {"kind": "point", "num": "DAY 4 · THURSDAY", "kick": "CHECK THE MONEY", "text": "Balance, bills, gift total.", "sub": "Know the numbers."},
+    {"kind": "point", "num": "DAY 5 · FRIDAY", "kick": "CALL SOMEONE", "text": "Not a text. A call.", "sub": "Someone you've drifted from."},
+    {"kind": "point", "num": "DAY 6 · SATURDAY", "kick": "CUT ONE THING", "text": "One app, one habit, one snack.", "sub": "Gone until 2027."},
+    {"kind": "point", "num": "DAY 7 · SUNDAY", "kick": "REST AND PRAY", "text": "Look back at the week. Thank God.", "sub": "Then plan the next one."},
+    {"kind": "point", "tone": "gold", "num": "LAMENTATIONS 3:23", "kick": "SCRIPTURE", "text": "“They are new every morning: great is thy faithfulness.”", "sub": "Every morning is a reset."},
+    {"kind": "cta", "title": "DAY 1 IS TOMORROW.<br><b>NOT JANUARY.</b>", "text": "The System turns a reset into daily quests and a streak. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO'S DOING IT WITH ME?"}
+   ]
+  }
+ ]
+}
