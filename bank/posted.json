@@ -4503,6 +4503,134 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:00",
+   "id": "5-verses-before-you-quit",
+   "hook": "verses-discipline",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "09:00",
+   "id": "draft-your-level-3-their-level-50",
+   "hook": "comparison-trap",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00",
+   "id": "ill-pray-for-you-do-it-now",
+   "hook": "prayer-list",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "remixOf": "prayer-list"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:00",
+   "id": "20-pages-x-17-days",
+   "hook": "read-20-pages",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "13:00",
+   "id": "draft-life-stats-screen",
+   "hook": "stats-screen-pov",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "14:00",
+   "id": "show-up-anyway-monday",
+   "hook": "gym-not-feeling-it",
+   "type": "video",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "16:00",
+   "id": "one-real-conversation-11-days",
+   "hook": "one-conversation",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "17:00",
+   "id": "draft-no-zero-days-monday",
+   "hook": "never-zero-days",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "id": "motivation-gone-by-monday-noon",
+   "hook": "discipline-vs-motivation",
+   "type": "explainer",
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:00",
+   "id": "plan-tuesday-tonight",
+   "hook": "plan-tomorrow",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
   }
  ]
 }

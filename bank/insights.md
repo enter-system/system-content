@@ -1,6 +1,16 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-12 night run (for Dec 14, Monday)
+- Dec 13 was already made and handed over by hand on Dec 11, so this pack is Dec 14 (17 days left, 11 to Christmas, 3 Mondays left counting today).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Nov 28 – Dec 12 still only shows Nov 30 – Dec 2 (hand-posted Dec 3+ never appear). Numbers unchanged since last night.
+- #1 prayer-list (Dec 2): 314 views, 26 likes. A named faith failure everyone recognises ("I'll pray for you… then you forget"). #2 2-minute-rule (Dec 2): 263 views, 12 likes. Tiny doable action.
+- Remix: prayer-list (last remixed Dec 10) with a new angle → 10:00 explainer "You said 'I'll pray for you.' Did you?": pray right then, 30 seconds, then text "prayed for you today" (1 Sam 12:23).
+- Only 2 library photos were 14+ days old, so no photo slideshow: all 4 slideshows are navy originals.
+- Picks: 5 Bible verses for when you want to quit + 17-day countdown (08:00), 20 pages × 17 days = 340 (12:00), you don't have to feel it, show up (14:00 video), one real conversation a day, 11 to Christmas, Prov 27:17 (16:00), motivation gone by Monday night, Prov 25:28 (18:00 explainer), plan tomorrow tonight, Prov 16:3 (20:00). Drafts: your level 3 vs their level 50 (Gal 6:4), if your life had a stats screen (app screens), no zero days, not even Monday.
+- Sounds (socialpilot Dec 1–10 + virlo Dec list, same as this week): The Night We Met instrumental, Huss Huss Huss – Zay, Numbers – TEMPOREX, I'm with You – Avril Lavigne, Coming Up Roses – Harry Styles, It's Time – Mariah Carey.
+
 ## 2026-12-11 night run (for Dec 13, Sunday)
 - Dec 12 was already made and handed over by hand on Dec 10, so this pack is Dec 13 (18 days left, 12 to Christmas, 3 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
