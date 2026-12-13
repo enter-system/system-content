@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-14",
+ "posts": [
+  {
+   "id": "draft-your-level-3-their-level-50",
+   "hookId": "comparison-trap",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "STOP COMPARING <i>YOUR LEVEL 3…</i>", "show": "big", "big": "3", "small": "LEVEL", "dur": 1.9},
+    {"cap": "…TO SOMEONE'S <i>LEVEL 50.</i>", "show": "big", "big": "50", "small": "LEVEL", "dur": 1.9},
+    {"cap": "THEY'VE BEEN PLAYING <i>FOR YEARS.</i>", "show": "calendar", "months": ["2023", "2024", "2025", "2026"], "dur": 2.0},
+    {"cap": "YOU SEE THE HIGHLIGHT. <i>NOT THE GRIND.</i>", "show": "crowd", "glow": false, "dur": 2.0},
+    {"cap": "THE ONLY FAIR FIGHT:", "show": "none", "dur": 1.4},
+    {"cap": "YOU VS <b>LAST MONTH'S YOU.</b>", "show": "compare", "l": {"label": "NOVEMBER", "box": "LVL 2"}, "r": {"label": "DECEMBER", "box": "LVL 3"}, "dur": 2.1},
+    {"cap": "“LET EVERY MAN PROVE HIS OWN WORK.” <b>GAL 6:4</b>", "show": "none", "dur": 2.2},
+    {"cap": "ONE QUEST A DAY. <b>YOUR PACE.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [4, 4, 4, 3, 4], "dur": 1.9},
+    {"cap": "KEEP <b>LEVELING.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  },
+  {
+   "id": "draft-life-stats-screen",
+   "hookId": "stats-screen-pov",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "IF YOUR LIFE<br>HAD A STATS<br><b>SCREEN…</b>",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "What would <b>yours say?</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% better <b>every day.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Faith <b>is a stat.</b>"},
+    {"photo": "photos/app/06-recovery-map.jpg", "text": "Body <b>is a stat.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Don't break <b>the streak.</b>"},
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Coming <b>soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-no-zero-days-monday",
+   "hookId": "never-zero-days",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "ALERT",
+   "hook": "NO ZERO DAYS.<br>NOT EVEN<br><b>MONDAY.</b>",
+   "scenes": [0, 1, 2, 3, 5],
+   "tiktokSound": "It's Time – Mariah Carey"
+  }
+ ]
+}

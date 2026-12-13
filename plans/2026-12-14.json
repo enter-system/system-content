@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-14",
+ "note": "Nightly run (Sat Dec 12 night ET). Dec 13 was already made and handed over by hand on Dec 11, so this is Monday Dec 14 (17 days left, 11 to Christmas, 3 Mondays left counting today). Inbox empty and only 2 library photos are 14+ days old, so no photo slideshow: all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 – Dec 2 rows; prayer-list (314 views, 26 likes) leads, last remixed Dec 10, so the remix is prayer-list with a new angle (pray right then, not later) as the 10:00 explainer.",
+ "posts": [
+  {
+   "id": "5-verses-before-you-quit",
+   "hookId": "verses-discipline",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE YOU QUIT", "kick": "FAITH STAT", "title": "5 BIBLE VERSES FOR <b>WHEN YOU WANT TO QUIT</b>", "sub": "Monday morning edition →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "17", "title": "DAYS LEFT<br>IN 2026", "sub": "Don't quit with 17 to go."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "QUITTING ON MONDAY", "text": "Every restart costs you the streak you had.", "sub": "Day 1 again. And again."},
+    {"kind": "point", "tone": "gold", "num": "01 · GALATIANS 6:9", "kick": "WHEN IT'S SLOW", "text": "“In due season we shall reap, if we faint not.”", "sub": "Harvest comes after the waiting."},
+    {"kind": "point", "tone": "gold", "num": "02 · HEBREWS 12:11", "kick": "WHEN IT HURTS", "text": "“Afterward it yieldeth the peaceable fruit of righteousness.”", "sub": "Hard now. Fruit later."},
+    {"kind": "point", "tone": "gold", "num": "03 · ISAIAH 40:31", "kick": "WHEN YOU'RE TIRED", "text": "“They shall run, and not be weary.”", "sub": "Strength gets renewed."},
+    {"kind": "point", "tone": "gold", "num": "04 · 1 CORINTHIANS 9:27", "kick": "BODY SAYS NO", "text": "“I keep under my body, and bring it into subjection.”", "sub": "You lead. It follows."},
+    {"kind": "point", "tone": "gold", "num": "05 · PHILIPPIANS 4:13", "kick": "WHEN IT FEELS TOO BIG", "text": "“I can do all things through Christ which strengtheneth me.”", "sub": "Not alone. Not on your own strength."},
+    {"kind": "point", "num": "THE FIX", "kick": "SCREENSHOT ONE", "text": "Make it your lock screen this week.", "sub": "Read it before you skip."},
+    {"kind": "cta", "title": "DON'T QUIT TODAY.<br><b>NOT ON A MONDAY.</b>", "text": "The System keeps your streak and your daily quests in one place. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH VERSE DO YOU NEED?"}
+   ]
+  },
+  {
+   "id": "ill-pray-for-you-do-it-now",
+   "hookId": "prayer-list",
+   "remixOf": "prayer-list",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOU SAID <i>“I'LL PRAY FOR YOU.”</i>", "show": "none", "dur": 1.9},
+    {"cap": "DID YOU?", "show": "none", "dur": 1.4},
+    {"cap": "HOW MANY TIMES <i>THIS YEAR?</i>", "show": "calendar", "months": ["SEP", "OCT", "NOV", "DEC"], "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "THEY'RE STILL <i>WAITING ON IT.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "NEW RULE: <b>PRAY RIGHT THEN.</b>", "show": "none", "dur": 1.7},
+    {"cap": "30 SECONDS. <b>BEFORE YOU WALK AWAY.</b>", "show": "big", "big": "30", "small": "SECONDS", "dur": 2.0},
+    {"cap": "THEN TEXT THEM: <b>“PRAYED FOR YOU TODAY.”</b>", "show": "none", "dur": 2.1},
+    {"cap": "“GOD FORBID THAT I SHOULD SIN… IN CEASING TO PRAY FOR YOU.” <b>1 SAM 12:23</b>", "show": "none", "dur": 2.4},
+    {"cap": "FAITH AND HEART <b>GO UP.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 3, 3, 3, 2], "fill": [6, 3, 3, 3, 6], "dur": 1.9},
+    {"cap": "START <b>TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "20-pages-x-17-days",
+   "hookId": "read-20-pages",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS ON YOUR LUNCH BREAK", "kick": "MIND STAT", "title": "STOP SAYING YOU <b>DON'T HAVE TIME TO READ</b>", "sub": "Do the math →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "17", "title": "DAYS LEFT<br>IN 2026", "sub": "Enough for one whole book."},
+    {"kind": "math", "kick": "THE MATH", "big": "20 × 17 = 340", "text": "20 pages a day. 340 pages by New Year's."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "THE SCROLL", "text": "You read 300 posts today. Zero pages.", "sub": "Your mind is fed by what you feed it."},
+    {"kind": "point", "num": "01 / 04", "kick": "PICK ONE BOOK TONIGHT", "text": "Not five. One.", "sub": "The one you keep meaning to start."},
+    {"kind": "point", "num": "02 / 04", "kick": "SAME TIME DAILY", "text": "Lunch, or 20 minutes before bed.", "sub": "Attach it to something you already do."},
+    {"kind": "point", "num": "03 / 04", "kick": "PHONE IN ANOTHER ROOM", "text": "You'll read twice as fast.", "sub": "Nothing pulling at you."},
+    {"kind": "point", "num": "04 / 04", "kick": "MISSED A DAY?", "text": "Read 5 pages. Never miss twice.", "sub": "Small still counts."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 18:15", "kick": "SCRIPTURE", "text": "“The heart of the prudent getteth knowledge.”", "sub": "Go get it."},
+    {"kind": "cta", "title": "20 PAGES TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns reading into a daily quest for your Intellect stat. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT BOOK ARE YOU STARTING?"}
+   ]
+  },
+  {
+   "id": "show-up-anyway-monday",
+   "hookId": "gym-not-feeling-it",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "YOU DON'T HAVE<br>TO FEEL IT.<br><b>SHOW UP.</b>",
+   "scenes": [0, 2, 4, 5],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "one-real-conversation-11-days",
+   "hookId": "one-conversation",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "HEART STAT", "title": "WHEN DID YOU LAST HAVE <b>A REAL CONVERSATION?</b>", "sub": "Not a text. Not a like →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "11", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "11 days. 11 real conversations."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "TALKING TO NOBODY", "text": "100 messages a day. Nobody really knows how you are.", "sub": "And you don't know how they are."},
+    {"kind": "point", "num": "01 / 04", "kick": "CALL, DON'T TEXT", "text": "5 minutes. Hearing a voice changes it.", "sub": "On your walk or drive home."},
+    {"kind": "point", "num": "02 / 04", "kick": "ASK A SECOND QUESTION", "text": "“How are you?” “Good.” “No, really?”", "sub": "The second question is the real one."},
+    {"kind": "point", "num": "03 / 04", "kick": "PHONE FACE DOWN", "text": "At dinner, at church, at the table.", "sub": "Give them your full attention."},
+    {"kind": "point", "num": "04 / 04", "kick": "START WITH FAMILY", "text": "Parents, siblings, the cousin you drifted from.", "sub": "Before you see them at Christmas."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 27:17", "kick": "SCRIPTURE", "text": "“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.”", "sub": "You need people. They need you."},
+    {"kind": "cta", "title": "CALL ONE PERSON TODAY.<br><b>NOT CHRISTMAS DAY.</b>", "text": "The System tracks your Heart stat with daily quests like this. <b>Coming soon.</b>", "sub": "SAVE THIS · WHO ARE YOU CALLING?"}
+   ]
+  },
+  {
+   "id": "motivation-gone-by-monday-noon",
+   "hookId": "discipline-vs-motivation",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "MONDAY MORNING. <i>FULLY MOTIVATED.</i>", "show": "none", "dur": 1.8},
+    {"cap": "MONDAY NIGHT. <i>COUCH.</i>", "show": "none", "dur": 1.5},
+    {"cap": "SOUND FAMILIAR?", "show": "crowd", "glow": false, "dur": 1.5},
+    {"cap": "MOTIVATION IS A FEELING.", "show": "none", "dur": 1.5},
+    {"cap": "FEELINGS <i>LEAVE.</i>", "show": "none", "dur": 1.4},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "WAIT FOR IT AND YOU'LL WAIT <i>ALL YEAR.</i>", "show": "calendar", "months": ["JAN", "APR", "AUG", "DEC"], "dur": 2.1},
+    {"cap": "DISCIPLINE DOESN'T <b>ASK HOW YOU FEEL.</b>", "show": "compare", "l": {"label": "MOTIVATION", "box": "SOMETIMES"}, "r": {"label": "DISCIPLINE", "box": "DAILY"}, "dur": 2.2},
+    {"cap": "17 DAYS. <b>SHOW UP ANYWAY.</b>", "show": "big", "big": "17", "small": "DAYS LEFT", "dur": 1.9},
+    {"cap": "“HE THAT HATH NO RULE OVER HIS OWN SPIRIT IS LIKE A CITY… WITHOUT WALLS.” <b>PROV 25:28</b>", "show": "none", "dur": 2.4},
+    {"cap": "BUILD THE <b>STREAK.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [2, 2, 2, 2, 2], "fill": [5, 5, 4, 4, 5], "dur": 1.9},
+    {"cap": "START <b>TONIGHT.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "plan-tuesday-tonight",
+   "hookId": "plan-tomorrow",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS BEFORE YOU SLEEP", "kick": "PRODUCTIVITY", "title": "PLAN TOMORROW TONIGHT. <b>WAKE UP ALREADY WINNING.</b>", "sub": "5 minutes →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "17", "title": "DAYS LEFT<br>IN 2026", "sub": "Don't waste tomorrow deciding."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "NO PLAN", "text": "You wake up and the phone decides your day.", "sub": "By 9 AM you're reacting, not leading."},
+    {"kind": "point", "num": "01 / 05", "kick": "ONE MAIN QUEST", "text": "The one task that matters most.", "sub": "Write it first."},
+    {"kind": "point", "num": "02 / 05", "kick": "THREE SIDE QUESTS", "text": "Small ones. Done by noon.", "sub": "Not ten. Three."},
+    {"kind": "point", "num": "03 / 05", "kick": "SET OUT YOUR CLOTHES", "text": "Gym clothes by the bed.", "sub": "Fewer decisions at 6 AM."},
+    {"kind": "point", "num": "04 / 05", "kick": "BIBLE ON THE PILLOW", "text": "First thing you touch tomorrow.", "sub": "Phone charges across the room."},
+    {"kind": "point", "num": "05 / 05", "kick": "SAME BEDTIME", "text": "Pick it. Set an alarm for it.", "sub": "Tomorrow starts tonight."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 16:3", "kick": "SCRIPTURE", "text": "“Commit thy works unto the LORD, and thy thoughts shall be established.”", "sub": "Pray over the plan."},
+    {"kind": "cta", "title": "WRITE IT TONIGHT.<br><b>NOT TOMORROW.</b>", "text": "The System lines up tomorrow's quests before you wake up. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S TOMORROW'S MAIN QUEST?"}
+   ]
+  }
+ ]
+}
