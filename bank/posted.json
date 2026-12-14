@@ -4631,6 +4631,133 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "08:00",
+   "id": "christian-man-day-realistic",
+   "hook": "christian-man-routine",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:00",
+   "id": "draft-what-level-ending-2026",
+   "hook": "rank-check",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "10:00",
+   "id": "too-busy-to-pray-2-minutes",
+   "hook": "2-minute-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:00",
+   "id": "5-goals-before-2027",
+   "hook": "2027-goals",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:00",
+   "id": "draft-small-wins-gave-xp",
+   "hook": "xp-small-wins",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:00",
+   "id": "faith-powers-every-stat",
+   "hook": "faith-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "id": "christmas-week-streak-plan",
+   "hook": "holiday-weekend-streak",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:00",
+   "id": "draft-clearing-every-quest",
+   "hook": "quest-complete-feeling",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "id": "wealth-stat-about-to-drop",
+   "hook": "money-stat",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:00",
+   "id": "stop-letting-it-get-to-you",
+   "hook": "become-unbothered",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
   }
  ]
 }

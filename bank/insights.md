@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-13 night run (for Dec 15, Tuesday)
+- Dec 14 was already made and handed over by hand on Dec 12, so this pack is Dec 15 (16 days left, 10 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Nov 29 – Dec 13 still only shows Nov 30 – Dec 2; numbers unchanged (hand-posted Dec 3+ never appear).
+- #1 prayer-list (Dec 2): 314 views, 26 likes. #2 2-minute-rule (Dec 2): 263 views, 12 likes. prayer-list was remixed Dec 14, so the remix is 2-minute-rule with a prayer angle → 10:00 explainer "Too busy to pray? Do the 2-minute version" (1 Thess 5:17, 2 × 16 = 32 min).
+- Only 2 library photos were 14+ days old, so no photo slideshow: all 4 slideshows are navy originals.
+- Picks: a Christian man's day, realistic version + 16-day countdown, Mark 1:35 (08:00), 5 goals before 2027, Hab 2:2 (12:00), faith powers every other stat (14:00 video), Christmas week will break your streak + 10-day countdown, 1 Cor 10:31 (16:00), Wealth stat about to drop before Christmas, Prov 22:7 (18:00 explainer), stop letting everything get under your skin, Prov 19:11 (20:00). Drafts: what level are you ending 2026 at (Phil 3:13-14), what if every small win gave you XP (app screens), the feeling of clearing every quest.
+- Sounds (socialpilot Dec 1–10 + virlo Dec list, nothing newer published): The Night We Met instrumental, Huss Huss Huss – Zay, Numbers – TEMPOREX, It's Time – Mariah Carey, Coming Up Roses – Harry Styles, I'm with You – Avril Lavigne.
+
 ## 2026-12-12 night run (for Dec 14, Monday)
 - Dec 13 was already made and handed over by hand on Dec 11, so this pack is Dec 14 (17 days left, 11 to Christmas, 3 Mondays left counting today).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
