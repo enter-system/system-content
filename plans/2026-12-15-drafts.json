@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-15",
+ "posts": [
+  {
+   "id": "draft-what-level-ending-2026",
+   "hookId": "rank-check",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "16 DAYS LEFT.", "show": "big", "big": "16", "small": "DAYS LEFT", "dur": 1.6},
+    {"cap": "WHAT LEVEL ARE YOU <i>ENDING 2026 AT?</i>", "show": "none", "dur": 1.9},
+    {"cap": "BE HONEST.", "show": "none", "dur": 1.3},
+    {"cap": "FAITH. BODY. MIND. MONEY. PEOPLE.", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [0, 0, 0, 0, 0], "fill": [3, 2, 3, 2, 3], "dur": 2.1},
+    {"cap": "SAME LEVEL <i>AS JANUARY?</i>", "show": "compare", "l": {"label": "JANUARY", "box": "LVL 2"}, "r": {"label": "DECEMBER", "box": "LVL 2"}, "dur": 2.0},
+    {"cap": "16 DAYS IS ENOUGH <b>FOR ONE LEVEL.</b>", "show": "none", "dur": 1.8},
+    {"cap": "PICK YOUR WEAKEST STAT. <b>ONE QUEST A DAY.</b>", "show": "none", "dur": 2.0},
+    {"cap": "“FORGETTING THOSE THINGS WHICH ARE BEHIND… I PRESS TOWARD THE MARK.” <b>PHIL 3:13-14</b>", "show": "none", "dur": 2.4},
+    {"cap": "END THE YEAR <b>ONE LEVEL UP.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "draft-small-wins-gave-xp",
+   "hookId": "xp-small-wins",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "WHAT IF EVERY<br>SMALL WIN<br><b>GAVE YOU XP?</b>",
+   "frames": [
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Read a chapter. <b>+XP</b>"},
+    {"photo": "photos/app/07-guided-stretch.jpg", "text": "Stretch 5 minutes. <b>+XP</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Learn a verse. <b>+XP</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Show up again. <b>Streak.</b>"},
+    {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Small wins <b>stack.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "The System. <b>Coming soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-clearing-every-quest",
+   "hookId": "quest-complete-feeling",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "THE FEELING OF<br>CLEARING EVERY<br><b>QUEST.</b>",
+   "scenes": [2, 3, 4, 5],
+   "tiktokSound": "I'm with You – Avril Lavigne"
+  }
+ ]
+}

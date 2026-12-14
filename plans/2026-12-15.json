@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-15",
+ "note": "Nightly run (Sun Dec 13 night ET). Dec 14 was already made and handed over by hand on Dec 12, so this is Tuesday Dec 15 (16 days left, 10 to Christmas, 2 Mondays left). Inbox empty and only 2 library photos are 14+ days old, so no photo slideshow: all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 – Dec 2 rows; prayer-list (314) and 1pct-rule were remixed Dec 14 / Dec 13, so the remix is 2-minute-rule (263 views, 12 likes) with a prayer angle as the 10:00 explainer.",
+ "posts": [
+  {
+   "id": "christian-man-day-realistic",
+   "hookId": "christian-man-routine",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "FAITH STAT", "title": "A CHRISTIAN MAN'S DAY. <b>THE REALISTIC VERSION.</b>", "sub": "No 4 AM ice baths →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "16", "title": "DAYS LEFT<br>IN 2026", "sub": "Run this for 16 days."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "NO ROUTINE", "text": "The phone gets your first hour. God gets leftovers.", "sub": "Every single morning."},
+    {"kind": "point", "num": "01 / 05", "kick": "BEFORE THE PHONE", "text": "10 minutes: one chapter and a prayer.", "sub": "Same chair. Same time."},
+    {"kind": "point", "num": "02 / 05", "kick": "MOVE", "text": "20 minutes. Walk, run, push-ups.", "sub": "Not perfect. Just daily."},
+    {"kind": "point", "num": "03 / 05", "kick": "WORK LIKE IT MATTERS", "text": "One main task done before lunch.", "sub": "Then the emails."},
+    {"kind": "point", "num": "04 / 05", "kick": "BE HOME WHEN YOU'RE HOME", "text": "Phone down at dinner.", "sub": "Your family gets the real you."},
+    {"kind": "point", "num": "05 / 05", "kick": "CLOSE THE DAY", "text": "Thank God for three things. Lights out.", "sub": "Tomorrow starts tonight."},
+    {"kind": "point", "tone": "gold", "num": "MARK 1:35", "kick": "SCRIPTURE", "text": "“Rising up a great while before day, he went out… and there prayed.”", "sub": "Jesus started early too."},
+    {"kind": "cta", "title": "START IT TODAY.<br><b>NOT MONDAY.</b>", "text": "The System turns this routine into daily quests with XP and a streak. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH STEP DO YOU SKIP?"}
+   ]
+  },
+  {
+   "id": "too-busy-to-pray-2-minutes",
+   "hookId": "2-minute-rule",
+   "remixOf": "2-minute-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "<i>“TOO BUSY TO PRAY.”</i>", "show": "none", "dur": 1.6},
+    {"cap": "BUT YOU HAD TIME <i>TO SCROLL.</i>", "show": "none", "dur": 1.8},
+    {"cap": "YOU'RE NOT TOO BUSY.", "show": "none", "dur": 1.4},
+    {"cap": "YOU'RE WAITING FOR <i>THE PERFECT HOUR.</i>", "show": "calendar", "months": ["SEP", "OCT", "NOV", "DEC"], "dur": 2.0},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "IT <i>NEVER</i> COMES.", "show": "crowd", "glow": false, "dur": 1.6},
+    {"cap": "DO THE <b>2-MINUTE VERSION.</b>", "show": "big", "big": "2", "small": "MINUTES", "dur": 1.8},
+    {"cap": "BEFORE YOUR FEET <b>HIT THE FLOOR.</b>", "show": "none", "dur": 1.8},
+    {"cap": "THANK HIM. ASK HIM. <b>NAME ONE PERSON.</b>", "show": "none", "dur": 2.0},
+    {"cap": "“PRAY WITHOUT CEASING.” <b>1 THESS 5:17</b>", "show": "none", "dur": 2.0},
+    {"cap": "2 × 16 DAYS = <b>32 MINUTES WITH GOD.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [1, 3, 3, 3, 3], "fill": [6, 3, 3, 3, 4], "dur": 2.1},
+    {"cap": "START <b>TOMORROW MORNING.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "id": "5-goals-before-2027",
+   "hookId": "2027-goals",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DO THIS ON YOUR LUNCH BREAK", "kick": "GROWTH", "title": "WRITE THESE 5 GOALS <b>BEFORE 2027 STARTS</b>", "sub": "Not on January 1st →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "16", "title": "DAYS LEFT<br>IN 2026", "sub": "Write them now. Start early."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "GOALS IN YOUR HEAD", "text": "Not written means not real.", "sub": "And gone by February."},
+    {"kind": "point", "num": "01 / 05 · FAITH", "kick": "ONE SPIRITUAL GOAL", "text": "Example: read the Gospels by March.", "sub": "Specific. With a date."},
+    {"kind": "point", "num": "02 / 05 · BODY", "kick": "ONE BODY GOAL", "text": "Example: walk 30 minutes, 5 days a week.", "sub": "Something you can track."},
+    {"kind": "point", "num": "03 / 05 · MIND", "kick": "ONE MIND GOAL", "text": "Example: one book a month.", "sub": "12 books by next December."},
+    {"kind": "point", "num": "04 / 05 · WEALTH", "kick": "ONE MONEY GOAL", "text": "Example: save a set amount every payday.", "sub": "Automatic beats willpower."},
+    {"kind": "point", "num": "05 / 05 · HEART", "kick": "ONE PEOPLE GOAL", "text": "Example: call your parents every Sunday.", "sub": "Relationships need reps too."},
+    {"kind": "point", "tone": "gold", "num": "HABAKKUK 2:2", "kick": "SCRIPTURE", "text": "“Write the vision, and make it plain upon tables.”", "sub": "Pen. Paper. Today."},
+    {"kind": "cta", "title": "WRITE THEM TODAY.<br><b>START THEM TOMORROW.</b>", "text": "The System turns each goal into daily quests for your 5 stats. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR #1 GOAL?"}
+   ]
+  },
+  {
+   "id": "faith-powers-every-stat",
+   "hookId": "faith-stat",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "FAITH POWERS<br>EVERY OTHER<br><b>STAT.</b>",
+   "scenes": [0, 1, 4, 5],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "christmas-week-streak-plan",
+   "hookId": "holiday-weekend-streak",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "CONSISTENCY", "title": "CHRISTMAS WEEK WILL <b>BREAK YOUR STREAK.</b>", "sub": "Unless you plan it now →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "10", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "Plan the streak before the trip."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "“I'LL RESTART IN JANUARY”", "text": "One big meal turns into 10 zero days.", "sub": "Then January 1 is Day 1 again."},
+    {"kind": "point", "num": "01 / 05", "kick": "SET A CHRISTMAS MINIMUM", "text": "1 chapter. 10 push-ups. 1 prayer.", "sub": "Small enough to do anywhere."},
+    {"kind": "point", "num": "02 / 05", "kick": "WALK AFTER THE MEAL", "text": "Take the family with you.", "sub": "20 minutes. Best part of the day."},
+    {"kind": "point", "num": "03 / 05", "kick": "READ LUKE 2 TOGETHER", "text": "Out loud, before the gifts.", "sub": "Faith stat and Heart stat at once."},
+    {"kind": "point", "num": "04 / 05", "kick": "PACK THE GEAR", "text": "Running shoes in the suitcase.", "sub": "Decide before you leave."},
+    {"kind": "point", "num": "05 / 05", "kick": "MISSED A DAY?", "text": "Never miss twice.", "sub": "One slip isn't the end."},
+    {"kind": "point", "tone": "gold", "num": "1 CORINTHIANS 10:31", "kick": "SCRIPTURE", "text": "“Whether therefore ye eat, or drink… do all to the glory of God.”", "sub": "Even the Christmas meal."},
+    {"kind": "cta", "title": "PLAN IT TODAY.<br><b>NOT DEC 24.</b>", "text": "The System keeps your streak alive with small daily quests. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT'S YOUR CHRISTMAS MINIMUM?"}
+   ]
+  },
+  {
+   "id": "wealth-stat-about-to-drop",
+   "hookId": "money-stat",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "10 DAYS TO CHRISTMAS.", "show": "big", "big": "10", "small": "DAYS", "dur": 1.7},
+    {"cap": "YOUR WEALTH STAT IS <i>ABOUT TO DROP.</i>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 5, 4], "fill": [4, 4, 4, 1, 4], "dur": 2.0},
+    {"cap": "DECEMBER SWIPES.", "show": "none", "dur": 1.4},
+    {"cap": "<i>JANUARY BILLS.</i>", "show": "calendar", "months": ["NOV", "DEC", "JAN", "FEB"], "dur": 1.8},
+    {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+    {"cap": "YOU DON'T EVEN KNOW <i>YOUR NUMBER.</i>", "show": "crowd", "glow": false, "dur": 1.9},
+    {"cap": "“THE BORROWER IS SERVANT TO THE LENDER.” <b>PROV 22:7</b>", "show": "none", "dur": 2.3},
+    {"cap": "TONIGHT: <b>SET ONE NUMBER.</b>", "show": "none", "dur": 1.6},
+    {"cap": "WRITE THE NAMES. <b>SPLIT THE NUMBER.</b>", "show": "compare", "l": {"label": "NO PLAN", "box": "SWIPE"}, "r": {"label": "THE PLAN", "box": "LIST"}, "dur": 2.2},
+    {"cap": "CASH OR DEBIT. <b>NO NEW DEBT.</b>", "show": "none", "dur": 1.7},
+    {"cap": "GIVE WITHOUT <b>GOING UNDER.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "stop-letting-it-get-to-you",
+   "hookId": "become-unbothered",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {"kind": "cover", "tone": "alert", "banner": "READ THIS BEFORE YOU REPLY", "kick": "MIND STAT", "title": "STOP LETTING EVERYTHING <b>GET UNDER YOUR SKIN.</b>", "sub": "How to become unbothered →"},
+    {"kind": "countdown", "kick": "TIME LEFT", "big": "16", "title": "DAYS LEFT<br>IN 2026", "sub": "Don't spend them angry."},
+    {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "REPLAYING IT", "text": "One comment. Three hours of your head.", "sub": "They forgot it. You didn't."},
+    {"kind": "point", "num": "01 / 05", "kick": "WAIT 24 HOURS", "text": "No reply while you're heated.", "sub": "Most things don't need one."},
+    {"kind": "point", "num": "02 / 05", "kick": "ASK: WILL IT MATTER?", "text": "In a week? In a year?", "sub": "If not, let it go tonight."},
+    {"kind": "point", "num": "03 / 05", "kick": "STOP CHECKING", "text": "Mute it. Close the app.", "sub": "You can't heal in the thing hurting you."},
+    {"kind": "point", "num": "04 / 05", "kick": "PRAY FOR THEM", "text": "Hard to stay bitter at someone you pray for.", "sub": "Matthew 5:44."},
+    {"kind": "point", "num": "05 / 05", "kick": "PUT IT IN THE WORK", "text": "Train. Read. Build.", "sub": "Let the energy go somewhere useful."},
+    {"kind": "point", "tone": "gold", "num": "PROVERBS 19:11", "kick": "SCRIPTURE", "text": "“It is his glory to pass over a transgression.”", "sub": "Letting go is strength."},
+    {"kind": "cta", "title": "LET IT GO TONIGHT.<br><b>NOT NEXT YEAR.</b>", "text": "The System tracks your Mind stat with quests like this. <b>Coming soon.</b>", "sub": "SAVE THIS · WHAT ARE YOU LETTING GO?"}
+   ]
+  }
+ ]
+}
