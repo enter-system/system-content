@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-14 night run (for Dec 16, Wednesday)
+- Dec 15 was already made and handed over by hand on Dec 13, so this pack is Dec 16 (15 days left, 9 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Dec 7–14 returns no rows; Nov 29 – Dec 14 still only shows Nov 30 – Dec 2 (hand-posted Dec 3+ never appear).
+- #1 prayer-list (Dec 2): 318 views, 26 likes (still creeping up). #2 2-minute-rule (Dec 2): 263 views, 12 likes. Both remixed Dec 14 / Dec 15, so the remix is 1pct-rule (262 views) → 10:00 explainer "Two versions of you walk into 2027" (0.99^15 = 0.86, 1.01^15 = 1.16, 35% apart, Gal 6:9).
+- Only 2 library photos were 14+ days old, so no photo slideshow: all 4 slideshows are navy originals.
+- Picks: stop opening your phone first, 5-minute prayer + 15-day countdown, Ps 143:8 (08:00), easy days are making you weak, 5 hard things, 1 Cor 9:27 (12:00), your mind is your highest stat (14:00 video), habits won't survive Christmas unless you stack them + 9-day countdown, Zech 4:10 (16:00), only 2 Mondays left, Prov 27:1 (18:00 explainer), text these 5 people before Christmas, Prov 17:17 (20:00, new hook christmas-texts). Drafts: you missed yesterday, don't miss today (Prov 24:16), this is what 2027 could look like (app screens, the app post), 15 days left: day 1 or one day.
+- Sounds (virlo Dec 14 + socialpilot Dec 1–10, nothing newer): Numbers – TEMPOREX, I'm with You – Avril Lavigne, Huss Huss Huss – Zay, It's Time – Mariah Carey, Coming Up Roses – Harry Styles, The Night We Met instrumental.
+
 ## 2026-12-13 night run (for Dec 15, Tuesday)
 - Dec 14 was already made and handed over by hand on Dec 12, so this pack is Dec 15 (16 days left, 10 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
