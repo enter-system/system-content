@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-16",
+ "posts": [
+  {
+   "id": "draft-missed-yesterday",
+   "hookId": "never-miss-twice",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {"cap": "YOU MISSED <i>YESTERDAY.</i>", "show": "none", "dur": 1.5},
+    {"cap": "NOW YOUR BRAIN SAYS <i>“START OVER IN JANUARY.”</i>", "show": "calendar", "months": ["DEC", "JAN"], "dur": 2.1},
+    {"cap": "DON'T LISTEN.", "show": "none", "dur": 1.3},
+    {"cap": "ONE MISS IS <b>AN ACCIDENT.</b>", "show": "none", "dur": 1.6},
+    {"cap": "TWO MISSES IS <i>A NEW HABIT.</i>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [2, 2, 2, 2, 2], "dur": 2.0},
+    {"cap": "“A JUST MAN FALLETH SEVEN TIMES, AND RISETH UP AGAIN.” <b>PROV 24:16</b>", "show": "none", "dur": 2.4},
+    {"cap": "DO THE SMALLEST VERSION. <b>TODAY.</b>", "show": "big", "big": "2", "small": "MINUTES", "dur": 1.9},
+    {"cap": "NEVER MISS <b>TWICE.</b>", "show": "crowd", "glow": true, "dur": 1.7}
+   ],
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "id": "draft-what-2027-could-look-like",
+   "hookId": "app-sneak-peek",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "THIS IS WHAT<br>2027 COULD<br><b>LOOK LIKE.</b>",
+   "frames": [
+    {"photo": "photos/app/00-choose-your-form.jpg", "text": "Pick who you're <b>becoming.</b>"},
+    {"photo": "photos/app/01-home-level-up.jpg", "text": "Every habit is <b>a stat.</b>"},
+    {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% a day. <b>Tracked.</b>"},
+    {"photo": "photos/app/05-scripture-game.jpg", "text": "Scripture <b>every day.</b>"},
+    {"photo": "photos/app/02-streak.jpg", "text": "Don't break <b>the streak.</b>"},
+    {"photo": "photos/app/08-your-world.jpg", "text": "The System. <b>Coming soon.</b>"}
+   ],
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "id": "draft-day-1-or-one-day",
+   "hookId": "streak-day-1",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "ALERT",
+   "hook": "15 DAYS LEFT.<br>DAY 1 OR<br><b>ONE DAY?</b>",
+   "scenes": [0, 3, 4, 5],
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  }
+ ]
+}

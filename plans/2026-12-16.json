@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-16",
+ "note": "Nightly run (Mon Dec 14 night ET). Dec 15 was already made and handed over by hand on Dec 13, so this is Wednesday Dec 16 (15 days left, 9 to Christmas, 2 Mondays left). Inbox empty and only 2 library photos are 14+ days old, so no photo slideshow: all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 – Dec 2 rows; prayer-list (318) and 2-minute-rule were remixed Dec 14 / Dec 15, so the remix is 1pct-rule (262 views) as the 10:00 explainer 'two versions of you walk into 2027'.",
+ "posts": [
+  {
+   "id": "5-minute-prayer-before-phone",
+   "hookId": "prayer-quest",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DO THIS TOMORROW MORNING",
+     "kick": "FAITH STAT",
+     "title": "STOP OPENING YOUR PHONE FIRST. <b>DO THIS 5-MINUTE PRAYER.</b>",
+     "sub": "Before your feet hit the floor →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "15",
+     "title": "DAYS LEFT<br>IN 2026",
+     "sub": "15 mornings. 75 minutes with God."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "PHONE FIRST",
+     "text": "Your first thought belongs to the feed.",
+     "sub": "Then you wonder why you feel scattered."
+    },
+    {
+     "kind": "point",
+     "num": "MIN 1",
+     "kick": "THANK HIM",
+     "text": "Name three things. Out loud.",
+     "sub": "Breath. A bed. Another day."
+    },
+    {
+     "kind": "point",
+     "num": "MIN 2",
+     "kick": "BE HONEST",
+     "text": "Tell Him what you're worried about.",
+     "sub": "He already knows. Say it anyway."
+    },
+    {
+     "kind": "point",
+     "num": "MIN 3",
+     "kick": "ASK FOR TODAY",
+     "text": "Wisdom for one decision you're facing.",
+     "sub": "Just today's. Not the whole year."
+    },
+    {
+     "kind": "point",
+     "num": "MIN 4",
+     "kick": "PRAY FOR ONE PERSON",
+     "text": "By name. Then text them later.",
+     "sub": "Faith stat and Heart stat at once."
+    },
+    {
+     "kind": "point",
+     "num": "MIN 5",
+     "kick": "BE STILL",
+     "text": "No talking. Just listen.",
+     "sub": "Then pick up the phone."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "PSALM 143:8",
+     "kick": "SCRIPTURE",
+     "text": "“Cause me to hear thy lovingkindness in the morning.”",
+     "sub": "Morning first. Phone second."
+    },
+    {
+     "kind": "cta",
+     "title": "START TOMORROW.<br><b>NOT MONDAY.</b>",
+     "text": "The System turns morning prayer into a daily quest with a streak. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHICH MINUTE DO YOU SKIP?"
+    }
+   ]
+  },
+  {
+   "id": "two-versions-of-you-2027",
+   "hookId": "1pct-rule",
+   "remixOf": "1pct-rule",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "15 DAYS LEFT IN 2026.",
+     "show": "big",
+     "big": "15",
+     "small": "DAYS LEFT",
+     "dur": 1.7
+    },
+    {
+     "cap": "<i>TWO VERSIONS OF YOU</i> WALK INTO 2027.",
+     "show": "compare",
+     "l": {
+      "label": "VERSION A",
+      "box": "1% WORSE"
+     },
+     "r": {
+      "label": "VERSION B",
+      "box": "1% BETTER"
+     },
+     "dur": 2.2
+    },
+    {
+     "cap": "VERSION A <i>SKIPS IT.</i>",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "0.99 × 15 DAYS = <i>0.86</i>",
+     "show": "big",
+     "big": "0.86",
+     "small": "0.99^15",
+     "dur": 1.9
+    },
+    {
+     "cap": "VERSION B <b>DOES 1% MORE.</b>",
+     "show": "none",
+     "dur": 1.5
+    },
+    {
+     "cap": "1.01 × 15 DAYS = <b>1.16</b>",
+     "show": "big",
+     "big": "1.16",
+     "small": "1.01^15",
+     "dur": 1.9
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "THEY END UP <i>35% APART.</i>",
+     "show": "bars",
+     "names": [
+      "A",
+      "B"
+     ],
+     "from": [
+      5,
+      5
+     ],
+     "fill": [
+      4,
+      6
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "IN JUST <i>TWO WEEKS.</i>",
+     "show": "calendar",
+     "months": [
+      "DEC",
+      "JAN"
+     ],
+     "dur": 1.6
+    },
+    {
+     "cap": "“IN DUE SEASON WE SHALL REAP, IF WE FAINT NOT.” <b>GAL 6:9</b>",
+     "show": "none",
+     "dur": 2.3
+    },
+    {
+     "cap": "PICK YOUR 1%. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "id": "5-hard-things-before-2027",
+   "hookId": "cold-shower",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "CHECK YOURSELF RIGHT NOW",
+     "kick": "BODY STAT",
+     "title": "EASY DAYS ARE <b>MAKING YOU WEAK.</b>",
+     "sub": "5 hard things to do daily →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "15",
+     "title": "DAYS LEFT<br>IN 2026",
+     "sub": "15 days of hard things."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "ALWAYS COMFORTABLE",
+     "text": "Every easy choice makes the next hard one harder.",
+     "sub": "Comfort compounds too."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 05",
+     "kick": "COLD FINISH",
+     "text": "Last 30 seconds of your shower: cold.",
+     "sub": "Do it before you can argue."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 05",
+     "kick": "MOVE FIRST",
+     "text": "20 push-ups before coffee.",
+     "sub": "Small. Daily. Not optional."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 05",
+     "kick": "WALK OUTSIDE",
+     "text": "Even when it's cold. Especially then.",
+     "sub": "20 minutes. No excuses."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 05",
+     "kick": "SAY NO ONCE",
+     "text": "Skip one thing you crave today.",
+     "sub": "Second dessert. Extra scroll."
+    },
+    {
+     "kind": "point",
+     "num": "05 / 05",
+     "kick": "THE HARD TASK FIRST",
+     "text": "The thing you've been avoiding. Before noon.",
+     "sub": "Then the day gets lighter."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "1 CORINTHIANS 9:27",
+     "kick": "SCRIPTURE",
+     "text": "“I keep under my body, and bring it into subjection.”",
+     "sub": "Discipline is spiritual too."
+    },
+    {
+     "kind": "cta",
+     "title": "PICK ONE TODAY.<br><b>NOT JANUARY.</b>",
+     "text": "The System turns hard things into daily quests for your Strength stat. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHICH ONE ARE YOU STARTING?"
+    }
+   ]
+  },
+  {
+   "id": "protect-your-mind-stat",
+   "hookId": "mind-stat",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "YOUR MIND IS<br>YOUR HIGHEST<br><b>STAT.</b>",
+   "scenes": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "tiktokSound": "I'm with You – Avril Lavigne (slow motion trend)"
+  },
+  {
+   "id": "stack-habits-christmas-proof",
+   "hookId": "habit-stack",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DON'T SCROLL PAST THIS",
+     "kick": "PRODUCTIVITY",
+     "title": "YOUR HABITS WON'T SURVIVE CHRISTMAS. <b>UNLESS YOU STACK THEM.</b>",
+     "sub": "Here's how →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "9",
+     "title": "DAYS UNTIL<br>CHRISTMAS",
+     "sub": "Lock them in before the trip."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "HABITS ON A SCHEDULE",
+     "text": "New place. New schedule. Habit gone.",
+     "sub": "Stacked habits travel with you."
+    },
+    {
+     "kind": "math",
+     "kick": "THE FORMULA",
+     "big": "OLD + NEW",
+     "text": "“After I [old habit], I will [new habit].” Tie it to what you already do."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 04",
+     "kick": "COFFEE",
+     "text": "After I pour coffee, I read one chapter.",
+     "sub": "Coffee happens anywhere."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 04",
+     "kick": "BRUSH TEETH",
+     "text": "After I brush my teeth, 10 push-ups.",
+     "sub": "Even at your in-laws'."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 04",
+     "kick": "SIT DOWN TO EAT",
+     "text": "Before I eat, I thank God out loud.",
+     "sub": "Lead the table."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 04",
+     "kick": "PLUG IN THE PHONE",
+     "text": "After I plug it in, I write tomorrow's one task.",
+     "sub": "Then lights out."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "ZECHARIAH 4:10",
+     "kick": "SCRIPTURE",
+     "text": "“For who hath despised the day of small things?”",
+     "sub": "Small habits. Big year."
+    },
+    {
+     "kind": "cta",
+     "title": "STACK ONE TODAY.<br><b>NOT DEC 26.</b>",
+     "text": "The System turns stacked habits into daily quests with XP. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT'S YOUR FIRST STACK?"
+    }
+   ]
+  },
+  {
+   "id": "2-mondays-left",
+   "hookId": "start-monday-lie",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "<i>“I'LL START MONDAY.”</i>",
+     "show": "none",
+     "dur": 1.5
+    },
+    {
+     "cap": "THERE ARE <i>2 MONDAYS</i> LEFT IN 2026.",
+     "show": "big",
+     "big": "2",
+     "small": "MONDAYS LEFT",
+     "dur": 2.0
+    },
+    {
+     "cap": "YOU SAID IT IN <i>SEPTEMBER.</i>",
+     "show": "calendar",
+     "months": [
+      "SEP",
+      "OCT",
+      "NOV",
+      "DEC"
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "AND OCTOBER. <i>AND NOVEMBER.</i>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "MONDAY NEVER <i>STARTS ANYTHING.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "“BOAST NOT THYSELF OF TO MORROW.” <b>PROV 27:1</b>",
+     "show": "none",
+     "dur": 2.2
+    },
+    {
+     "cap": "IT'S WEDNESDAY. <b>THAT COUNTS.</b>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "ONE QUEST. <b>TODAY.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      3,
+      3,
+      2,
+      2,
+      3
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "BY MONDAY YOU'RE <b>ALREADY ON DAY 6.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 2.0
+    }
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "text-these-5-before-christmas",
+   "hookId": "christmas-texts",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DO THIS TONIGHT",
+     "kick": "HEART STAT",
+     "title": "TEXT THESE 5 PEOPLE <b>BEFORE CHRISTMAS.</b>",
+     "sub": "Not a group chat →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "9",
+     "title": "DAYS UNTIL<br>CHRISTMAS",
+     "sub": "Nine days. Five texts."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "“WE SHOULD CATCH UP”",
+     "text": "You keep saying it. Another year passes.",
+     "sub": "Silence grows quietly."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 05",
+     "kick": "THE ONE WHO SHAPED YOU",
+     "text": "A parent, coach or pastor. Say thank you.",
+     "sub": "Be specific about what they did."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 05",
+     "kick": "THE ONE WHO DRIFTED",
+     "text": "“Thought of you today. How are you?”",
+     "sub": "That's the whole text."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 05",
+     "kick": "THE ONE HAVING A HARD YEAR",
+     "text": "Holidays hit some people hard.",
+     "sub": "“Praying for you this week.”"
+    },
+    {
+     "kind": "point",
+     "num": "04 / 05",
+     "kick": "THE ONE YOU OWE AN APOLOGY",
+     "text": "Short. Honest. No excuses.",
+     "sub": "Romans 12:18."
+    },
+    {
+     "kind": "point",
+     "num": "05 / 05",
+     "kick": "THE ONE WHO PUSHES YOU",
+     "text": "Ask them to keep you accountable in 2027.",
+     "sub": "Iron sharpens iron."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "PROVERBS 17:17",
+     "kick": "SCRIPTURE",
+     "text": "“A friend loveth at all times.”",
+     "sub": "Show it this week."
+    },
+    {
+     "kind": "cta",
+     "title": "SEND ONE TONIGHT.<br><b>NOT CHRISTMAS EVE.</b>",
+     "text": "The System tracks your Heart stat with quests like this. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHO ARE YOU TEXTING FIRST?"
+    }
+   ]
+  }
+ ]
+}
