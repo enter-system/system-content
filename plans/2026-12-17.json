@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-17",
+ "note": "Nightly run (Tue Dec 15 night ET). Dec 16 was already made and handed over on Dec 14, so this is Thursday Dec 17 (14 days left, 8 to Christmas, 2 Mondays left). Inbox empty; all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 - Dec 2 rows; remix is prayer-list (318 views, the leader) with a Christmas angle: 8 names, one a day until Christmas.",
+ "posts": [
+  {"id": "night-routine-fixes-mornings", "hookId": "night-routine", "time": "08:00", "type": "slides", "slides": [
+   {"kind": "cover", "tone": "alert", "banner": "DO THIS TONIGHT", "kick": "ROUTINE", "title": "YOUR NIGHT IS <b>RUINING YOUR MORNING.</b>", "sub": "The 4-step fix →"},
+   {"kind": "countdown", "kick": "TIME LEFT", "big": "14", "title": "DAYS LEFT<br>IN 2026", "sub": "14 nights. 14 better mornings."},
+   {"kind": "point", "num": "STEP 1", "kick": "PLAN TOMORROW", "text": "Write tomorrow's one main task.", "sub": "Decide tonight. Don't negotiate at 6 AM."},
+   {"kind": "point", "num": "STEP 2", "kick": "RESET THE ROOM", "text": "Clothes out. Desk clear. 5 minutes.", "sub": "Morning you will thank you."},
+   {"kind": "point", "tone": "alert", "num": "STEP 3", "kick": "PHONE OUT OF REACH", "text": "Charge it across the room.", "sub": "Scrolling in bed is stealing your sleep."},
+   {"kind": "point", "tone": "gold", "num": "STEP 4 · PSALM 4:8", "kick": "PRAY, THEN SLEEP", "text": "“I will both lay me down in peace, and sleep.”", "sub": "End the day with God, not the feed."},
+   {"kind": "cta", "title": "START TONIGHT.<br><b>NOT MONDAY.</b>", "text": "The System turns your night routine into daily quests with a streak. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH STEP DO YOU SKIP?"}
+  ]},
+  {"id": "8-names-before-christmas", "hookId": "prayer-list", "remixOf": "prayer-list", "time": "10:00", "type": "explainer", "scenes": [
+   {"cap": "8 DAYS <i>UNTIL CHRISTMAS.</i>", "show": "big", "big": "8", "small": "DAYS LEFT", "dur": 1.7},
+   {"cap": "YOU SAID <i>“I'LL PRAY FOR YOU”</i> THIS YEAR.", "show": "none", "dur": 1.8},
+   {"cap": "HOW MANY TIMES <i>DID YOU?</i>", "show": "none", "dur": 1.5},
+   {"cap": "HERE'S THE FIX.", "show": "none", "dur": 1.3},
+   {"cap": "WRITE <b>8 NAMES.</b> TONIGHT.", "show": "big", "big": "8", "small": "NAMES", "dur": 1.8},
+   {"cap": "PRAY FOR <b>ONE A DAY</b> UNTIL CHRISTMAS.", "show": "calendar", "months": ["17", "18", "19", "20", "21", "22", "23", "24", "25"], "dur": 2.0},
+   {"cap": "THEN TEXT THEM: <b>“PRAYED FOR YOU TODAY.”</b>", "show": "none", "dur": 2.0},
+   {"cap": "FAITH STAT. <b>HEART STAT.</b> SAME QUEST.", "show": "bars", "names": ["FTH", "HRT"], "from": [3, 3], "fill": [6, 6], "dur": 2.0},
+   {"cap": "“PRAY ONE FOR ANOTHER.” <b>JAMES 5:16</b>", "show": "none", "dur": 2.0},
+   {"cap": "WHO'S FIRST? <b>START TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+  ], "tiktokSound": "Last Christmas – Wham! (\"Last Christmas x Phat Winter\" trend)"},
+  {"id": "boring-money-habits-2027", "hookId": "stats-boring-money", "time": "12:00", "type": "slides", "slides": [
+   {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "WEALTH STAT", "title": "STOP SPENDING TO FEEL BETTER. <b>DO THESE 4 BORING HABITS.</b>", "sub": "Before 2027 →"},
+   {"kind": "point", "tone": "alert", "num": "WHAT IT'S COSTING YOU", "kick": "CHRISTMAS SPENDING", "text": "Every “treat yourself” comes back in January.", "sub": "The bill always shows up."},
+   {"kind": "point", "num": "01 / 04", "kick": "CHECK YOUR ACCOUNT DAILY", "text": "60 seconds. Every morning.", "sub": "You can't fix what you don't look at."},
+   {"kind": "point", "num": "02 / 04", "kick": "THE 24-HOUR RULE", "text": "Want it? Wait a day.", "sub": "Most wants are gone by tomorrow."},
+   {"kind": "point", "num": "03 / 04", "kick": "PAY YOURSELF FIRST", "text": "Save before you spend. Even $5.", "sub": "The amount matters less than the habit."},
+   {"kind": "point", "tone": "gold", "num": "04 / 04 · PROVERBS 21:5", "kick": "WRITE THE PLAN", "text": "“The thoughts of the diligent tend only to plenteousness.”", "sub": "A budget is just a plan on paper."},
+   {"kind": "cta", "title": "PICK ONE TODAY.<br><b>NOT JANUARY.</b>", "text": "The System turns money habits into quests for your Wealth stat. <b>Coming soon.</b>", "sub": "SAVE THIS · WHICH ONE IS HARDEST?"}
+  ]},
+  {"id": "your-body-keeps-score", "hookId": "body-stat", "time": "14:00", "type": "video", "kicker": "WARNING", "hook": "YOUR BODY<br>KEEPS<br><b>SCORE.</b>", "scenes": [0, 1, 4, 5], "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"},
+  {"id": "quiet-time-before-christmas", "hookId": "quiet-time-table", "time": "16:00", "type": "slides", "slides": [
+   {"kind": "cover", "tone": "alert", "banner": "DON'T SCROLL PAST THIS", "kick": "FAITH STAT", "title": "CHRISTMAS WEEK WILL <b>KILL YOUR QUIET TIME.</b>", "sub": "Set it up so you won't skip →"},
+   {"kind": "countdown", "kick": "TIME LEFT", "big": "8", "title": "DAYS UNTIL<br>CHRISTMAS", "sub": "Lock it in before the chaos."},
+   {"kind": "point", "num": "01 / 04", "kick": "SAME SPOT", "text": "One chair. Bible already open on it.", "sub": "No setup. Just sit."},
+   {"kind": "point", "num": "02 / 04", "kick": "SAME TIME", "text": "Before anyone else wakes up.", "sub": "The house gets loud fast."},
+   {"kind": "point", "num": "03 / 04", "kick": "SMALL PLAN", "text": "One chapter. One prayer. One line in a journal.", "sub": "10 minutes. Done."},
+   {"kind": "point", "tone": "gold", "num": "04 / 04 · PSALM 46:10", "kick": "BE STILL", "text": "“Be still, and know that I am God.”", "sub": "Phone in another room."},
+   {"kind": "cta", "title": "SET THE CHAIR TONIGHT.<br><b>START TOMORROW.</b>", "text": "The System tracks your quiet time as a daily Faith quest. <b>Coming soon.</b>", "sub": "SAVE THIS · WHERE'S YOUR SPOT?"}
+  ]},
+  {"id": "dopamine-reset-signs", "hookId": "dopamine-reset", "time": "18:00", "type": "explainer", "scenes": [
+   {"cap": "<i>SIGNS</i> YOU NEED A DOPAMINE RESET.", "show": "none", "dur": 1.7},
+   {"cap": "YOU CAN'T READ <i>ONE PAGE</i> WITHOUT YOUR PHONE.", "show": "none", "dur": 1.9},
+   {"cap": "SILENCE FEELS <i>UNCOMFORTABLE.</i>", "show": "none", "dur": 1.5},
+   {"cap": "EVERYTHING FEELS <i>BORING</i> UNLESS IT'S A SCREEN.", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [4, 4, 4, 4, 4], "fill": [2, 2, 1, 2, 2], "dur": 2.1},
+   {"cap": "HERE'S THE SCARY PART.", "show": "none", "dur": 1.4},
+   {"cap": "IT'S BEEN <i>SAME PERSON, SAME SCROLL</i> ALL YEAR.", "show": "calendar", "months": ["JAN", "APR", "AUG", "DEC"], "dur": 2.0},
+   {"cap": "“I WILL NOT BE BROUGHT UNDER THE POWER OF ANY.” <b>1 COR 6:12</b>", "show": "none", "dur": 2.3},
+   {"cap": "THE FIX: <b>NO PHONE THE FIRST HOUR.</b>", "show": "big", "big": "60", "small": "MINUTES", "dur": 1.9},
+   {"cap": "REPLACE IT WITH <b>A WALK. A BOOK. PRAYER.</b>", "show": "none", "dur": 1.9},
+   {"cap": "14 DAYS LEFT. <b>START TODAY.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+  ], "tiktokSound": "Numbers – TEMPOREX"},
+  {"id": "signs-youre-leveling-up", "hookId": "signs-leveling-up", "time": "20:00", "type": "slides", "slides": [
+   {"kind": "cover", "tone": "alert", "banner": "CHECK YOURSELF RIGHT NOW", "kick": "LEVEL CHECK", "title": "YOU'RE LEVELING UP <b>IF THIS IS YOU.</b>", "sub": "Even if it doesn't feel like it →"},
+   {"kind": "point", "num": "SIGN 1", "kick": "BORED BY OLD HABITS", "text": "The things you used to love feel like a waste.", "sub": "That's growth, not a problem."},
+   {"kind": "point", "num": "SIGN 2", "kick": "SMALLER CIRCLE", "text": "Fewer people. Better conversations.", "sub": "Quality over noise."},
+   {"kind": "point", "num": "SIGN 3", "kick": "YOU NOTICE THE SCROLL", "text": "You catch yourself and put it down.", "sub": "That's your Mind stat rising."},
+   {"kind": "point", "num": "SIGN 4", "kick": "GOD BEFORE PHONE", "text": "More mornings than not.", "sub": "Not perfect. Just more."},
+   {"kind": "point", "tone": "gold", "num": "PHILIPPIANS 1:6", "kick": "KEEP GOING", "text": "“He which hath begun a good work in you will perform it.”", "sub": "He's not done with you."},
+   {"kind": "cta", "title": "DON'T STOP NOW.<br><b>14 DAYS LEFT.</b>", "text": "The System shows your stats rising so you can see the progress. <b>Coming soon.</b>", "sub": "SAVE THIS · HOW MANY ARE YOU?"}
+  ]}
+ ]
+}

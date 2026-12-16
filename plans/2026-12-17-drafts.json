@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "posts": [
+  {"id": "draft-one-thing-today", "hookId": "1-thing-today", "time": "09:00", "type": "explainer", "scenes": [
+   {"cap": "IF YOU ONLY DO <i>ONE THING</i> TODAY…", "show": "none", "dur": 1.7},
+   {"cap": "NOT 10 THINGS. <i>NOT A NEW PLAN.</i>", "show": "none", "dur": 1.5},
+   {"cap": "THE ONE THING YOU'VE BEEN <i>AVOIDING.</i>", "show": "none", "dur": 1.7},
+   {"cap": "DO IT <b>BEFORE NOON.</b>", "show": "big", "big": "12", "small": "PM DEADLINE", "dur": 1.7},
+   {"cap": "EVERYTHING ELSE GETS <b>LIGHTER.</b>", "show": "bars", "names": ["FTH", "STR", "INT", "WLT", "HRT"], "from": [3, 3, 3, 3, 3], "fill": [4, 4, 5, 4, 4], "dur": 2.0},
+   {"cap": "“BUT ONE THING IS NEEDFUL.” <b>LUKE 10:42</b>", "show": "none", "dur": 2.0},
+   {"cap": "14 DAYS LEFT. <b>PICK IT NOW.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+  ], "tiktokSound": "It's Time – Mariah Carey"},
+  {"id": "draft-life-became-rpg", "hookId": "life-rpg", "time": "13:00", "type": "montage", "kicker": "SYSTEM ALERT", "hook": "POV: YOUR<br>LIFE JUST<br><b>BECAME AN RPG.</b>", "frames": [
+   {"photo": "photos/app/00-choose-your-form.jpg", "text": "Choose your <b>form.</b>"},
+   {"photo": "photos/app/01-home-level-up.jpg", "text": "Habits become <b>stats.</b>"},
+   {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Quests <b>every day.</b>"},
+   {"photo": "photos/app/02-streak.jpg", "text": "Build the <b>streak.</b>"},
+   {"photo": "photos/app/06-recovery-map.jpg", "text": "Map your <b>recovery.</b>"},
+   {"photo": "photos/app/08-your-world.jpg", "text": "The System. <b>Coming soon.</b>"}
+  ], "tiktokSound": "I'm with You – Avril Lavigne (slow motion trend)"},
+  {"id": "draft-14-days-consistency", "hookId": "30-days", "time": "17:00", "type": "video", "kicker": "ALERT", "hook": "14 DAYS.<br>SHOW UP<br><b>EVERY ONE.</b>", "scenes": [0, 2, 3, 4, 5], "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"}
+ ]
+}
