@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-15 night run (for Dec 17, Thursday)
+- Dec 16 was already made and handed over by hand on Dec 14, so this pack is Dec 17 (14 days left, 8 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Nov 29 – Dec 15 still only shows Nov 30 – Dec 2 (hand-posted Dec 3+ never appear).
+- #1 prayer-list (Dec 2): 318 views, 26 likes. #2 2-minute-rule (Dec 2): 263 views, 12 likes. 2-minute-rule and 1pct-rule were remixed Dec 15 / Dec 16, so the remix is prayer-list with a Christmas angle → 10:00 explainer "8 days until Christmas. Write 8 names" (one a day, then text them, James 5:16).
+- No photo slideshow again (inbox empty): all 4 slideshows are navy originals, trimmed to 7 slides each per the 5–7 rule.
+- Picks: your night is ruining your morning, 4-step night routine + 14-day countdown, Ps 4:8 (08:00), stop spending to feel better, 4 boring money habits, Prov 21:5 (12:00), your body keeps score (14:00 video), Christmas week will kill your quiet time + 8-day countdown, Ps 46:10 (16:00), signs you need a dopamine reset, 1 Cor 6:12 (18:00 explainer), you're leveling up if this is you, Phil 1:6 (20:00). Drafts: if you only do one thing today (Luke 10:42), POV your life became an RPG (app screens), 14 days, show up every one.
+- Sounds (virlo Dec 15 + socialpilot Dec 1–10): Last Christmas – Wham! (Last Christmas x Phat Winter trend, new this week), Huss Huss Huss – Zay, Numbers – TEMPOREX, It's Time – Mariah Carey, I'm with You – Avril Lavigne, The Night We Met instrumental.
+
 ## 2026-12-14 night run (for Dec 16, Wednesday)
 - Dec 15 was already made and handed over by hand on Dec 13, so this pack is Dec 16 (15 days left, 9 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).

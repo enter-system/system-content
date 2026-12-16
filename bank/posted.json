@@ -4891,6 +4891,139 @@
     "fb-story"
    ],
    "manual": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:00",
+   "id": "night-routine-fixes-mornings",
+   "hook": "night-routine",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "id": "8-names-before-christmas",
+   "hook": "prayer-list",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Last Christmas – Wham! (\"Last Christmas x Phat Winter\" trend)"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "12:00",
+   "id": "boring-money-habits-2027",
+   "hook": "stats-boring-money",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:00",
+   "id": "your-body-keeps-score",
+   "hook": "body-stat",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:00",
+   "id": "quiet-time-before-christmas",
+   "hook": "quiet-time-table",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:00",
+   "id": "dopamine-reset-signs",
+   "hook": "dopamine-reset",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Numbers – TEMPOREX"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:00",
+   "id": "signs-youre-leveling-up",
+   "hook": "signs-leveling-up",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:00",
+   "id": "draft-one-thing-today",
+   "hook": "1-thing-today",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "It's Time – Mariah Carey"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "13:00",
+   "id": "draft-life-became-rpg",
+   "hook": "life-rpg",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "I'm with You – Avril Lavigne (slow motion trend)"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "17:00",
+   "id": "draft-14-days-consistency",
+   "hook": "30-days",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
   }
  ]
 }
