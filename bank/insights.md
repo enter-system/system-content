@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-16 night run (for Dec 18, Friday)
+- Dec 17 was already made and handed over by hand on Dec 15, so this pack is Dec 18 (13 days left, 7 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Nov 29 – Dec 16 still only shows Nov 30 – Dec 2 (hand-posted Dec 3+ never appear). Numbers unchanged.
+- #1 prayer-list (Dec 2): 318 views, 26 likes. #2 2-minute-rule (Dec 2): 263 views, 12 likes. Those plus 1pct-rule were remixed Dec 15–17, so the remix is the Dec 2 "29 days left, grade your 5 stats" post (150 views) → 18:00 explainer "13 days left. Grade your 5 stats" (Gal 6:9).
+- No photo slideshow: inbox empty and every library photo was used within 14 days.
+- Picks: your hardest task is a boss fight + 13-day countdown, 1 Cor 16:13 (08:00), check your screen time × 13 days, Eph 5:16 (10:00 explainer, new hook screen-time-math), your circle is your ceiling, Prov 13:20 (12:00), beat the January crowd (14:00 video), read Luke 1–2 before Christmas + 7-day countdown, Luke 2:11 (16:00), grade your 5 stats (18:00), Christmas will break your streak / never miss twice, Lam 3:22–23 (20:00). Drafts: 10-minute walk after dinner (1 Cor 6:20), POV your to-do list gives you XP (app screens), nobody claps for day 47.
+- Sounds (vidiq 14-day popular list + virlo Dec 16 + socialpilot Dec 1–10): NOT DONE YET – Tkandz, Huss Huss Huss – Zay, Chopin Nocturne No. 2 Piano Mono – moshimo, Rockin' Around the Christmas Tree – Brenda Lee, Coming Up Roses – Harry Styles, Saxophones getting louder (Sped Up) – AntonioVivald.
+
 ## 2026-12-15 night run (for Dec 17, Thursday)
 - Dec 16 was already made and handed over by hand on Dec 14, so this pack is Dec 17 (14 days left, 8 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
