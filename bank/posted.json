@@ -5024,6 +5024,140 @@
    ],
    "manual": true,
    "tiktokSound": "The Night We Met (instrumental) – \"Nostalgic POV\" audio"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:00",
+   "id": "boss-fight-before-noon",
+   "hook": "boss-fight",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "id": "screen-time-x-13",
+   "hook": "screen-time-math",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "NOT DONE YET – Tkandz"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:00",
+   "id": "circle-before-2027",
+   "hook": "friend-audit",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:00",
+   "id": "beat-january-crowd",
+   "hook": "before-january-crowd",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:00",
+   "id": "read-luke-before-christmas",
+   "hook": "advent-luke-plan",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "id": "grade-your-5-stats-13",
+   "hook": "5-stats-2027",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Chopin Nocturne No. 2 Piano Mono – moshimo sound design",
+   "remixOf": "5-stats-2027"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:00",
+   "id": "never-miss-twice-christmas",
+   "hook": "december-day-1",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:00",
+   "id": "draft-walk-after-dinner",
+   "hook": "walk-daily",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "Rockin' Around the Christmas Tree – Brenda Lee"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "13:00",
+   "id": "draft-todo-gives-xp",
+   "hook": "todo-xp",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "Coming Up Roses – Harry Styles"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:00",
+   "id": "draft-nobody-claps",
+   "hook": "level-up-silent",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "Saxophones getting louder (Sped Up) – AntonioVivald"
   }
  ]
 }
