@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-18",
+ "note": "Nightly run (Wed Dec 16 night ET). Dec 17 was already made and handed over on Dec 15, so this is Friday Dec 18 (13 days left, 7 to Christmas, 2 Mondays left). Inbox empty and library photos all used within 14 days, so all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 - Dec 2 rows; prayer-list, 2-minute-rule and 1pct-rule were remixed Dec 15-17, so the remix is the next one, the Dec 2 'grade your 5 stats' post (150 views) → 18:00 explainer with 13 days left.",
+ "posts": [
+  {
+   "id": "boss-fight-before-noon",
+   "hookId": "boss-fight",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DO THIS TOMORROW MORNING",
+     "kick": "MAIN QUEST",
+     "title": "YOUR HARDEST TASK IS A BOSS FIGHT. <b>FIGHT IT FIRST.</b>",
+     "sub": "The 4-step plan →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "13",
+     "title": "DAYS LEFT<br>IN 2026",
+     "sub": "13 boss fights. Or 13 more days of avoiding it."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "THE AVOIDING",
+     "text": "You think about it all day anyway.",
+     "sub": "Putting it off doesn't make it smaller."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 1",
+     "kick": "NAME THE BOSS",
+     "text": "Write the one task you keep dodging.",
+     "sub": "One line. Tonight."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 2",
+     "kick": "FIGHT IT FIRST",
+     "text": "Before email. Before the phone.",
+     "sub": "Full energy goes to the hardest thing."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "STEP 3 · 1 CORINTHIANS 16:13",
+     "kick": "STAND FAST",
+     "text": "“Quit you like men, be strong.”",
+     "sub": "25 minutes. Then claim the XP."
+    },
+    {
+     "kind": "cta",
+     "title": "FIGHT IT TOMORROW.<br><b>NOT MONDAY.</b>",
+     "text": "The System turns your main quest into XP and a streak. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT'S YOUR BOSS?"
+    }
+   ]
+  },
+  {
+   "id": "screen-time-x-13",
+   "hookId": "screen-time-math",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "CHECK YOUR <i>SCREEN TIME.</i> RIGHT NOW.",
+     "show": "none",
+     "dur": 1.7
+    },
+    {
+     "cap": "SAY IT'S <i>4 HOURS</i> A DAY.",
+     "show": "big",
+     "big": "4",
+     "small": "HOURS A DAY",
+     "dur": 1.7
+    },
+    {
+     "cap": "13 DAYS LEFT IN 2026.",
+     "show": "calendar",
+     "months": [
+      "DEC 18",
+      "DEC 22",
+      "DEC 25",
+      "DEC 28",
+      "DEC 31"
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "4 × 13 = <i>52 HOURS.</i>",
+     "show": "big",
+     "big": "52",
+     "small": "HOURS",
+     "dur": 1.8
+    },
+    {
+     "cap": "THAT'S MORE THAN <i>2 FULL DAYS</i> OF SCROLLING.",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "HERE'S THE TURN.",
+     "show": "none",
+     "dur": 1.3
+    },
+    {
+     "cap": "TAKE BACK <b>JUST 1 HOUR</b> A DAY.",
+     "show": "big",
+     "big": "13",
+     "small": "HOURS BACK",
+     "dur": 1.9
+    },
+    {
+     "cap": "PRAYER. A WORKOUT. <b>A BOOK FINISHED.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT"
+     ],
+     "from": [
+      2,
+      2,
+      2
+     ],
+     "fill": [
+      5,
+      5,
+      6
+     ],
+     "dur": 2.1
+    },
+    {
+     "cap": "“REDEEMING THE TIME.” <b>EPHESIANS 5:16</b>",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "CHECK IT. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "NOT DONE YET – Tkandz"
+  },
+  {
+   "id": "circle-before-2027",
+   "hookId": "friend-audit",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "CHECK YOURSELF RIGHT NOW",
+     "kick": "HEART STAT",
+     "title": "YOUR CIRCLE IS YOUR CEILING. <b>CHECK IT BEFORE 2027.</b>",
+     "sub": "5 friends that level you up →"
+    },
+    {
+     "kind": "point",
+     "num": "01 / 05",
+     "kick": "THE ONE WHO PRAYS",
+     "text": "Prays with you, not just for you.",
+     "sub": "Faith grows in pairs."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 05",
+     "kick": "THE ONE WHO TRAINS",
+     "text": "Texts you at 6 AM: “you coming?”",
+     "sub": "Your Strength stat needs a partner."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 05",
+     "kick": "THE TRUTH TELLER",
+     "text": "Tells you what you don't want to hear.",
+     "sub": "Kindly. But clearly."
+    },
+    {
+     "kind": "point",
+     "num": "04 / 05",
+     "kick": "THE ONE AHEAD",
+     "text": "A few levels ahead. Ask them questions.",
+     "sub": "Borrow their lessons."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "05 / 05 · PROVERBS 13:20",
+     "kick": "THE ONE YOU POUR INTO",
+     "text": "“He that walketh with wise men shall be wise.”",
+     "sub": "Then be that for someone else."
+    },
+    {
+     "kind": "cta",
+     "title": "TEXT ONE OF THEM TODAY.<br><b>NOT JANUARY.</b>",
+     "text": "The System tracks your Heart stat with daily quests. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHO'S MISSING FROM YOURS?"
+    }
+   ]
+  },
+  {
+   "id": "beat-january-crowd",
+   "hookId": "before-january-crowd",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "BEAT THE<br>JANUARY<br><b>CROWD.</b>",
+   "scenes": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "tiktokSound": "original sound – Zay (\"Huss Huss Huss\" locked-in chant)"
+  },
+  {
+   "id": "read-luke-before-christmas",
+   "hookId": "advent-luke-plan",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DON'T SCROLL PAST THIS",
+     "kick": "FAITH STAT",
+     "title": "READ THE CHRISTMAS STORY <b>BEFORE CHRISTMAS.</b>",
+     "sub": "Luke 1–2 in 7 days →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "7",
+     "title": "DAYS UNTIL<br>CHRISTMAS",
+     "sub": "Start tonight. Finish Christmas morning."
+    },
+    {
+     "kind": "point",
+     "num": "DEC 18–19",
+     "kick": "LUKE 1:1–38",
+     "text": "The angel. Zacharias. Mary's “yes.”",
+     "sub": "About 5 minutes a night."
+    },
+    {
+     "kind": "point",
+     "num": "DEC 20–21",
+     "kick": "LUKE 1:39–80",
+     "text": "Mary's song. John is born.",
+     "sub": "Read it slow."
+    },
+    {
+     "kind": "point",
+     "num": "DEC 22–24",
+     "kick": "LUKE 2:1–20",
+     "text": "The manger. The shepherds.",
+     "sub": "A few verses a day. Let it sink in."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "CHRISTMAS MORNING · LUKE 2:11",
+     "kick": "READ IT OUT LOUD",
+     "text": "“Unto you is born this day… a Saviour, which is Christ the Lord.”",
+     "sub": "Before the presents."
+    },
+    {
+     "kind": "cta",
+     "title": "START TONIGHT.<br><b>NOT CHRISTMAS EVE.</b>",
+     "text": "The System tracks your reading as a daily Faith quest. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHO ARE YOU READING WITH?"
+    }
+   ]
+  },
+  {
+   "id": "grade-your-5-stats-13",
+   "hookId": "5-stats-2027",
+   "remixOf": "5-stats-2027",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "13 DAYS LEFT. <i>GRADE YOUR 5 STATS.</i>",
+     "show": "big",
+     "big": "13",
+     "small": "DAYS LEFT",
+     "dur": 1.8
+    },
+    {
+     "cap": "FAITH. BODY. MIND. <i>WEALTH. HEART.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      3,
+      4,
+      2,
+      3,
+      4
+     ],
+     "dur": 2.1
+    },
+    {
+     "cap": "BE HONEST. <i>1 TO 10.</i>",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "ONE OF THEM IS <i>DRAGGING THE REST.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      3,
+      4,
+      2,
+      3,
+      4
+     ],
+     "fill": [
+      3,
+      4,
+      1,
+      3,
+      4
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "IF NOTHING CHANGES, <i>2027 GETS THE SAME GRADES.</i>",
+     "show": "compare",
+     "dur": 2.2,
+     "l": {
+      "label": "2026",
+      "fig": true
+     },
+     "r": {
+      "label": "2027",
+      "fig": true
+     },
+     "eq": true
+    },
+    {
+     "cap": "THE FIX: <b>ONE QUEST A DAY</b> FOR YOUR WEAKEST.",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "13 DAYS. <b>13 QUESTS.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      3,
+      4,
+      1,
+      3,
+      4
+     ],
+     "fill": [
+      4,
+      5,
+      5,
+      4,
+      5
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "“LET US NOT BE WEARY IN WELL DOING.” <b>GAL 6:9</b>",
+     "show": "none",
+     "dur": 2.1
+    },
+    {
+     "cap": "COMMENT YOUR WEAKEST. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "Chopin Nocturne No. 2 Piano Mono – moshimo sound design"
+  },
+  {
+   "id": "never-miss-twice-christmas",
+   "hookId": "december-day-1",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "READ THIS BEFORE THE HOLIDAYS",
+     "kick": "STREAK RULE",
+     "title": "CHRISTMAS WILL BREAK YOUR STREAK. <b>DON'T START OVER.</b>",
+     "sub": "The one rule that saves it →"
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "THE RESTART TRAP",
+     "text": "Miss one day. Quit until January.",
+     "sub": "That's how 2026 got away."
+    },
+    {
+     "kind": "point",
+     "num": "RULE",
+     "kick": "NEVER MISS TWICE",
+     "text": "Miss once? Fine. Not two days in a row.",
+     "sub": "One miss is a slip. Two is a new habit."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 03",
+     "kick": "SHRINK IT",
+     "text": "Travel day? 10 push-ups. One chapter.",
+     "sub": "The small version still counts."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 03",
+     "kick": "SET IT UP TONIGHT",
+     "text": "Pack the Bible. Pack the shoes.",
+     "sub": "Plan for the busy days now."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "03 / 03 · LAMENTATIONS 3:22–23",
+     "kick": "NEW EVERY MORNING",
+     "text": "“His compassions fail not. They are new every morning.”",
+     "sub": "Yesterday doesn't decide today."
+    },
+    {
+     "kind": "cta",
+     "title": "KEEP THE STREAK.<br><b>START TODAY.</b>",
+     "text": "The System tracks your streak so you can see it before you break it. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT HABIT ARE YOU PROTECTING?"
+    }
+   ]
+  }
+ ]
+}

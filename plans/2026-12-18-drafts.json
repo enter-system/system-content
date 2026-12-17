@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-18",
+ "posts": [
+  {"id": "draft-walk-after-dinner", "hookId": "walk-daily", "time": "09:00", "type": "explainer", "scenes": [
+   {"cap": "CHRISTMAS BREAK IS <i>COMING.</i>", "show": "none", "dur": 1.5},
+   {"cap": "BIG MEALS. <i>COUCH. REPEAT.</i>", "show": "none", "dur": 1.5},
+   {"cap": "YOUR BODY STAT <i>WON'T WAIT FOR JANUARY.</i>", "show": "bars", "names": ["STR"], "from": [5], "fill": [3], "dur": 1.9},
+   {"cap": "THE EASIEST FIX:", "show": "none", "dur": 1.2},
+   {"cap": "A <b>10-MINUTE WALK</b> AFTER DINNER.", "show": "big", "big": "10", "small": "MINUTES", "dur": 1.8},
+   {"cap": "BRING SOMEONE. <b>TALK. PRAY.</b>", "show": "none", "dur": 1.6},
+   {"cap": "EVERY NIGHT <b>UNTIL 2027.</b>", "show": "calendar", "months": ["18", "24", "25", "31"], "dur": 1.9},
+   {"cap": "“GLORIFY GOD IN YOUR BODY.” <b>1 COR 6:20</b>", "show": "none", "dur": 2.0},
+   {"cap": "10 MINUTES. <b>START TONIGHT.</b>", "show": "crowd", "glow": true, "dur": 1.8}
+  ], "tiktokSound": "Rockin' Around the Christmas Tree – Brenda Lee"},
+  {"id": "draft-todo-gives-xp", "hookId": "todo-xp", "time": "13:00", "type": "montage", "kicker": "SYSTEM ALERT", "hook": "POV: YOUR<br>TO-DO LIST<br><b>GIVES YOU XP.</b>", "frames": [
+   {"photo": "photos/app/01-home-level-up.jpg", "text": "Every task is <b>XP.</b>"},
+   {"photo": "photos/app/03-kicked-up-a-notch.jpg", "text": "Daily <b>quests.</b>"},
+   {"photo": "photos/app/04-one-percent-system.jpg", "text": "1% better <b>every day.</b>"},
+   {"photo": "photos/app/05-scripture-game.jpg", "text": "Faith is a <b>stat.</b>"},
+   {"photo": "photos/app/02-streak.jpg", "text": "Don't break the <b>streak.</b>"},
+   {"photo": "photos/app/07-guided-stretch.jpg", "text": "The System. <b>Coming soon.</b>"}
+  ], "tiktokSound": "Coming Up Roses – Harry Styles"},
+  {"id": "draft-nobody-claps", "hookId": "level-up-silent", "time": "17:00", "type": "video", "kicker": "ALERT", "hook": "NOBODY CLAPS<br>FOR DAY 47.<br><b>DO IT ANYWAY.</b>", "scenes": [0, 3, 4, 5], "tiktokSound": "Saxophones getting louder (Sped Up) – AntonioVivald"}
+ ]
+}
