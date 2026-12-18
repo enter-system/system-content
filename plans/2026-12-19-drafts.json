@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-19",
+ "posts": [
+  {
+   "id": "draft-new-year-now",
+   "hookId": "new-year-before-new-year",
+   "time": "09:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "STOP WAITING FOR <i>JANUARY 1.</i>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "THE CALENDAR <i>WON'T CHANGE YOU.</i>",
+     "show": "calendar",
+     "months": [
+      "DEC 19",
+      "DEC 25",
+      "DEC 31",
+      "JAN 1"
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "EVERYONE STARTS IN JANUARY. <i>MOST QUIT BY FEBRUARY.</i>",
+     "show": "crowd",
+     "dur": 2.1
+    },
+    {
+     "cap": "YOU HAVE <b>12 DAYS</b> OF HEAD START.",
+     "show": "big",
+     "big": "12",
+     "small": "DAYS",
+     "dur": 1.8
+    },
+    {
+     "cap": "PICK <b>ONE HABIT.</b> START IT TODAY.",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "BY JAN 1 IT'S <b>ALREADY A STREAK.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT"
+     ],
+     "from": [
+      10,
+      10,
+      10
+     ],
+     "fill": [
+      40,
+      40,
+      40
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "“NOW IS THE ACCEPTED TIME.” <b>2 COR 6:2</b>",
+     "show": "none",
+     "dur": 1.9
+    },
+    {
+     "cap": "NEW YEAR STARTS <b>TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "A Confident Push – The Sura Quintet"
+  },
+  {
+   "id": "draft-small-wins-xp",
+   "hookId": "xp-small-wins",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "WHAT IF EVERY<br>SMALL WIN<br><b>GAVE YOU XP?</b>",
+   "frames": [
+    {
+     "photo": "photos/app/00-choose-your-form.jpg",
+     "text": "Choose your <b>form.</b>"
+    },
+    {
+     "photo": "photos/app/08-your-world.jpg",
+     "text": "Build your <b>world.</b>"
+    },
+    {
+     "photo": "photos/app/05-scripture-game.jpg",
+     "text": "Read the Word. <b>+XP.</b>"
+    },
+    {
+     "photo": "photos/app/07-guided-stretch.jpg",
+     "text": "Stretch. <b>+XP.</b>"
+    },
+    {
+     "photo": "photos/app/06-recovery-map.jpg",
+     "text": "Recover. <b>+XP.</b>"
+    },
+    {
+     "photo": "photos/app/01-home-level-up.jpg",
+     "text": "The System. <b>Coming soon.</b>"
+    }
+   ],
+   "tiktokSound": "Gentle and warm background piano solo – Noru"
+  },
+  {
+   "id": "draft-motivation-left",
+   "hookId": "discipline-vs-motivation",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "MOTIVATION LEFT.<br>DISCIPLINE<br><b>STAYED.</b>",
+   "scenes": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "tiktokSound": "In My Own Mind – Atomica Music"
+  }
+ ]
+}

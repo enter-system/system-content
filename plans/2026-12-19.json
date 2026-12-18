@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-19",
+ "note": "Nightly run (Thu Dec 17 night ET). Dec 18 was already made and handed over on Dec 16, so this is Saturday Dec 19 (12 days left, 6 to Christmas, 2 Mondays left). Inbox empty and only 2 library photos are 14+ days old, so all 4 slideshows are navy originals. Metricool analytics still only return Nov 30 - Dec 2 rows; prayer-list (remixed Dec 17) leads, so the remix is #2 2-minute-rule (last remixed Dec 15) → 18:00 explainer with a Christmas-week angle. App post at 14:00.",
+ "posts": [
+  {
+   "id": "saturday-decides-monday",
+   "hookId": "weekend-reset",
+   "time": "08:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DO THIS TOMORROW MORNING",
+     "kick": "WEEKEND QUEST",
+     "title": "YOUR SATURDAY DECIDES <b>YOUR MONDAY.</b>",
+     "sub": "The 4-step Saturday reset →"
+    },
+    {
+     "kind": "countdown",
+     "kick": "TIME LEFT",
+     "big": "12",
+     "title": "DAYS LEFT<br>IN 2026",
+     "sub": "Only 2 Mondays left. Don't waste the weekend before one."
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "THE LOST WEEKEND",
+     "text": "Sleep in. Scroll. Sunday-night panic.",
+     "sub": "Then Monday starts behind."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 1",
+     "kick": "WAKE AT YOUR WEEKDAY TIME",
+     "text": "Same alarm. No snooze.",
+     "sub": "Your body doesn't know it's Saturday."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 2",
+     "kick": "RESET YOUR SPACE",
+     "text": "20 minutes. Room, desk, kitchen.",
+     "sub": "A clean room is a clear head."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "STEP 3 · PSALM 90:12",
+     "kick": "PLAN THE WEEK",
+     "text": "“Teach us to number our days.”",
+     "sub": "Write 3 main quests for next week."
+    },
+    {
+     "kind": "cta",
+     "title": "RESET THIS SATURDAY.<br><b>NOT NEXT YEAR.</b>",
+     "text": "The System turns your week into daily quests and a streak. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT'S YOUR MAIN QUEST?"
+    }
+   ]
+  },
+  {
+   "id": "same-person-12-days",
+   "hookId": "same-person-last-year",
+   "time": "10:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "STOP. ARE YOU <i>THE SAME PERSON</i> AS LAST DECEMBER?",
+     "show": "compare",
+     "dur": 2.2,
+     "l": {
+      "label": "DEC 2025",
+      "fig": true
+     },
+     "r": {
+      "label": "DEC 2026",
+      "fig": true
+     },
+     "eq": true
+    },
+    {
+     "cap": "SAME HABITS. <i>SAME EXCUSES.</i>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "365 DAYS WENT BY.",
+     "show": "calendar",
+     "months": [
+      "JAN",
+      "APR",
+      "JUL",
+      "OCT",
+      "DEC"
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "AND YOUR STATS <i>DIDN'T MOVE.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      20,
+      30,
+      20,
+      20,
+      30
+     ],
+     "fill": [
+      20,
+      30,
+      20,
+      20,
+      30
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "HERE'S THE SCARY PART.",
+     "show": "none",
+     "dur": 1.4
+    },
+    {
+     "cap": "2027 WILL LOOK <i>EXACTLY THE SAME.</i>",
+     "show": "compare",
+     "dur": 2.0,
+     "l": {
+      "label": "2026",
+      "fig": true
+     },
+     "r": {
+      "label": "2027",
+      "fig": true
+     },
+     "eq": true
+    },
+    {
+     "cap": "UNLESS YOU START <b>BEFORE</b> JANUARY.",
+     "show": "big",
+     "big": "12",
+     "small": "DAYS LEFT",
+     "dur": 1.8
+    },
+    {
+     "cap": "ONE PRAYER. ONE WALK. <b>ONE PAGE.</b> EVERY DAY.",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "WLT",
+      "HRT"
+     ],
+     "from": [
+      20,
+      30,
+      20,
+      20,
+      30
+     ],
+     "fill": [
+      50,
+      50,
+      50,
+      30,
+      40
+     ],
+     "dur": 2.1
+    },
+    {
+     "cap": "“BE YE TRANSFORMED.” <b>ROMANS 12:2</b>",
+     "show": "none",
+     "dur": 1.8
+    },
+    {
+     "cap": "DON'T BE THE SAME. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "All Day, All Week (Extended Instrumental) – Soul Heads"
+  },
+  {
+   "id": "gift-budget-tonight",
+   "hookId": "budget-quest",
+   "time": "12:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "READ THIS BEFORE YOU BUY ANOTHER GIFT",
+     "kick": "WEALTH STAT",
+     "title": "CHRISTMAS IS DRAINING YOUR WEALTH STAT. <b>SET A LIMIT TONIGHT.</b>",
+     "sub": "The 4-step gift budget →"
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "THE JANUARY BILL",
+     "text": "Buy now. Panic when the statement comes.",
+     "sub": "Generous today, stressed in January."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 1",
+     "kick": "ONE NUMBER",
+     "text": "Decide your total Christmas budget.",
+     "sub": "Before you open one more tab."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 2",
+     "kick": "SPLIT IT BY NAME",
+     "text": "Every person gets a number.",
+     "sub": "Write it next to their name."
+    },
+    {
+     "kind": "point",
+     "num": "STEP 3",
+     "kick": "WHEN IT'S GONE, IT'S GONE",
+     "text": "Over the limit? Write a letter instead.",
+     "sub": "The best gifts aren't bought."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "PROVERBS 21:20",
+     "kick": "THE WISE KEEP SOME",
+     "text": "“A foolish man spendeth it up.”",
+     "sub": "Give freely. Not foolishly."
+    },
+    {
+     "kind": "cta",
+     "title": "SET THE NUMBER TONIGHT.<br><b>NOT AFTER CHRISTMAS.</b>",
+     "text": "The System tracks your Wealth stat with daily money quests. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT'S YOUR LIMIT?"
+    }
+   ]
+  },
+  {
+   "id": "your-life-has-stats",
+   "hookId": "app-sneak-peek",
+   "time": "14:00",
+   "type": "video",
+   "kicker": "SYSTEM ALERT",
+   "hook": "YOUR LIFE<br>HAS STATS.<br><b>SEE THEM.</b>",
+   "scenes": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "tiktokSound": "Stonks Me – Bruno Boe"
+  },
+  {
+   "id": "sluggard-wont-plow",
+   "hookId": "proverbs-sluggard",
+   "time": "16:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "DON'T SCROLL PAST THIS",
+     "kick": "FAITH STAT",
+     "title": "THE LAZY MAN WON'T WORK BECAUSE IT'S COLD. <b>DON'T BE HIM THIS WINTER.</b>",
+     "sub": "What Proverbs says →"
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "01 / 04 · PROVERBS 20:4",
+     "kick": "THE COLD EXCUSE",
+     "text": "“The sluggard will not plow by reason of the cold.”",
+     "sub": "Winter is not a reason to stop."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "02 / 04 · PROVERBS 26:14",
+     "kick": "THE SNOOZE",
+     "text": "“So doth the slothful upon his bed.”",
+     "sub": "Like a door on its hinges. Back and forth."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "03 / 04 · PROVERBS 13:4",
+     "kick": "WANTING ISN'T DOING",
+     "text": "“The soul of the sluggard desireth, and hath nothing.”",
+     "sub": "Goals without action stay goals."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "04 / 04 · PROVERBS 6:6",
+     "kick": "THE FIX",
+     "text": "“Go to the ant, thou sluggard; consider her ways.”",
+     "sub": "Small work. Every day. No one watching."
+    },
+    {
+     "kind": "cta",
+     "title": "PLOW IN THE COLD.<br><b>START TODAY.</b>",
+     "text": "The System turns small daily work into XP and a streak. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHICH VERSE HIT YOU?"
+    }
+   ]
+  },
+  {
+   "id": "christmas-week-2-minutes",
+   "hookId": "2-minute-rule",
+   "remixOf": "2-minute-rule",
+   "time": "18:00",
+   "type": "explainer",
+   "scenes": [
+    {
+     "cap": "6 DAYS TO CHRISTMAS. <i>TOO BUSY?</i>",
+     "show": "big",
+     "big": "6",
+     "small": "DAYS TO CHRISTMAS",
+     "dur": 1.8
+    },
+    {
+     "cap": "TRAVEL. FAMILY. <i>NO ROUTINE.</i>",
+     "show": "none",
+     "dur": 1.5
+    },
+    {
+     "cap": "THAT'S HOW HABITS <i>DIE IN DECEMBER.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT",
+      "HRT"
+     ],
+     "from": [
+      50,
+      50,
+      40,
+      40
+     ],
+     "fill": [
+      20,
+      20,
+      10,
+      30
+     ],
+     "dur": 2.0
+    },
+    {
+     "cap": "THE FIX: <b>THE 2-MINUTE VERSION.</b>",
+     "show": "big",
+     "big": "2",
+     "small": "MINUTES",
+     "dur": 1.7
+    },
+    {
+     "cap": "2 MINUTES OF <b>PRAYER.</b>",
+     "show": "bars",
+     "names": [
+      "FTH"
+     ],
+     "from": [
+      20
+     ],
+     "fill": [
+      40
+     ],
+     "dur": 1.5
+    },
+    {
+     "cap": "2 MINUTES OF <b>PUSH-UPS.</b>",
+     "show": "bars",
+     "names": [
+      "STR"
+     ],
+     "from": [
+      20
+     ],
+     "fill": [
+      40
+     ],
+     "dur": 1.5
+    },
+    {
+     "cap": "2 MINUTES OF <b>READING.</b>",
+     "show": "bars",
+     "names": [
+      "INT"
+     ],
+     "from": [
+      10
+     ],
+     "fill": [
+      40
+     ],
+     "dur": 1.5
+    },
+    {
+     "cap": "8 MINUTES A DAY. <b>STREAK SAVED.</b>",
+     "show": "calendar",
+     "months": [
+      "DEC 19",
+      "DEC 22",
+      "DEC 25",
+      "DEC 28",
+      "DEC 31"
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "“WHATSOEVER YE DO, DO ALL TO THE GLORY OF GOD.” <b>1 COR 10:31</b>",
+     "show": "none",
+     "dur": 2.2
+    },
+    {
+     "cap": "2 MINUTES. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ],
+   "tiktokSound": "boom clap (sped up) – Charli XCX"
+  },
+  {
+   "id": "break-wrecking-sleep",
+   "hookId": "sleep-stat",
+   "time": "20:00",
+   "type": "slides",
+   "slides": [
+    {
+     "kind": "cover",
+     "tone": "alert",
+     "banner": "CHECK YOURSELF RIGHT NOW",
+     "kick": "STRENGTH STAT",
+     "title": "CHRISTMAS BREAK IS WRECKING YOUR SLEEP. <b>FIX IT TONIGHT.</b>",
+     "sub": "4 rules for the break →"
+    },
+    {
+     "kind": "point",
+     "tone": "alert",
+     "num": "WHAT IT'S COSTING YOU",
+     "kick": "THE 2 AM SCROLL",
+     "text": "Up late. Up at noon. Tired all day.",
+     "sub": "Bad sleep drains every other stat."
+    },
+    {
+     "kind": "point",
+     "num": "01 / 04",
+     "kick": "SAME WAKE TIME",
+     "text": "Break or not. Same alarm.",
+     "sub": "Fix the morning, the night follows."
+    },
+    {
+     "kind": "point",
+     "num": "02 / 04",
+     "kick": "PHONE OUT OF THE ROOM",
+     "text": "Charge it in the kitchen.",
+     "sub": "Buy a $10 alarm clock."
+    },
+    {
+     "kind": "point",
+     "num": "03 / 04",
+     "kick": "NO COFFEE AFTER 2 PM",
+     "text": "Even on Christmas Eve.",
+     "sub": "Water and tea after lunch."
+    },
+    {
+     "kind": "point",
+     "tone": "gold",
+     "num": "04 / 04 · PSALM 127:2",
+     "kick": "REST IS A GIFT",
+     "text": "“For so he giveth his beloved sleep.”",
+     "sub": "Pray. Lights off. Same time."
+    },
+    {
+     "kind": "cta",
+     "title": "FIX YOUR SLEEP TONIGHT.<br><b>NOT JANUARY.</b>",
+     "text": "The System tracks sleep and streaks as daily quests. <b>Coming soon.</b>",
+     "sub": "SAVE THIS · WHAT TIME DID YOU SLEEP LAST NIGHT?"
+    }
+   ]
+  }
+ ]
+}
