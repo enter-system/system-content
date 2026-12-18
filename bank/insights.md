@@ -1,6 +1,16 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-17 night run (for Dec 19, Saturday)
+- Dec 18 was already made and handed over by hand on Dec 16, so this pack is Dec 19 (12 days left, 6 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Dec 3–17 returns no rows; Nov 29 – Dec 17 still only shows Nov 30 – Dec 2.
+- #1 prayer-list (Dec 2): 322 views, 27 likes (still creeping up). #2 2-minute-rule (Dec 2): 263 views, 12 likes (1pct-rule also 263 views, 6 likes). prayer-list was remixed Dec 17, so the remix is 2-minute-rule with a Christmas-week angle → 18:00 explainer "6 days to Christmas. Too busy? The 2-minute version" (prayer / push-ups / reading, 1 Cor 10:31).
+- No photo slideshow: inbox empty and only 2 library photos are 14+ days old.
+- Fix: explainer `bars` values are on a 0–100 scale (Dec 18 plans used 0–10, so those bars were nearly empty). Use 0–100.
+- Picks: your Saturday decides your Monday + 12-day countdown, Ps 90:12 (08:00), same person as last December, Rom 12:2 (10:00 explainer), Christmas is draining your Wealth stat / gift budget, Prov 21:20 (12:00), your life has stats (14:00 app video), the sluggard won't plow because it's cold, Prov 20:4 / 26:14 / 13:4 / 6:6 (16:00), Christmas-week 2-minute version (18:00 remix), Christmas break is wrecking your sleep, Ps 127:2 (20:00). Drafts: stop waiting for January 1 (2 Cor 6:2), what if every small win gave you XP (app screens), motivation left, discipline stayed.
+- Sounds (socialpilot Dec 15 + Metricool UK Dec 16): All Day, All Week – Soul Heads, Stonks Me – Bruno Boe, boom clap (sped up) – Charli XCX, A Confident Push – The Sura Quintet, Gentle and warm background piano solo – Noru, In My Own Mind – Atomica Music.
+
 ## 2026-12-16 night run (for Dec 18, Friday)
 - Dec 17 was already made and handed over by hand on Dec 15, so this pack is Dec 18 (13 days left, 7 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).

@@ -5158,6 +5158,140 @@
    ],
    "manual": true,
    "tiktokSound": "Saxophones getting louder (Sped Up) – AntonioVivald"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "08:00",
+   "id": "saturday-decides-monday",
+   "hook": "weekend-reset",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "id": "same-person-12-days",
+   "hook": "same-person-last-year",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "All Day, All Week (Extended Instrumental) – Soul Heads"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:00",
+   "id": "gift-budget-tonight",
+   "hook": "budget-quest",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "14:00",
+   "id": "your-life-has-stats",
+   "hook": "app-sneak-peek",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "Stonks Me – Bruno Boe"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:00",
+   "id": "sluggard-wont-plow",
+   "hook": "proverbs-sluggard",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "18:00",
+   "id": "christmas-week-2-minutes",
+   "hook": "2-minute-rule",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft",
+    "youtube",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true,
+   "tiktokSound": "boom clap (sped up) – Charli XCX",
+   "remixOf": "2-minute-rule"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:00",
+   "id": "break-wrecking-sleep",
+   "hook": "sleep-stat",
+   "type": "slides",
+   "platforms": [
+    "tiktok",
+    "ig-story",
+    "fb-story"
+   ],
+   "manual": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "09:00",
+   "id": "draft-new-year-now",
+   "hook": "new-year-before-new-year",
+   "type": "explainer",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "A Confident Push – The Sura Quintet"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:00",
+   "id": "draft-small-wins-xp",
+   "hook": "xp-small-wins",
+   "type": "montage",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "Gentle and warm background piano solo – Noru"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "id": "draft-motivation-left",
+   "hook": "discipline-vs-motivation",
+   "type": "video",
+   "platforms": [
+    "tiktok-draft"
+   ],
+   "manual": true,
+   "tiktokSound": "In My Own Mind – Atomica Music"
   }
  ]
 }
