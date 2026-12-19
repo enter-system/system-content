@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-20",
+ "posts": [
+  {
+   "id": "draft-no-zero-days-christmas",
+   "hookId": "never-zero-days",
+   "time": "09:00",
+   "type": "explainer",
+   "tiktokSound": "Classic deep house (1102303) – Yorm",
+   "scenes": [
+    {
+     "cap": "CHRISTMAS WEEK. <i>ZERO DAYS INCOMING.</i>",
+     "show": "calendar",
+     "months": [
+      "DEC 21",
+      "DEC 23",
+      "DEC 25",
+      "DEC 27"
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "NO GYM. NO BIBLE. <i>NO PLAN.</i>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT"
+     ],
+     "from": [
+      50,
+      50,
+      40
+     ],
+     "fill": [
+      0,
+      0,
+      0
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "A ZERO DAY BREAKS <i>THE CHAIN.</i>",
+     "show": "none",
+     "dur": 1.6
+    },
+    {
+     "cap": "THE RULE: <b>NEVER ZERO.</b>",
+     "show": "big",
+     "big": "1",
+     "small": "THING A DAY",
+     "dur": 1.7
+    },
+    {
+     "cap": "1 PUSH-UP COUNTS. <b>1 VERSE COUNTS.</b>",
+     "show": "none",
+     "dur": 1.8
+    },
+    {
+     "cap": "SMALL DAYS <b>KEEP THE STREAK.</b>",
+     "show": "bars",
+     "names": [
+      "FTH",
+      "STR",
+      "INT"
+     ],
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      35,
+      35,
+      30
+     ],
+     "dur": 1.9
+    },
+    {
+     "cap": "“LET US NOT BE WEARY IN WELL DOING.” <b>GAL 6:9</b>",
+     "show": "none",
+     "dur": 2.1
+    },
+    {
+     "cap": "NO ZERO DAYS. <b>START TODAY.</b>",
+     "show": "crowd",
+     "glow": true,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "draft-stats-show-up",
+   "hookId": "stats-screen-pov",
+   "time": "13:00",
+   "type": "montage",
+   "kicker": "SYSTEM ALERT",
+   "hook": "POV: YOUR HABITS<br>FINALLY<br><b>SHOW UP AS STATS.</b>",
+   "tiktokSound": "Animal Crossing 8:00 pm BGM (1544043) – Prico Studio",
+   "frames": [
+    {
+     "photo": "photos/app/01-home-level-up.jpg",
+     "text": "Your life. <b>Leveled.</b>"
+    },
+    {
+     "photo": "photos/app/04-one-percent-system.jpg",
+     "text": "1% a day. <b>Tracked.</b>"
+    },
+    {
+     "photo": "photos/app/02-streak.jpg",
+     "text": "Don't break <b>the streak.</b>"
+    },
+    {
+     "photo": "photos/app/05-scripture-game.jpg",
+     "text": "Faith stat. <b>+XP.</b>"
+    },
+    {
+     "photo": "photos/app/03-kicked-up-a-notch.jpg",
+     "text": "Kicked up <b>a notch.</b>"
+    },
+    {
+     "photo": "photos/app/08-your-world.jpg",
+     "text": "The System. <b>Coming soon.</b>"
+    }
+   ]
+  },
+  {
+   "id": "draft-level-up-quietly",
+   "hookId": "level-up-quietly",
+   "time": "17:00",
+   "type": "video",
+   "kicker": "WARNING",
+   "hook": "LEVEL UP QUIETLY.<br>LET 2027<br><b>DO THE TALKING.</b>",
+   "scenes": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "tiktokSound": "Slightly Japanese-style lounge music – Kazuoki Fujita"
+  }
+ ]
+}
