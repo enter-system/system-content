@@ -1,6 +1,15 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-18 night run (for Dec 20, Sunday)
+- Dec 19 was already made and handed over by hand on Dec 17, so this pack is Dec 20 (11 days left, 5 to Christmas, 2 Mondays left).
+- **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
+- Data: Metricool TikTok posts Nov 28 – Dec 18 still only returns Nov 30 – Dec 2 rows (hand-posted packs don't show up).
+- #1 prayer-list (Dec 2): 322 views, 27 likes. #2 2-minute-rule (Dec 2): 263 views, 12 likes; 1pct-rule (Dec 1) 263 views, 6 likes. The top two were remixed Dec 17 and Dec 19, so the remix is 1pct-rule → 10:00 explainer "11 days of 1%" (1.01^11 = 1.12, 0.99^11 = 0.90, a 22% gap).
+- No photo slideshow: inbox empty and only 2 library photos are 14+ days old.
+- Picks: read John before 2027 (21 chapters / 11 days, Ps 119:105) (08:00), 11 days of 1% (10:00 remix), only 2 Mondays left: day 1 is tonight (12:00), 3 quests before noon (14:00 scene video), track every dollar for 11 days, Prov 27:23 (16:00), 5 days to Christmas: phone in another room, 1 Cor 13:4 (18:00 explainer), Sunday night scroll is stealing your Monday, Ps 4:8 (20:00). Drafts: Christmas week no zero days (Gal 6:9), POV your habits show up as stats (app screens), level up quietly.
+- Sounds (Metricool UK Dec 16 + socialpilot Dec 1–10), none repeated from Dec 19: Numbers – TEMPOREX, original sound – Zay ("Huss Huss Huss"), Careful Consideration – Jon Björk, Classic deep house (1102303) – Yorm, Animal Crossing 8:00 pm BGM – Prico Studio, Slightly Japanese-style lounge music – Kazuoki Fujita.
+
 ## 2026-12-17 night run (for Dec 19, Saturday)
 - Dec 18 was already made and handed over by hand on Dec 16, so this pack is Dec 19 (12 days left, 6 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
