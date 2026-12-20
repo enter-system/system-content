@@ -1,6 +1,12 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-19 daily video run (for Dec 20): 2-video routine, app cancelled
+- 10:00 slot already filled by the approved Canva test "Nobody's Watching at 5 AM" (hype), so only Video B was made: funny.
+- Data: Metricool TikTok and YouTube returned no rows for Dec 5–19 (hand-posted videos don't show up). Widened to Nov 25: only Nov 30–Dec 2 rows. Best: prayer list 322 views/27 likes, 2-minute version 263/12, 1% math 263/6 (a hard number or command in line one). No watch-through reported. No data yet on real clips vs Canva anime vs Animation Studio.
+- No "enter.system clips" folder found in Google Drive. No Windsor tiktok_organic account connected.
+- 18:00 "POV: you said 5 more minutes" (Animation Studio, comic escalation: 7:30 → noon → 2027, then the you-with-goals yanks the blanket, sunrise run, loops back to 5:59). Search phrase from Ubersuggest: "5 more minutes meme" / "snooze button meme".
+
 ## 2026-12-18 night run (for Dec 20, Sunday)
 - Dec 19 was already made and handed over by hand on Dec 17, so this pack is Dec 20 (11 days left, 5 to Christmas, 2 Mondays left).
 - **Metricool still blocked:** "already reached the limit of 200 posts scheduled for the month" (tried twice). Whole pack sent to Nahum by hand (`manual: true`).
