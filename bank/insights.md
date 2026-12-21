@@ -1,6 +1,13 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-20 daily video run (for Dec 21): 2-video routine
+- Swapped from Dec 20 (hype 10:00 / funny 18:00): Dec 21 is funny at 10:00, hype at 18:00.
+- Data: Metricool TikTok and YouTube returned no rows for Dec 6–20 (Dec 20 videos published today, too fresh). Still no evidence on real clips vs Canva anime vs Animation Studio.
+- No "enter.system clips" folder in Google Drive. Windsor has no tiktok_organic account (only facebook_organic, instagram, GMB for other brands).
+- 10:00 "The gym in January vs February" (Canva h3max anime, 15 s, VO, isAigc). Ubersuggest: "gym in january vs february", "gym in january meme". Canva preview could not be viewed from here (media host blocked), so no still check.
+- 18:00 "Nobody claps for day 37" (Animation Studio, big payoff: free throws in rain/snow, misses on days 37/1/64/85/99, held-breath silence, swish on day 100 lights the whole block). Ubersuggest: "consistency motivation", "keep going motivation". Sync verified (rim clanks + drop), -14 LUFS.
+
 ## 2026-12-19 daily video run (for Dec 20): 2-video routine, app cancelled
 - 10:00 slot already filled by the approved Canva test "Nobody's Watching at 5 AM" (hype), so only Video B was made: funny.
 - Data: Metricool TikTok and YouTube returned no rows for Dec 5–19 (hand-posted videos don't show up). Widened to Nov 25: only Nov 30–Dec 2 rows. Best: prayer list 322 views/27 likes, 2-minute version 263/12, 1% math 263/6 (a hard number or command in line one). No watch-through reported. No data yet on real clips vs Canva anime vs Animation Studio.
