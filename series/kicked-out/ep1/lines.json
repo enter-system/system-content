@@ -1,0 +1,10 @@
+[
+{"id":"l1","text":"I got kicked out of the gym today... and got a restraining order.","voice":"am_puck","speed":1.0},
+{"id":"l2","text":"All I did was drop a dumbbell.","voice":"am_puck","speed":1.0},
+{"id":"l3","text":"On a guy's foot.","voice":"am_puck","speed":0.95},
+{"id":"l4","text":"The biggest guy in the gym.","voice":"am_puck","speed":0.9},
+{"id":"l5","text":"So now I have to stay five hundred feet away from him.","voice":"am_puck","speed":1.0,"asr":"So now I have to stay 500 feet away from him."},
+{"id":"l6","text":"Problem is... he goes to every gym in town.","voice":"am_puck","speed":1.0},
+{"id":"l7","text":"So there's only one place left to train.","voice":"am_puck","speed":1.0},
+{"id":"l8","text":"Day one.","voice":"am_puck","speed":0.9}
+]
