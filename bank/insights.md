@@ -1,6 +1,11 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-20 late changes from Nahum (Dec 21 rebuilt)
+- Nahum: Canva anime videos ("Nobody's Watching at 5 AM", gym anime) "don't perform well": no more anime. He wants it funny, 5 videos a day (9, 12, 15, 18, 21 ET; 4 funny + 1 hype at 18:00), one funny Canva video per day, and complained Canva comes in blurry and not 4K.
+- Canva AI video maxes out at 768p (h3max); this environment can't download media.canva.com to upscale. Cartoons now render in true 4K (--res 2160, ~8-9 min each on 2 CPUs).
+- Dec 21: 09:00 "My meal prep lasted one day" (Canva mockumentary, replaced the anime gym post); 12:00 "My resolutions by week 2"; 15:00 "Telling everyone your goals" vs the quiet guy squatting; 18:00 "Nobody claps for day 37" (re-rendered 4K); 21:00 "Just one more episode". Search phrases: meal prep meme, new year resolution meme, stop telling people your goals, staying up late meme.
+
 ## 2026-12-20 daily video run (for Dec 21): 2-video routine
 - Swapped from Dec 20 (hype 10:00 / funny 18:00): Dec 21 is funny at 10:00, hype at 18:00.
 - Data: Metricool TikTok and YouTube returned no rows for Dec 6–20 (Dec 20 videos published today, too fresh). Still no evidence on real clips vs Canva anime vs Animation Studio.
