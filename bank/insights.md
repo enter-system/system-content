@@ -1,6 +1,21 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-21 daily video run (for Dec 22): 5 videos + Kicked Out Ep. 2
+- Data (Metricool, Dec 7–21): TikTok returned 2 rows. #1 "POV: you said 5 more minutes" (Animation Studio cartoon, comic escalation, Dec 20 18:00): 770 views, 70 likes (9.1% like rate), 0 shares. #2 "Nobody's watching at 5 AM" (Canva anime, Dec 20 10:00): 107 views, 1 like. Watch-through, saves and avg time came back empty. YouTube "published in range" returned no rows. Dec 21 videos published today: too fresh.
+- Read: the funny Animation Studio cartoon beat the anime ~7x on views and ~70x on likes. Leaning all 5 into relatable comic escalation (same gag 3x, each bigger, record scratch, then the push), new angles on "5 more minutes" (procrastination you can see escalate).
+- No "enter.system clips" or "enter.system voice" folder in Google Drive, so all 5 are Animation Studio and Ep. 2 uses Kokoro am_puck. Windsor: no tiktok_organic account (only facebook_organic, instagram, GMB for other brands).
+- Dec 22 (all 4K Animation Studio, 30 fps, ~20 s, synthesized music, captions only):
+  - 09:00 "Picking ONE gym song took longer than my workout" (gym, teal/orange; +20 min, +1 hour, gym closes; "The song doesn't lift the weight. Hit shuffle. Go lift."). Search phrase: workout playlist meme.
+  - 12:00 "Me: I'll start Monday" (purple living room; Monday → holidays → 2027 with a beard; "Monday isn't magic. Start today. Even a Tuesday."). Search phrase: i'll start monday meme.
+  - 15:00 "Me: just ONE notification" (night desk, blue; 45 min → sourdough → 2 AM pressure-washing videos; "The exam is in 6 hours. Phone in another room. Go."). Search phrase: procrastination memes for students.
+  - 18:00 hype "Day 1: zero pull-ups" (night park → sunrise; drops on days 1/12/30, montage, held silence, chin over the bar on day 61 on the drop). Search phrase: first pull up progression.
+  - 21:00 "Me waiting for motivation to show up" (porch, seasons; day 3 → day 40 leaves + beard → day 200 snow + bird nest; "Motivation shows up AFTER you start."). Search phrase: stop waiting for motivation.
+  - 19:30 Kicked Out Ep. 2 "Day 2": paint cans → tire → Grandma's lawnmower (it starts, NEW PR), Grandma doesn't look up, doorbell, it's Tank: "Hi, Grandma." Cliffhanger: Tank is Grandma's other grandson.
+- Build notes: two 4K renders at once ran out of memory (8 GB) and hung; render one 4K film at a time (~7 min each). Whip transitions land the picture 4 frames late in verify: use cuts on gag hits. Keep an 8th of silence before the record scratch and no tom roll into a gag (both blurred the hit). verify still calls the scratch itself 'unclear' (the scratch sound has two onsets) and the pull-up drops +3f (a hard-edged flash end); checked frame by frame, the hits land on the beat. Files at libx264 veryfast crf 23: 13–18 MB at 4K.
+- Search phrases (Ubersuggest): workout playlist meme, i'll start monday meme, procrastination memes for students, first pull up progression, stop waiting for motivation.
+- Kicked Out Ep. 3 lines sent to Nahum to record (ep3-l1…l8).
+
 ## 2026-12-20 late changes from Nahum (Dec 21 rebuilt)
 - Nahum: Canva anime videos ("Nobody's Watching at 5 AM", gym anime) "don't perform well": no more anime. He wants it funny, 5 videos a day (9, 12, 15, 18, 21 ET; 4 funny + 1 hype at 18:00), one funny Canva video per day, and complained Canva comes in blurry and not 4K.
 - Canva AI video maxes out at 768p (h3max); this environment can't download media.canva.com to upscale. Cartoons now render in true 4K (--res 2160, ~8-9 min each on 2 CPUs).
