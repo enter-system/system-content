@@ -1,0 +1,56 @@
+[
+{
+"id": "l1",
+"text": "Day two in Grandma's garage.",
+"voice": "am_puck",
+"speed": 1.0
+},
+{
+"id": "l2",
+"text": "No weights. So I got creative.",
+"voice": "am_puck",
+"speed": 1.0
+},
+{
+"id": "l3",
+"text": "Paint cans? Too light.",
+"voice": "am_puck",
+"speed": 1.0
+},
+{
+"id": "l4",
+"text": "A tire? Better.",
+"voice": "am_puck",
+"speed": 1.0
+},
+{
+"id": "l5",
+"text": "Grandma's lawnmower? New personal record.",
+"voice": "am_puck",
+"speed": 1.0
+},
+{
+"id": "l6",
+"text": "Grandma didn't even look up.",
+"voice": "am_puck",
+"speed": 0.95
+},
+{
+"id": "l7",
+"text": "Then the doorbell rang.",
+"voice": "am_puck",
+"speed": 0.95
+},
+{
+"id": "l8",
+"text": "It was Tank.",
+"voice": "am_puck",
+"speed": 0.9
+},
+{
+"id": "l9",
+"text": "And he said... hi, Grandma.",
+"voice": "am_puck",
+"speed": 0.9
+}
+]

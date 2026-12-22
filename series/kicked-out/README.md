@@ -1,12 +1,15 @@
 # Kicked Out — enter.system animated series
 
-A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restraining order (500 ft), and since the big guy goes to every gym in town, he trains in Grandma's garage. Running gags: Grandma (deadpan, lawn chair, loud lemonade slurps), the rivalry, "Day N" signs. Every episode ends with "FOLLOW FOR DAY N+1".
+A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restraining order (500 ft), and since the big guy goes to every gym in town, he trains in Grandma's garage. Running gags: Grandma (deadpan, lawn chair, loud lemonade slurps), the rivalry, "Day N" signs. Ep. 2 cliffhanger: Tank is Grandma's other grandson. Every episode ends with "FOLLOW FOR DAY N+1".
 
 - Look: Lemo-Opuscar "Sci-Fi Sitcom Toon" (no sci-fi), vertical 1080x1920, 24 fps, ~28 s.
 - Cast: Dez (small, oversized BEAST tee, huge red headband), Tank (huge, tiny head, tiny pink fanny pack), Grandma.
 - Voice: Nahum will record his own voice lines (one file per line, named l1, l2… in the Drive folder "enter.system voice"). Until he does, Kokoro am_puck (offline TTS) stands in.
 - Build: clone github.com/lemomo-ai/lemo-opuscar, copy an episode folder to films/<name>/ in it, run `sh plugin/skills/lemo-opuscar/scripts/setup.sh deps voice`, put the TTS or his recordings in out/raw/<id>.wav, then `sh films/<name>/build.sh`.
 
-| Ep | Posted | File |
-|---|---|---|
-| 1 | 2026-12-21 19:30 ET | posts/2026-12-21/kicked-out-ep1.mp4 |
+| Ep | Posted | File | Story |
+|---|---|---|---|
+| 1 | 2026-12-21 19:30 ET | posts/2026-12-21/kicked-out-ep1.mp4 | Day 1: dumbbell on Tank's foot, restraining order, Grandma's garage. |
+| 2 | 2026-12-22 19:30 ET | posts/2026-12-22/kicked-out-ep2.mp4 | Day 2: paint cans → tire → Grandma's lawnmower (it starts). Doorbell: it's Tank. "Hi, Grandma." |
+
+Build note (cloud runs with Ubuntu ffmpeg 6.1): mux.sh's version gate and decoded-length check fail on 6.1, so Ep. 2 converted out/mix.wav to 16-bit and muxed with ffmpeg directly (loudnorm I=-14, TP=-1.5, libx264 crf 19, AAC 192k).

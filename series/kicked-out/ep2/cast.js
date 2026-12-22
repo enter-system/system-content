@@ -1,0 +1,197 @@
+// cast.js — original characters for "Kicked Out": Dez (small guy), Tank (the biggest guy in the gym), Grandma, and the garage props
+// Local coordinates: origin at the feet, y down. face = 1 looks right, -1 mirrored.
+import { lerp, hash, TAU } from '/core/lib.js';
+import { INK, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text } from './toon.js';
+import { eye, mouth, PAL } from './toonparts.js';
+
+export const C = {
+  dSkin: '#9a5f3d', dSkinS: '#774528', tee: '#f6f2e6', teeS: '#d9d0bd', band: '#ff5a3c', shorts: '#2f62c9', shoe: '#ffb020', shoeS: '#d78c00',
+  tSkin: '#e7a67c', tSkinS: '#c4825a', tank: '#7b8191', tankS: '#5b6070', tShorts: '#2b2838', tShoe: '#f6f2e6', tShoeS: '#d9d0bd', stripe: '#ff5a3c', fanny: '#ff9ecb', fannyS: '#e0719f',
+  gSkin: '#f2c9a0', gSkinS: '#d9a57c', hair: '#cbbce9', curl: '#ff9ecb', dress: '#9fd8c1', dressS: '#73b39b', chair: '#3fa7a0', web: '#f2d16b', webS: '#e8453c',
+  sweat: '#bfe9ff', paper: '#fbf7ea', paperS: '#e5dcc3', iron: '#4a4558', ironS: '#332f3f',
+};
+const sweatDrop = (x, y, s = 1) => shape(spline([[x, y - 16 * s], [x + 9 * s, y + 4 * s], [x, y + 12 * s], [x - 9 * s, y + 4 * s]]), { fill: C.sweat, lw: 5 });
+
+// —— Dez: small guy, tee three sizes too big down to his knees, huge red headband ——
+// P: {x,y,s,face,sq,tilt,lid,look,mouth,blink,jit,sweat, armR:{h,bend,fist}, armL, legL, legR, brow}
+export function dez(P) {
+  const p = { s: 1, face: 1, sq: 1, tilt: 0, lid: .2, look: [0, 0], mouth: { o: 0, w: 1, sm: 0 }, brow: 0, jit: 0, legL: [0, 0], legR: [0, 0], ...P };
+  push(); translate(p.x + p.jit, p.y); scale(p.s * p.face, p.s * p.sq);
+  // legs + shoes
+  for (const [sx, off] of [[-1, p.legL], [1, p.legR]]) {
+    const hip = [sx * 20, -96], ft = [sx * 26 + off[0], -14 + off[1]];
+    shape(noodle(hip, ft, 0, 18, 16), { fill: C.dSkin, lw: 6 });
+    shape(spline([[ft[0] - 18, ft[1] - 10], [ft[0] + 30, ft[1] - 12], [ft[0] + 36, ft[1] + 8], [ft[0] - 20, ft[1] + 10]]), { fill: C.shoe, lw: 6, shade: () => fillOnly(rect(ft[0] - 30, ft[1] + 2, 80, 20), C.shoeS, { boil: .3 }) });
+  }
+  // arms behind the tee? no: sleeves come out of the tee, drawn after the body
+  const sh = { R: [50, -258], L: [-50, -258] };
+  // tee (oversized, hangs to the knees)
+  shape(spline([[-86, -92], [-30, -84], [30, -86], [86, -94], [70, -200], [62, -262], [26, -282], [-26, -282], [-62, -262], [-70, -200]]), {
+    fill: C.tee, lw: 7, shade: () => { fillOnly([[30, -300], [110, -300], [110, -80], [40, -80]], C.teeS, { boil: .3 }); }
+  });
+  stroke(quad([-22, -280], [0, -262], [22, -280], 8), 5);   // collar
+  text('BEAST', 0, -190, { font: '800 30px "Baloo 2"', fill: C.band });
+  stroke(quad([-30, -150], [-10, -142], [8, -152], 6), 3);  // fold
+  // arms
+  for (const k of ['L', 'R']) {
+    const a = p['arm' + k]; if (!a) continue; const s0 = sh[k];
+    shape(noodle(s0, a.h, a.bend ?? 0, 34, 16), { fill: C.dSkin, lw: 6 });
+    shape(ell(s0[0] + (a.h[0] - s0[0]) * .18, s0[1] + (a.h[1] - s0[1]) * .18, 30, 26, 18), { fill: C.tee, lw: 6 });   // floppy sleeve
+    shape(ell(a.h[0], a.h[1], 15, 15, 14), { fill: C.dSkin, lw: 6 });
+  }
+  // head
+  push(); translate(0, -282); rotate(p.tilt);
+  shape(ell(0, -72, 64, 74, 44), { fill: C.dSkin, lw: 7, shade: () => fillOnly(ell(40, -60, 40, 80, 24), C.dSkinS, { boil: .3 }) });
+  shape(ell(-66, -70, 12, 16, 14), { fill: C.dSkin, lw: 6 });   // ear
+  // headband (one absurd idea: it's huge)
+  shape([[-70, -112], [70, -112], [72, -86], [-72, -86]], { fill: C.band, lw: 6 });
+  shape(spline([[-68, -102], [-108, -120], [-116, -84], [-70, -92]]), { fill: C.band, lw: 5 });   // knot tails
+  shape(spline([[-70, -96], [-112, -70], [-96, -52], [-66, -88]]), { fill: C.band, lw: 5 });
+  // eyes
+  const lid = p.blink ? 1 : p.lid;
+  eye(-14, -60, 22, 26, { lid, look: p.look, pupil: 5, skin: C.dSkin, jitter: p.pj || 0 });
+  eye(28, -60, 22, 26, { lid, look: p.look, pupil: 5, skin: C.dSkin, jitter: p.pj || 0 });
+  // brows: + worried (inner up), - angry
+  stroke([[-30, -96 - p.brow * 8], [-2, -94 + p.brow * 4]], 6); stroke([[14, -94 + p.brow * 4], [44, -96 - p.brow * 8]], 6);
+  stroke(quad([8, -42], [18, -34], [8, -28], 6), 5);   // nose
+  mouth(10, -16, 34, { ...p.mouth, lw: 5 });
+  if (p.sweat) { sweatDrop(-58, -100 + (p.sweat % 1) * 30, 1); sweatDrop(66, -118 + ((p.sweat + .5) % 1) * 30, .8); }
+  pop();
+  pop();
+}
+
+// —— Tank: enormous, tiny head, tiny pink fanny pack ——
+// P: {x,y,s,face,lid,look,brow,mouth,twitch,nostril,armR,armL,sq}
+export function tank(P) {
+  const p = { s: 1, face: 1, sq: 1, lid: .5, look: [0, .3], brow: -1, mouth: { o: 0, w: .8, sm: -.4 }, twitch: 0, nostril: 0, ...P };
+  push(); translate(p.x, p.y); scale(p.s * p.face, p.s * p.sq);
+  // legs
+  for (const sx of [-1, 1]) {
+    shape(noodle([sx * 80, -560], [sx * 96, -60], sx * 18, 150, 110), { fill: C.tSkin, lw: 7, shade: () => fillOnly(rect(sx > 0 ? 100 : -40, -600, 80, 560), C.tSkinS, { boil: .3 }) });
+    sneaker(sx * 110, 0, .62, sx);
+  }
+  // shorts
+  shape([[-190, -720], [190, -720], [200, -500], [20, -480], [-20, -480], [-200, -500]], { fill: C.tShorts, lw: 7 });
+  // torso (huge V)
+  shape(spline([[-170, -700], [170, -700], [300, -1040], [250, -1110], [-250, -1110], [-300, -1040]]), {
+    fill: C.tank, lw: 8, shade: () => fillOnly([[60, -1120], [320, -1120], [210, -690], [40, -690]], C.tankS, { boil: .3 })
+  });
+  stroke(quad([-90, -1108], [0, -1040], [90, -1108], 10), 6);   // neckline
+  // traps + neck
+  shape(spline([[-150, -1104], [-60, -1170], [60, -1170], [150, -1104]]), { fill: C.tSkin, lw: 7 });
+  // fanny pack (tiny)
+  shape(rr(-46, -742, 92, 46, 16), { fill: C.fanny, lw: 6, shade: () => fillOnly(rect(10, -750, 50, 60), C.fannyS, { boil: .3 }) });
+  stroke([[-180, -722], [-46, -720]], 5); stroke([[46, -720], [180, -722]], 5);
+  // arms
+  for (const k of ['L', 'R']) {
+    const a = p['arm' + k] || { h: [k === 'R' ? 330 : -330, -640], bend: k === 'R' ? -40 : 40 }; const s0 = [k === 'R' ? 260 : -260, -1060];
+    shape(noodle(s0, a.h, a.bend, 170, 100), { fill: C.tSkin, lw: 7 });
+    shape(ell(a.h[0], a.h[1], 62, 58, 22), { fill: C.tSkin, lw: 7 });
+  }
+  // tiny head
+  push(); translate(0, -1160);
+  shape(ell(0, -58, 56, 64, 36), { fill: C.tSkin, lw: 7, shade: () => fillOnly(ell(36, -50, 30, 70, 20), C.tSkinS, { boil: .3 }) });
+  shape(rr(-56, -126, 112, 34, 14), { fill: '#3a2a20', lw: 6 });   // buzz cut
+  const tw = p.twitch ? (Math.floor(p.twitch * 24) % 2 ? .25 : 0) : 0;
+  eye(-18, -62, 16, 15, { lid: p.lid + tw, look: p.look, pupil: 4, skin: C.tSkin, lw: 5 });
+  eye(18, -62, 16, 15, { lid: p.lid, look: p.look, pupil: 4, skin: C.tSkin, lw: 5 });
+  stroke([[-36, -86], [-4, -78 - p.brow * 6]], 7); stroke([[4, -78 - p.brow * 6], [36, -86]], 7);
+  const n = 1 + p.nostril * .6;
+  stroke(quad([0, -50], [9, -38], [0, -32], 6), 5); dot(-6, -34, 2.5 * n); dot(6, -34, 2.5 * n);
+  mouth(0, -16, 28, { ...p.mouth, lw: 5 });
+  pop();
+  pop();
+}
+
+// Tank's sneaker alone (also the insert close-up). sx: -1 left foot (mirrored)
+export function sneaker(x, y, s = 1, sx = 1, { squash = 0 } = {}) {
+  push(); translate(x, y); scale(s * sx, s * (1 - squash));
+  shape(spline([[-150, -40], [-120, -150], [10, -170], [90, -120], [250, -80], [270, -10], [-160, 0]]), {
+    fill: C.tShoe, lw: 8, shade: () => { fillOnly(rect(-200, -30, 500, 60), C.tShoeS, { boil: .3 }); }
+  });
+  for (let i = 0; i < 3; i++) stroke([[-40 + i * 50, -140 + i * 12], [10 + i * 50, -40]], 14, { line: C.stripe });
+  for (let i = 0; i < 4; i++) stroke([[-10 + i * 24, -150 + i * 8], [20 + i * 24, -160 + i * 8]], 5);   // laces
+  stroke([[-160, -28], [272, -28]], 6);
+  pop();
+}
+
+// Dumbbell (bar along x)
+export function dumbbell(x, y, a = 0, s = 1) {
+  push(); translate(x, y); rotate(a); scale(s);
+  shape(rr(-70, -9, 140, 18, 8), { fill: '#b9b4c6', lw: 5 });
+  for (const sx of [-1, 1]) shape(rr(sx * 70 - (sx > 0 ? 0 : 44), -44, 44, 88, 12), { fill: C.iron, lw: 6, shade: () => fillOnly(rect(sx * 70 + (sx > 0 ? 24 : -20), -50, 30, 100), C.ironS, { boil: .3 }) });
+  text('25', 92, 0, { font: '800 22px "Baloo 2"', fill: '#e9e4f5' });
+  pop();
+}
+
+// Paint can (bottom centre at 0)
+export function paintCan(x, y, a = 0, s = 1, col = '#3fa7a0') {
+  push(); translate(x, y); rotate(a); scale(s);
+  shape(rr(-44, -100, 88, 100, 8), { fill: '#c9ced8', lw: 6, shade: () => fillOnly(rect(16, -104, 40, 110), '#a5abb8', { boil: .3 }) });
+  shape(rect(-44, -76, 88, 44), { fill: col, lw: 5 });
+  shape(spline([[-10, -100], [6, -100], [8, -84], [0, -70], [-8, -84]]), { fill: col, lw: 4 });   // drip
+  stroke(arc(0, -100, 44, 46, Math.PI * 1.05, Math.PI * 1.95, 16), 5);   // handle
+  pop();
+}
+
+// Grandma in a lawn chair, sunglasses, curlers, lemonade. sip 0..1 (straw in mouth)
+export function grandma(P) {
+  const p = { s: 1, face: -1, sip: 0, head: 0, ...P };
+  push(); translate(p.x, p.y); scale(p.s * p.face, p.s);
+  // chair frame + webbing
+  stroke([[-120, 0], [70, -230]], 10, { line: C.chair }); stroke([[110, 0], [-60, -200]], 10, { line: C.chair });
+  shape([[-90, -200], [90, -200], [100, -150], [-100, -150]], { fill: C.web, lw: 6, shade: () => { for (let i = -2; i < 3; i++) fillOnly(rect(i * 40 - 8, -210, 16, 70), C.webS, { boil: .2 }); } });
+  shape([[60, -420], [110, -420], [100, -170], [70, -170]], { fill: C.web, lw: 6 });   // back rest (we see its edge)
+  // legs
+  shape(noodle([-40, -190], [-110, -20], -10, 40, 30), { fill: C.gSkin, lw: 6 });
+  shape(noodle([0, -190], [-60, -20], -10, 40, 30), { fill: C.gSkin, lw: 6 });
+  shape(spline([[-150, -24], [-90, -36], [-80, -4], [-150, 0]]), { fill: '#fbf7ea', lw: 5 }); shape(spline([[-100, -24], [-40, -36], [-30, -4], [-100, 0]]), { fill: '#fbf7ea', lw: 5 });
+  // body (dress)
+  shape(spline([[-80, -180], [70, -180], [80, -300], [40, -380], [-30, -380], [-70, -300]]), { fill: C.dress, lw: 7, shade: () => fillOnly(rect(10, -400, 90, 240), C.dressS, { boil: .3 }) });
+  for (let i = 0; i < 6; i++) dot(-40 + (i % 3) * 36, -330 + Math.floor(i / 3) * 70, 6, '#fbf7ea');
+  // arm holding the glass
+  const gl = [-70, -300 - p.sip * 70];
+  shape(noodle([-20, -360], gl, 30, 28, 20), { fill: C.gSkin, lw: 6 });
+  // head
+  push(); translate(0, -390); rotate(p.head);
+  shape(ell(0, -66, 58, 64, 36), { fill: C.gSkin, lw: 7, shade: () => fillOnly(ell(-30, -60, 30, 70, 20), C.gSkinS, { boil: .3 }) });
+  shape(spline([[-62, -80], [-50, -136], [20, -146], [64, -100], [58, -60], [30, -112], [-30, -116]]), { fill: C.hair, lw: 6 });
+  for (const [cx, cy] of [[-40, -132], [0, -146], [40, -128]]) shape(rr(cx - 16, cy - 12, 32, 24, 10), { fill: C.curl, lw: 5 });
+  // sunglasses (deadpan)
+  shape(rr(-62, -84, 50, 32, 10), { fill: INK, lw: 5 }); shape(rr(-6, -84, 50, 32, 10), { fill: INK, lw: 5 }); stroke([[-12, -72], [-6, -72]], 5);
+  stroke([[-48, -80], [-34, -70]], 3, { line: '#ffffff' });
+  stroke(quad([-48, -46], [-58, -38], [-46, -32], 6), 5);   // nose (faces left)
+  stroke(quad([-44, -16], [-30, -20], [-16, -16], 6), 5);   // flat mouth
+  pop();
+  // lemonade glass + straw
+  push(); translate(gl[0], gl[1]);
+  stroke([[4, -60], [26, -130 + p.sip * 40]], 5, { line: '#ff5a3c' });
+  shape([[-24, -64], [24, -64], [18, 10], [-18, 10]], { fill: '#fff2a8', lw: 6, shade: () => fillOnly(rect(-30, -70, 60, 18), '#fbf7ea', { boil: .3 }) });
+  shape(ell(-26, -60, 14, 14, 12), { fill: '#f2e04a', lw: 4 });   // lemon wheel
+  pop();
+  pop();
+}
+
+// —— Ep. 2 props ——
+// Car tire (centre at 0), r = outer radius
+export function tire(x, y, a = 0, s = 1) {
+  push(); translate(x, y); rotate(a); scale(s);
+  shape(ell(0, 0, 150, 150, 40), { fill: '#2b2733', lw: 8, shade: () => fillOnly(ell(40, 30, 120, 130, 30), '#1c1924', { boil: .3 }) });
+  shape(ell(0, 0, 70, 70, 28), { fill: '#c99a66', lw: 7 });   // hole (garage wall colour behind)
+  for (let i = 0; i < 10; i++) { const b = i / 10 * TAU; stroke([[Math.cos(b) * 105, Math.sin(b) * 105], [Math.cos(b) * 140, Math.sin(b) * 140]], 5, { line: '#4a4558' }); }
+  pop();
+}
+// Push lawnmower: deck centre at 0, handle up-left. run 0..1 = engine running (shakes, smoke)
+export function mower(x, y, a = 0, s = 1, run = 0, t = 0) {
+  push(); translate(x, y); rotate(a); scale(s);
+  const j = run ? (hash(Math.floor(t * 24)) - .5) * 10 * run : 0;
+  translate(j, -Math.abs(j) * .5);
+  stroke([[-60, -40], [-200, -300]], 12, { line: '#4a4558' }); stroke([[40, -40], [-120, -310]], 12, { line: '#4a4558' });
+  shape(rr(-230, -330, 140, 40, 16), { fill: '#2b2733', lw: 6 });   // handle grip
+  shape(spline([[-130, -10], [-110, -90], [0, -120], [120, -90], [140, -10], [0, 10]]), { fill: '#e8453c', lw: 8, shade: () => fillOnly(rect(40, -130, 120, 150), '#c23128', { boil: .3 }) });
+  shape(rr(-40, -150, 80, 50, 12), { fill: '#3a3646', lw: 6 });   // engine
+  stroke([[30, -150], [60, -190]], 6);   // pull cord
+  for (const wx of [-100, 100]) shape(ell(wx, 10, 36, 36, 20), { fill: '#2b2733', lw: 6 }), dot(wx, 10, 8, '#b9b4c6');
+  if (run > 0) for (let i = 0; i < 4; i++) { const u = ((t * 1.6 + i / 4) % 1); fillOnly(ell(-20 - u * 80, -160 - u * 160, 20 + u * 36, 18 + u * 30, 18), `rgba(200,195,210,${.7 * (1 - u) * run})`, { boil: .5 }); }
+  pop();
+}
