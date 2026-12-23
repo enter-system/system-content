@@ -1,0 +1,6 @@
+Kicked Out — Ep. 1 (28 s, 1080x1920)
+Picture: drawn entirely in code (HTML canvas). Line-boil engine and face/hand helpers adapted from the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar), see its LICENSE.
+Voice: Kokoro TTS (kokoro-onnx, Apache-2.0), voice am_puck.
+Sound: score and foley synthesised in code (numpy/scipy), using the library's core/audio/sfx.py helpers.
+Fonts: Baloo 2 and Bungee (Google Fonts via Fontsource, SIL Open Font License 1.1).
+No third-party samples, music or images.
