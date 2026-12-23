@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-22 daily video run (for Dec 23): 5 videos + Kicked Out Ep. 3
+- Data (Metricool, Dec 8–22): YouTube "POV: You Said 5 More Minutes" (Dec 20) hit 5,001 views, 44 likes, 13 s avg view. That's the channel's best by far. On TikTok the same video leads with 783 views and 71 likes, then "Just one more episode" (Dec 21) with 360 views and 26 likes. Day 37 basketball got 169, telling-your-goals 162, Kicked Out Ep. 1 only 47 views and 0 likes. Watch-through, avg time and saves came back empty. Dec 22 videos were too fresh to show.
+- Read: "POV: you said X" plus a time-escalation gag, about sleep, snacks or habits, is the winner. Leaned into POV and "me vs me" hooks, a seasonal Christmas angle, and one hype payoff. Kicked Out is weak so far but still runs per Nahum's plan; watch Ep. 2/3.
+- No "enter.system clips" or "enter.system voice" in Drive, so all 5 are Animation Studio (4K, 30 fps, ~20 s) and Ep. 3 uses Kokoro am_puck. Windsor has no tiktok_organic account.
+- Dec 23:
+  - 09:00 "POV: you said just ONE cookie" (Christmas kitchen; one cookie, one tray, the gingerbread house roof, then "Enjoy Christmas. Then tomorrow, go for that walk."). Search phrase: eating christmas cookies meme.
+  - 12:00 "Night me vs morning me" (split night/dawn; bigger plans each time, snooze then slap then the alarm thrown out the window; "Make the plan smaller. Then actually do it."). Search phrase: me in the morning vs me at night meme.
+  - 15:00 "POV: it's leg day" (gym; shoe tie, plant, full disguise past the squat rack, buddy blocks the door; "One set. Your legs carry everything."). Search phrase: skipping leg day meme.
+  - 18:00 hype "Day 1: can't kickflip. Day 100?" (sunset skatepark, falls on days 1/9/27/58, held silence, lands it on the drop; "Nobody films day 27. Keep falling forward."). Search phrase: learning to kickflip.
+  - 21:00 "Me researching how to be productive" (yellow room; one video, then gear, then filming his own productivity video, essay still blank; "Write one sentence. Now."). Search phrase: productive procrastination.
+  - 19:30 Kicked Out Ep. 3 "Day 3": Tank is Dez's cousin, 500 ft vs a 20 ft garage, Grandma chalks a line, push-up war ends with Grandma in her lawn chair on Tank's back, sign "WINNER KEEPS THE GARAGE".
+- Build notes: three agents built films in parallel and shared a flock render lock (one 4K render at a time). At 4K the renderer writes out/video-2160p.mp4, so mux/verify need --res 2160. crf 20 gives 40–50 MB at 4K and crf 23 gives 23–25 MB, so the posted files are crf 26 or crf 23 with maxrate 6.8M (10–19 MB). The sandbox pins ffmpeg to 6.1 (a shim), so Lemo mux.sh is bypassed with a direct ffmpeg mux.
+- Kicked Out Ep. 4 lines sent to Nahum to record (ep4-l1…l9).
+
 ## 2026-12-21 daily video run (for Dec 22): 5 videos + Kicked Out Ep. 2
 - Data (Metricool, Dec 7–21): TikTok returned 2 rows. #1 "POV: you said 5 more minutes" (Animation Studio cartoon, comic escalation, Dec 20 18:00): 770 views, 70 likes (9.1% like rate), 0 shares. #2 "Nobody's watching at 5 AM" (Canva anime, Dec 20 10:00): 107 views, 1 like. Watch-through, saves and avg time came back empty. YouTube "published in range" returned no rows. Dec 21 videos published today: too fresh.
 - Read: the funny Animation Studio cartoon beat the anime ~7x on views and ~70x on likes. Leaning all 5 into relatable comic escalation (same gag 3x, each bigger, record scratch, then the push), new angles on "5 more minutes" (procrastination you can see escalate).
