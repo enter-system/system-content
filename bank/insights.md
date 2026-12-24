@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-23 daily video run (for Dec 24, Christmas Eve): 5 videos + Kicked Out Ep. 4
+- Data (Metricool, Dec 9–23): YouTube "POV: You Said 5 More Minutes" (Dec 20) is up to 8,360 views and 52 likes, with a 15 s average view. Next on YouTube: Day 37 (1,318), resolutions (1,261), telling your goals (1,145) and Kicked Out Ep. 1 (984 views, 17 s average view, the longest watch on the channel). TikTok: 5 more minutes 783 views / 71 likes, one more episode 425 / 29, Day 37 174, telling goals 162, start Monday 144, first pull-up 107. Dec 22–23 posts are too fresh to judge. Watch-through and saves came back empty.
+- Read: YouTube Shorts is where reach is growing, 5–10x TikTok on the same video. A "POV:" or "Me:" hook plus a time or stakes escalation still wins. Kicked Out does better on YouTube than TikTok, so keep it going.
+- No "enter.system clips" or "enter.system voice" in Drive, so all 5 are Animation Studio (4K, 30 fps, 19–21.5 s, verify all ✓) and Ep. 4 uses Kokoro am_puck. Windsor has no tiktok_organic account.
+- Dec 24:
+  - 09:00 "Me: I'll wrap gifts early this year": Dec 1, Dec 20, then 11:59 PM, wraps the lamp, wraps himself; "Don't wrap your goals at 11:59." Search phrase: wrapping gifts last minute.
+  - 12:00 "POV: you checked the mirror after ONE workout": one push-up flex, tape measure, a 400-pic shoot; "Results take months, not minutes." Search phrase: gym mirror check.
+  - 15:00 "Me: I'll be SO productive over the break": plan list, a book as a pillow, "I AM the couch"; "Pick ONE thing. 10 minutes a day." Search phrase: holiday procrastination.
+  - 18:00 hype "Day 1: he couldn't play one note": an adult learning piano, sour notes on days 1/14/45/80, silence, then he plays for his family on Christmas Eve and the room turns gold; "Nobody hears the practice." Search phrase: learning piano as an adult.
+  - 21:00 "Me trying to go for a run in winter": door slam, 5 layers, 12 layers and rolls down the steps; "The door is the hardest part." Search phrase: cold weather running meme.
+  - 19:30 Kicked Out Ep. 4 "Day 4" (Christmas Eve): groceries, snow, tree stuck in the garage door, Grandma calls a tie and pulls out her arm-wrestling trophy. Also posted as a Facebook Reel.
+- Build notes: 4 agents worked in parallel and shared a flock render lock. The Lemo renders take about 1 minute, Animation Studio 4K about 8 minutes each. imageio-ffmpeg doesn't give ffmpeg 7 here (same 6.1 shim), so the Kicked Out mux was done directly.
+- Kicked Out Ep. 5 lines sent to Nahum to record (ep5-l1…l9).
+
 ## 2026-12-22 daily video run (for Dec 23): 5 videos + Kicked Out Ep. 3
 - Data (Metricool, Dec 8–22): YouTube "POV: You Said 5 More Minutes" (Dec 20) hit 5,001 views, 44 likes, 13 s avg view. That's the channel's best by far. On TikTok the same video leads with 783 views and 71 likes, then "Just one more episode" (Dec 21) with 360 views and 26 likes. Day 37 basketball got 169, telling-your-goals 162, Kicked Out Ep. 1 only 47 views and 0 likes. Watch-through, avg time and saves came back empty. Dec 22 videos were too fresh to show.
 - Read: "POV: you said X" plus a time-escalation gag, about sleep, snacks or habits, is the winner. Leaned into POV and "me vs me" hooks, a seasonal Christmas angle, and one hype payoff. Kicked Out is weak so far but still runs per Nahum's plan; watch Ep. 2/3.
