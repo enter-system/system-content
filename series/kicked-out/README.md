@@ -17,3 +17,11 @@ A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restra
 Build note (cloud runs with Ubuntu ffmpeg 6.1): mux.sh's version gate and decoded-length check fail on 6.1, so Ep. 2 and Ep. 3 converted out/mix.wav to 16-bit and muxed with ffmpeg directly (loudnorm I=-14, TP=-1.5, libx264 crf 19, AAC 192k).
 
 Ep. 4 note: imageio-ffmpeg's "7.0.2" binary is the same 6.1 shim here, so the direct ffmpeg mux is the dependable route.
+
+## Art style from Ep. 4 on (Nahum, Dec 24 2026): anime-style adult TV comedy look, made in Canva
+For the rest of the series, every episode uses this look, made with Canva (create-video, engine h3max, style "anime"), never the old coded cartoon look.
+- Look: early-2000s American adult animated comedy in a Japanese anime style: thin even black outlines, flat cel colors with one hard-edged shadow tone, thick black upper eyelids angled toward the nose, big brown irises, low pinched scowl brows, nostrils only, small flat mouths, muted earthy palette, painted backgrounds, golden-hour or dusk light. Our own characters only; never copy any existing show's characters, and never name a show in prompts.
+- Character sheets (Canva media ids, pass as canva_asset references): Dez MAHep8IGAXA, Tank MAHep8nyGTI, Grandma Pearl MAHep6f7vis.
+- Format (like the reference channel): 1080x1920, 24 fps, a bold white hook bar at the top on a dark crumpled-paper background, the scene in a middle band, one-word white captions, "FOLLOW FOR DAY N+1" at the end, an original lo-fi hip-hop bed that cuts to silence before punchlines.
+- Shooting: one Canva clip per camera setup (each character's close-ups with their own lines, plus a silent wide/over-the-shoulder clip), then cut shot/reverse-shot on the dialogue, about every 2 seconds. Characters never look into the lens.
+- Limit: this workspace can't download from media.canva.com, so Nahum downloads the clips and attaches them in chat (or allows media.canva.com in Settings > Capabilities).
