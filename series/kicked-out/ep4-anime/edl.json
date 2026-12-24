@@ -1,0 +1,183 @@
+{
+ "hook": [
+  "WHEN GRANDMA MAKES",
+  "YOU FIGHT YOUR COUSIN",
+  "FOR HER GARAGE"
+ ],
+ "tag": "KICKED OUT  \u00b7  EP. 4  \u00b7  DAY 4",
+ "drops": [
+  [
+   37.1,
+   41.9
+  ]
+ ],
+ "shots": [
+  {
+   "clip": "wide",
+   "in": 0.0,
+   "out": 2.9,
+   "x": 0.6
+  },
+  {
+   "clip": "grandma",
+   "in": 0.0,
+   "out": 3.3,
+   "x": 0.35
+  },
+  {
+   "clip": "dez",
+   "in": 0.3,
+   "out": 2.7
+  },
+  {
+   "clip": "tank",
+   "in": 1.1,
+   "out": 2.95
+  },
+  {
+   "clip": "wide",
+   "in": 3.1,
+   "out": 5.9,
+   "x": 0.35
+  },
+  {
+   "clip": "dez",
+   "in": 3.0,
+   "out": 5.95
+  },
+  {
+   "clip": "wide",
+   "in": 6.05,
+   "out": 8.9
+  },
+  {
+   "clip": "dez",
+   "in": 6.1,
+   "out": 8.45
+  },
+  {
+   "clip": "tank",
+   "in": 3.1,
+   "out": 6.0
+  },
+  {
+   "clip": "wide",
+   "in": 9.1,
+   "out": 11.9
+  },
+  {
+   "clip": "tank",
+   "in": 7.9,
+   "out": 9.3
+  },
+  {
+   "clip": "dez",
+   "in": 8.6,
+   "out": 11.6
+  },
+  {
+   "clip": "grandma",
+   "in": 3.4,
+   "out": 5.8
+  },
+  {
+   "clip": "grandma",
+   "in": 5.9,
+   "out": 9.1,
+   "x": 0.6
+  },
+  {
+   "clip": "wide",
+   "in": 12.1,
+   "out": 14.5,
+   "x": 0.55
+  },
+  {
+   "clip": "tank",
+   "in": 9.4,
+   "out": 11.8
+  },
+  {
+   "clip": "grandma",
+   "in": 9.25,
+   "out": 12.4
+  },
+  {
+   "clip": "dez",
+   "in": 11.75,
+   "out": 14.0
+  },
+  {
+   "clip": "grandma",
+   "in": 12.6,
+   "out": 15.0,
+   "x": 0.45
+  }
+ ],
+ "captions": [
+  {
+   "t0": 2.95,
+   "t1": 6.11,
+   "text": "Three rounds, babies. Winner keeps my garage."
+  },
+  {
+   "t0": 6.32,
+   "t1": 8.27,
+   "text": "Easy. I've been training."
+  },
+  {
+   "t0": 8.89,
+   "t1": 10.13,
+   "text": "Merry Christmas, cousin."
+  },
+  {
+   "t0": 13.34,
+   "t1": 15.96,
+   "text": "I carried two bags... he carried the whole store."
+  },
+  {
+   "t0": 19.32,
+   "t1": 20.9,
+   "text": "Who lit up the whole street?"
+  },
+  {
+   "t0": 21.4,
+   "t1": 24.17,
+   "text": "Grandma said help the neighbors."
+  },
+  {
+   "t0": 27.41,
+   "t1": 28.32,
+   "text": "It's a big tree."
+  },
+  {
+   "t0": 28.86,
+   "t1": 31.0,
+   "text": "Okay... I'm winning this one."
+  },
+  {
+   "t0": 32.09,
+   "t1": 33.75,
+   "text": "That's a tie."
+  },
+  {
+   "t0": 34.32,
+   "t1": 36.76,
+   "text": "So we settle it the old way."
+  },
+  {
+   "t0": 42.12,
+   "t1": 44.81,
+   "text": "And y'all gotta beat me first."
+  }
+ ],
+ "audio": [],
+ "endcard": {
+  "t": 47.7,
+  "lines": [
+   "FOLLOW",
+   "FOR DAY 5"
+  ]
+ },
+ "tail": 0
+}
