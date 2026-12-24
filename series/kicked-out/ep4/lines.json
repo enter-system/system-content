@@ -1,0 +1,11 @@
+[
+{"id": "l1", "text": "Day four. Christmas Eve. Winner keeps the garage.", "voice": "am_puck", "speed": 1.0},
+{"id": "l2", "text": "Round one: carry in the groceries.", "voice": "am_puck", "speed": 1.0},
+{"id": "l3", "text": "I carried two bags. Tank carried the whole store.", "voice": "am_puck", "speed": 1.0},
+{"id": "l4", "text": "Round two: shovel the driveway.", "voice": "am_puck", "speed": 1.0},
+{"id": "l5", "text": "I cleared a path. He cleared the whole street.", "voice": "am_puck", "speed": 1.0},
+{"id": "l6", "text": "Round three: bring in the Christmas tree.", "voice": "am_puck", "speed": 1.0},
+{"id": "l7", "text": "His tree didn't fit.", "voice": "am_puck", "speed": 0.9},
+{"id": "l8", "text": "Grandma called it a tie.", "voice": "am_puck", "speed": 0.95},
+{"id": "l9", "text": "Then she pulled out her arm-wrestling trophy.", "voice": "am_puck", "speed": 0.95}
+]
