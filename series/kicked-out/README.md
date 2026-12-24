@@ -12,7 +12,7 @@ A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restra
 | 1 | 2026-12-21 19:30 ET | posts/2026-12-21/kicked-out-ep1.mp4 | Day 1: dumbbell on Tank's foot, restraining order, Grandma's garage. |
 | 2 | 2026-12-22 19:30 ET | posts/2026-12-22/kicked-out-ep2.mp4 | Day 2: paint cans → tire → Grandma's lawnmower (it starts). Doorbell: it's Tank. "Hi, Grandma." |
 | 3 | 2026-12-23 19:30 ET | posts/2026-12-23/kicked-out-ep3.mp4 | Day 3: Tank is Dez's cousin. 500 ft order, 20 ft garage, so Grandma chalks a line. Push-up war: 10 vs 20, then 50 vs 50 with Grandma (and her lawn chair) on Tank's back. Her sign: WINNER KEEPS THE GARAGE. |
-| 4 | 2026-12-24 19:30 ET | posts/2026-12-24/kicked-out-ep4.mp4 | Day 4 (Christmas Eve): the contest for the garage. Groceries (Tank carries the whole store), snow (he clears the whole street), the tree (wedged in the garage door). Grandma calls a tie, then pulls out her arm-wrestling trophy. |
+| 4 | 2026-12-24 19:30 ET | posts/2026-12-24/kicked-out-ep4-anime.mp4 (first episode in the new anime-style look; replaced the old cartoon cut, which never posted) | Day 4 (Christmas Eve): the contest for the garage. Groceries (Tank carries the whole store), snow (he clears the whole street), the tree (wedged in the garage door). Grandma calls a tie, then pulls out her arm-wrestling trophy. |
 
 Build note (cloud runs with Ubuntu ffmpeg 6.1): mux.sh's version gate and decoded-length check fail on 6.1, so Ep. 2 and Ep. 3 converted out/mix.wav to 16-bit and muxed with ffmpeg directly (loudnorm I=-14, TP=-1.5, libx264 crf 19, AAC 192k).
 
