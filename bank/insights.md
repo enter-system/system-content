@@ -1,6 +1,18 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-24 daily video run (for Dec 25, Christmas Day): 5 videos, no Kicked Out episode
+- Data (Metricool, Dec 10–24): TikTok #1 "5 more minutes" (Dec 20) 783 views / 71 likes; #2 "Just one more episode" (Dec 21) 425 / 29; "just ONE cookie" (Dec 23) 286 / 20 in one day; "I'll start Monday" 221 / 13; Day 37 174; first pull-up 167. Dec 23 kickflip/leg day/night-vs-morning and the Kicked Out episodes sit at 3–52 views on TikTok. YouTube rows stop at Dec 21–22 uploads: "5 more minutes" 8,360 views (15 s avg), Day 37 1,318, resolutions 1,261, telling goals 1,145, Kicked Out Ep. 1 984 (17 s avg, longest). Watch-through and saves still empty.
+- Read: the "just ONE / one more" temptation escalation (sleep, episodes, cookies) keeps winning; hype payoffs do better on YouTube than TikTok. Leaned into seasonal "just one more" and morning/alarm angles for Christmas Day.
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (4K, 30 fps, 19–21 s, verify ✓ on the posted files). Windsor still has no tiktok_organic account.
+- Dec 25:
+  - 09:00 "Me on Christmas morning vs every other morning": 5:00 AM leap, banister slide, gifts + coffee + driveway by 5:05; Dec 26 snooze; "So you CAN get up early. Find your reason." Search phrase: christmas morning be like.
+  - 12:00 "The box said: 10 minutes": hour 1 sheet upside down, hour 3 screw pile, hour 6 a tower to the ceiling; "Hard things don't take 10 minutes. Do step 1." Search phrase: building furniture meme.
+  - 15:00 "POV: you got a step counter for Christmas": couch lap, kitchen laps, 3 AM blur past the cat, 10,000; "Now try it outside." Search phrase: step counter.
+  - 18:00 hype "Day 1: he couldn't swim one lap": wall on days 1/19/47, 6 AM day 88, silence, dock touch at the lake on Day 150; "Nobody saw the 149 days." Search phrase: learning to swim as an adult.
+  - 21:00 "Christmas dinner: just ONE more plate": uncle's plates escalate to the whole table, couch, then a 10-minute family walk. Search phrase: after christmas dinner meme.
+- Kicked Out Ep. 5 NOT made: the README says Ep. 4 on is the Canva anime look only, and media.canva.com is blocked here, so the clips can't be downloaded (and the routine forbids Canva create-video for the daily videos). Script + lines in series/kicked-out/ep5-script.md.
+
 ## 2026-12-23 daily video run (for Dec 24, Christmas Eve): 5 videos + Kicked Out Ep. 4
 - Data (Metricool, Dec 9–23): YouTube "POV: You Said 5 More Minutes" (Dec 20) is up to 8,360 views and 52 likes, with a 15 s average view. Next on YouTube: Day 37 (1,318), resolutions (1,261), telling your goals (1,145) and Kicked Out Ep. 1 (984 views, 17 s average view, the longest watch on the channel). TikTok: 5 more minutes 783 views / 71 likes, one more episode 425 / 29, Day 37 174, telling goals 162, start Monday 144, first pull-up 107. Dec 22–23 posts are too fresh to judge. Watch-through and saves came back empty.
 - Read: YouTube Shorts is where reach is growing, 5–10x TikTok on the same video. A "POV:" or "Me:" hook plus a time or stakes escalation still wins. Kicked Out does better on YouTube than TikTok, so keep it going.
