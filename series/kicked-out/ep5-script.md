@@ -1,6 +1,6 @@
 # Kicked Out Ep. 5 "Day 5" (Christmas Day): script, not made yet
 
-Status (Dec 24 run): not made. From Ep. 4 on the series uses the anime-style look made in Canva, and this cloud workspace can't download from media.canva.com, so the episode needs the Canva clips attached in chat (or media.canva.com allowed in Settings > Capabilities).
+Status: not made yet. Make it in the ORIGINAL coded look (copy series/kicked-out/ep4), per the README.
 
 Story: picks up the Ep. 4 cliffhanger (the tie, Grandma's arm-wrestling trophy). Tiebreaker is arm wrestling; Dez escalates (both hands, then his feet), Tank wins with his pinky while eating a candy cane; Grandma beats Tank without putting her lemonade down. Cliffhanger: she keeps the garage and drafts them both as training partners for the senior championship, 5 a.m.
 Hook bar: "WHEN GRANDMA SETTLES THE TIE HERSELF"

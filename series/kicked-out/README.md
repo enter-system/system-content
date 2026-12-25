@@ -18,10 +18,6 @@ Build note (cloud runs with Ubuntu ffmpeg 6.1): mux.sh's version gate and decode
 
 Ep. 4 note: imageio-ffmpeg's "7.0.2" binary is the same 6.1 shim here, so the direct ffmpeg mux is the dependable route.
 
-## Art style from Ep. 4 on (Nahum, Dec 24 2026): anime-style adult TV comedy look, made in Canva
-For the rest of the series, every episode uses this look, made with Canva (create-video, engine h3max, style "anime"), never the old coded cartoon look.
-- Look: early-2000s American adult animated comedy in a Japanese anime style: thin even black outlines, flat cel colors with one hard-edged shadow tone, thick black upper eyelids angled toward the nose, big brown irises, low pinched scowl brows, nostrils only, small flat mouths, muted earthy palette, painted backgrounds, golden-hour or dusk light. Our own characters only; never copy any existing show's characters, and never name a show in prompts.
-- Character sheets (Canva media ids, pass as canva_asset references): Dez MAHep8IGAXA, Tank MAHep8nyGTI, Grandma Pearl MAHep6f7vis.
-- Format (like the reference channel): 1080x1920, 24 fps, a bold white hook bar at the top on a dark crumpled-paper background, the scene in a middle band, one-word white captions, "FOLLOW FOR DAY N+1" at the end, an original lo-fi hip-hop bed that cuts to silence before punchlines.
-- Shooting: one Canva clip per camera setup (each character's close-ups with their own lines, plus a silent wide/over-the-shoulder clip), then cut shot/reverse-shot on the dialogue, about every 2 seconds. Characters never look into the lens.
-- Limit: this workspace can't download from media.canva.com, so Nahum downloads the clips and attaches them in chat (or allows media.canva.com in Settings > Capabilities).
+## Look: back to the original style (Nahum, Dec 25 2026)
+The series continues in its ORIGINAL look (Lemo-Opuscar Sci-Fi Sitcom Toon, coded, same cast.js/toon.js), built in this repo's episode folders. The Canva anime-style test (Ep. 4 alternate cut, which is what posted Dec 24) lives in series/kicked-out-extras/ and is not part of the episode chain; ignore it when looking for the newest episode. The anime look is reserved for a separate new series on its own channel.
+Order of work (Nahum, Dec 24): script first, picture built to match the script, music added LAST once the whole cut is locked, so nothing is off.
