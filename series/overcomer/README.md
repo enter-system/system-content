@@ -8,8 +8,8 @@ Jireh (main character), in `characters/`:
 - `jireh-2-black-suit.png`: short curly hair with a fade, black suit, black shirt, black tie, black dress shoes.
 - `jireh-3-black-tee.png`: short curly hair with a fade, black tee, grey pants, grey and white sneakers.
 
-Samantha (Jireh's little sister), in `characters/`:
-- `samantha-1.png`: long wavy brown hair, cream baseball cap, stud earrings, navy tee, black crossbody bag, black cargo pants, grey and white sneakers.
+Hannah (Jireh's girlfriend), in `characters/`:
+- `hannah-1.png`: long wavy brown hair, cream baseball cap, stud earrings, navy tee, black crossbody bag, black cargo pants, grey and white sneakers.
 
-Open: the script has Samantha as 8 years old, but this model is drawn as an adult. Confirm her age, or whether this is Hannah.
+Samantha (little sister, 8): no model yet.
 Open: which hair is Jireh's main look.
