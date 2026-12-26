@@ -1,6 +1,6 @@
 # Kicked Out — enter.system animated series
 
-A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restraining order (500 ft), and since the big guy goes to every gym in town, he trains in Grandma's garage. Running gags: Grandma (deadpan, lawn chair, loud lemonade slurps), the rivalry, "Day N" signs. Ep. 2 cliffhanger: Tank is Grandma's other grandson. Ep. 3 cliffhanger: Grandma's sign, WINNER KEEPS THE GARAGE. Ep. 4 cliffhanger: a tie, and Grandma's arm-wrestling trophy. Every episode ends with "FOLLOW FOR DAY N+1".
+A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restraining order (500 ft), and since the big guy goes to every gym in town, he trains in Grandma's garage. Running gags: Grandma (deadpan, lawn chair, loud lemonade slurps), the rivalry, "Day N" signs. Ep. 2 cliffhanger: Tank is Grandma's other grandson. Ep. 3 cliffhanger: Grandma's sign, WINNER KEEPS THE GARAGE. Ep. 4 cliffhanger: a tie, and Grandma's arm-wrestling trophy. Ep. 5 cliffhanger: Grandma keeps the garage and drafts both boys as training partners for her senior championship, 5 a.m. Every episode ends with "FOLLOW FOR DAY N+1".
 
 - Look: Lemo-Opuscar "Sci-Fi Sitcom Toon" (no sci-fi), vertical 1080x1920, 24 fps, ~28 s.
 - Cast: Dez (small, oversized BEAST tee, huge red headband), Tank (huge, tiny head, tiny pink fanny pack), Grandma.
@@ -13,6 +13,7 @@ A small guy drops a dumbbell on the biggest guy in the gym's foot, gets a restra
 | 2 | 2026-12-22 19:30 ET | posts/2026-12-22/kicked-out-ep2.mp4 | Day 2: paint cans → tire → Grandma's lawnmower (it starts). Doorbell: it's Tank. "Hi, Grandma." |
 | 3 | 2026-12-23 19:30 ET | posts/2026-12-23/kicked-out-ep3.mp4 | Day 3: Tank is Dez's cousin. 500 ft order, 20 ft garage, so Grandma chalks a line. Push-up war: 10 vs 20, then 50 vs 50 with Grandma (and her lawn chair) on Tank's back. Her sign: WINNER KEEPS THE GARAGE. |
 | 4 | 2026-12-24 19:30 ET | posts/2026-12-24/kicked-out-ep4-anime.mp4 (first episode in the new anime-style look; replaced the old cartoon cut, which never posted) | Day 4 (Christmas Eve): the contest for the garage. Groceries (Tank carries the whole store), snow (he clears the whole street), the tree (wedged in the garage door). Grandma calls a tie, then pulls out her arm-wrestling trophy. |
+| 5 | 2026-12-26 19:30 ET | posts/2026-12-26/kicked-out-ep5.mp4 | Day 5 (Christmas Day): arm-wrestling tiebreaker. Dez uses both hands, then his feet; Tank wins with his pinky while eating a candy cane. Grandma beats Tank without putting her lemonade down, keeps the garage and drafts them both as training partners for the senior championship, 5 a.m. |
 
 Build note (cloud runs with Ubuntu ffmpeg 6.1): mux.sh's version gate and decoded-length check fail on 6.1, so Ep. 2 and Ep. 3 converted out/mix.wav to 16-bit and muxed with ffmpeg directly (loudnorm I=-14, TP=-1.5, libx264 crf 19, AAC 192k).
 
