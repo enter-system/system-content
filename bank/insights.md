@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-25 daily video run (for Dec 26): 5 videos + Kicked Out Ep. 5
+- Data (Metricool, Dec 11–25): TikTok #1 "I'll be SO productive over the break / I am the couch" (Dec 24) 784 views / 57 likes in a day; "5 more minutes" 783 / 71; "one more episode" 782 / 39; "just ONE cookie" 333 / 26; piano hype 218. Dec 24 mirror/wrapping, Dec 23 leg day/kickflip/night-vs-morning and Kicked Out Eps. 1–4 sit at 1–52 views on TikTok. YouTube (uploads to Dec 24): "5 more minutes" 8,476 views; Day 37 1,875; resolutions 1,394; then most videos 1,000–1,300 including Kicked Out Ep. 1 (1,227, 15 s avg view, the longest watch) and Ep. 3 (785). Watch-through, shares and saves still come back empty.
+- Read: holiday-season procrastination with a time/date escalation is the TikTok winner (the couch post matched the all-time leader in one day). YouTube gives every video ~1K floor; Kicked Out holds attention longest there. Leaned into the dead week between Christmas and New Year's, gifts that turn into furniture, and the "get in shape before Jan 1" cram.
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (4K, 30 fps, 20.5–21.8 s, verify ✓ on the posted files) and Ep. 5 uses Kokoro am_puck. Windsor still has no tiktok_organic account.
+- Dec 26:
+  - 09:00 "POV: nobody knows what day it is": Dec 26 "is it Tuesday?", Dec 28 leftovers for breakfast at 3 PM, Dec 30 asks the tree what year it is; "Give 20 minutes of it to your goal." Search phrase: week between christmas and new years meme.
+  - 12:00 "POV: your dog is more disciplined than you": 6:00 nudge, 6:05 leash + shoes, 6:10 alarm clock and drags him into the snow; "Be as consistent as your dog." Search phrase: dog wakes me up every morning.
+  - 15:00 "My Christmas exercise bike: week 1 vs week 3": 1 minute, one towel, a closet with a cat in the seat; "Ride it 10 minutes today, before it becomes furniture." Search phrase: exercise bike with clothes on it.
+  - 18:00 hype "Jan 1: he couldn't run one block": same street through the seasons, silence on Dec 31, finish line + fireworks on the drop; "Nobody saw the 364 mornings. Your Day 1 is coming." Search phrase: running every day for a year results.
+  - 21:00 "Me: I'll get in shape before New Year's (5 days left)": 2 of 100 push-ups, trash-bag suit, lifting the couch with the family at midnight; "You need 365 normal ones. Start small. Tonight." Search phrase: new year new me meme gym.
+  - 19:30 Kicked Out Ep. 5 "Day 5" (back in the original coded look): arm-wrestling tiebreaker; Dez uses hands and feet, Tank wins with his pinky eating a candy cane, Grandma beats Tank without putting down her lemonade, keeps the garage and drafts them for the senior championship at 5 a.m. Also a Facebook Reel.
+- Build notes: 4 agents in parallel with a shared flock render lock; each 4K render ~8–10 min, agents lost ~10 min each waiting on the lock. Kicked Out mux done directly on ffmpeg 6.1.
+- Kicked Out Ep. 6 lines sent to Nahum to record (series/kicked-out/ep6-script.md, ep6-l1…l9).
+
 ## 2026-12-24 daily video run (for Dec 25, Christmas Day): 5 videos, no Kicked Out episode
 - Data (Metricool, Dec 10–24): TikTok #1 "5 more minutes" (Dec 20) 783 views / 71 likes; #2 "Just one more episode" (Dec 21) 425 / 29; "just ONE cookie" (Dec 23) 286 / 20 in one day; "I'll start Monday" 221 / 13; Day 37 174; first pull-up 167. Dec 23 kickflip/leg day/night-vs-morning and the Kicked Out episodes sit at 3–52 views on TikTok. YouTube rows stop at Dec 21–22 uploads: "5 more minutes" 8,360 views (15 s avg), Day 37 1,318, resolutions 1,261, telling goals 1,145, Kicked Out Ep. 1 984 (17 s avg, longest). Watch-through and saves still empty.
 - Read: the "just ONE / one more" temptation escalation (sleep, episodes, cookies) keeps winning; hype payoffs do better on YouTube than TikTok. Leaned into seasonal "just one more" and morning/alarm angles for Christmas Day.
