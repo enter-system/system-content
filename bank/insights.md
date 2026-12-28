@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-27 daily video run (for Dec 28): 5 videos + Kicked Out Ep. 7
+- Data (Metricool, Dec 13–27): TikTok #1 "I'll be SO productive over the break / I am the couch" (Dec 24) 786 views / 57 likes; "one more episode" 783 / 39; "5 more minutes" 783 / 71; "Christmas morning be like" 444 / 58 (13% like rate, still the best ratio); "just ONE cookie" 336; "week between Christmas and New Year's" (Dec 26) 270 / 27; "one more plate" 267 / 30. Kicked Out on TikTok: Ep. 5 81 views, the others 1–52. YouTube (uploads to Dec 24): "5 more minutes" 8,476; Day 37 1,875; resolutions 1,394; most others ~1,000–1,250; Kicked Out Ep. 1 1,227 (15 s avg view, still the longest watch). Dec 27 posts are too fresh. Watch-through, saves and shares still come back empty.
+- Read: the "Me: I'll ___" promise with a clock/day escalation keeps winning on TikTok, and the dead week before New Year's lands. Leaned into New Year's goals that fall apart on the first try (vision board, a new language), everyday "quick" tasks (cleaning, the stairs), and a new hype sport (cycling a hill).
+- Note: the Dec 27 12:00 YouTube copy (water) failed with YouTube's "Video Uploads per minute" quota error.
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (1080x1920, 30 fps, 21–22 s, verify ✓) and Ep. 7 uses Kokoro am_puck. Windsor still has no tiktok_organic account.
+- Dec 28:
+  - 09:00 "Me: I'll clean my room in 10 minutes": old phone → 5th grade diary → middle school hoodie on a pile that reaches the ceiling; "Set a 15-minute timer. Clean first. Remember later." Search phrase: cleaning your room and finding stuff meme.
+  - 12:00 "POV: you made your 2027 vision board": magazines → hot glue (hand glued to the board) → a board bigger than the wall; "Pretty board. Zero steps. Write ONE step." Search phrase: vision board ideas for 2027.
+  - 15:00 "Me: I'll learn a new language in 2027": "Hello!" → "HELLO!" → ordered dinner, got 9 desserts; "10 minutes a day. Keep going." Search phrase: learning a new language as an adult.
+  - 18:00 hype "Day 1: he walked his bike up the hill": walked on day 1 → halfway on day 18 → 6 AM alone on day 47 → silence → rides to the top at sunrise on Day 90; "Nobody saw the walking days. Keep pedaling." Search phrase: cycling uphill for beginners.
+  - 21:00 "Me: I'll take the stairs from now on": floor 1 easy → floor 6 "who added floors?" → floor 12 crawling as Grandma steps out of the elevator; "Take the stairs again." Search phrase: taking the stairs vs elevator.
+  - 19:30 Kicked Out Ep. 7 "Day 7": the championship, Grandma vs. Nana. Standstill, the referee falls asleep, they swap drinks, "Too sweet," tie and rematch. Cliffhanger: in a tie, the corner men wrestle (Dez vs. Tank). Also a Facebook Reel. Search phrase: arm wrestling grandma.
+- Ep. 8 lines in series/kicked-out/ep8-script.md (ep8-l1…l9).
+
 ## 2026-12-26 daily video run (for Dec 27): 5 videos + Kicked Out Ep. 6
 - Data (Metricool, Dec 12–26): TikTok #1 "I'll be SO productive over the break / I am the couch" (Dec 24) 786 views / 57 likes; "5 more minutes" 783 / 71; "one more episode" 783 / 39; "Christmas morning vs every other morning" (Dec 25) 443 / 58 in a day (13% like rate, best this week); "just ONE cookie" 335 / 26; "one more plate" 226 / 24. Dec 25 swim/step counter/furniture and Kicked Out episodes sit at 0–6 views on TikTok. YouTube (uploads to Dec 24): "5 more minutes" 8,476; Day 37 1,875; resolutions 1,394; most others ~1,000–1,250; Kicked Out Ep. 1 1,227 (15 s avg view, still the longest watch), Ep. 3 785. Dec 26 posts not reported yet. Watch-through, shares and saves still come back empty.
 - Read: a relatable "Me: I'll ___" promise that falls apart on a clock/day escalation is the TikTok winner; YouTube gives a ~1K floor. Leaned into "Me: I'll…" + time escalation on new everyday habits (water, reading, stretching), a friends angle (group chat bails), and a new hype sport (climbing, female lead).
