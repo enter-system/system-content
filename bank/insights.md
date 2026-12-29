@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-28 daily video run (for Dec 29): 5 videos + Kicked Out Ep. 8
+- Data (Metricool, Dec 14–28): TikTok #1 "I'll be SO productive over the break" (Dec 24) 786 views / 57 likes; "one more episode" 785 / 40; "5 more minutes" 783 / 71; "Christmas morning be like" 444 / 58; Kicked Out Ep. 6 222 views / 18 likes (its best episode on TikTok so far, up from 1–85). YouTube: "5 more minutes" 8,491; piano "Day 1 he couldn't play one note" 3,216 (up from ~1K: the day-by-day hype format is climbing); Day 37 1,881; resolutions 1,445; most others ~1,200–1,350; Kicked Out Ep. 1 1,233 (15 s avg view). Dec 27–28 posts too fresh. Watch-through, saves and shares still come back empty.
+- Read: "Me: I'll ___ in 2027" + a day/clock escalation is still the TikTok engine; the hype "Day 1 couldn't … Day N?" title is rising on YouTube; Kicked Out is picking up on TikTok. Leaned into New Year's promises that fall apart (saving money, journaling, eating healthy), an all-day office gag (posture), and a new hype sport (jump rope, female lead).
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (1080x1920, 30 fps, 21–23 s, verify ✓; gag3 sound check dropped to picture-only after near-tie onsets) and Ep. 8 uses Kokoro am_puck. Windsor still has no tiktok_organic account.
+- Built from a shared comic-escalation kit this run (score/song/film shared, one scene file per film), kept in /home/claude/films/_shared (not in the repo).
+- Dec 29:
+  - 09:00 "Me: I'll save money in 2027": no more coffee shop → bought a coffee machine → a machine bigger than the kitchen; "Saving isn't buying more. Skip one thing." Search phrase: me saving money meme.
+  - 12:00 "Me: I'll journal every day in 2027": three pages → one line → Day 9 "hi." and the cat sleeps on it; "One line still counts. Write it tonight." Search phrase: journaling every day challenge.
+  - 15:00 "Me: I'll fix my posture today": 9:00 perfect → 9:05 shrimp mode → noon, a human question mark; "Set a reminder. Sit up. Then do it again." Search phrase: bad posture meme shrimp.
+  - 18:00 hype "Day 1: she couldn't jump rope 3 times": trips on day 1 and day 19 (rain), 5 AM snow on day 52, silence, sunrise double-unders on Day 80; "Nobody saw the trips. Keep skipping." Search phrase: jump rope for beginners adult.
+  - 21:00 "Me: I'll eat healthy in 2027": big salad → salad + croutons → pizza with one leaf; "Add one vegetable. Tomorrow add another." Search phrase: eating healthy pizza meme.
+  - 19:30 Kicked Out Ep. 8 "Day 8": Tank wrestles Dez with one pinky, slurp duel, Tank lifts Dez on the pinky, "He's tougher than he looks," tie; cliffhanger: relay race, teams swapped (Grandma picks Tank, Nana picks Dez). Also a Facebook Reel. Search phrase: arm wrestling with a pinky.
+- Ep. 9 lines in series/kicked-out/ep9-script.md (ep9-l1…l9).
+
 ## 2026-12-27 daily video run (for Dec 28): 5 videos + Kicked Out Ep. 7
 - Data (Metricool, Dec 13–27): TikTok #1 "I'll be SO productive over the break / I am the couch" (Dec 24) 786 views / 57 likes; "one more episode" 783 / 39; "5 more minutes" 783 / 71; "Christmas morning be like" 444 / 58 (13% like rate, still the best ratio); "just ONE cookie" 336; "week between Christmas and New Year's" (Dec 26) 270 / 27; "one more plate" 267 / 30. Kicked Out on TikTok: Ep. 5 81 views, the others 1–52. YouTube (uploads to Dec 24): "5 more minutes" 8,476; Day 37 1,875; resolutions 1,394; most others ~1,000–1,250; Kicked Out Ep. 1 1,227 (15 s avg view, still the longest watch). Dec 27 posts are too fresh. Watch-through, saves and shares still come back empty.
 - Read: the "Me: I'll ___" promise with a clock/day escalation keeps winning on TikTok, and the dead week before New Year's lands. Leaned into New Year's goals that fall apart on the first try (vision board, a new language), everyday "quick" tasks (cleaning, the stairs), and a new hype sport (cycling a hill).
