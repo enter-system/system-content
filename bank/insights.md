@@ -1,6 +1,20 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-29 daily video run (for Dec 30): 5 videos + Kicked Out Ep. 9
+- Data (Metricool, Dec 15–29): TikTok new strong post: "Me: I'll clean my room in 10 minutes" (Dec 28) 643 views / 84 likes, the most likes on any post so far (13% like rate). Leaders still "I'll be SO productive over the break" 786 / 57, "one more episode" 786 / 40, "5 more minutes" 783 / 71; "Christmas morning" 446 / 58; stairs (Dec 29) 306 in a day; Kicked Out Ep. 6 288 / 25 (best episode on TikTok). Hype posts (cycling 95, running 64) stay low on TikTok. YouTube (rows stop at Dec 27 uploads): "5 more minutes" 8,491; piano 3,216; Day 37 1,881; resolutions 1,445; most others ~1,150–1,350. Watch-through, saves and shares still come back empty.
+- Read: everyday "Me: I'll ___" chores with a day-by-day pile-up are the TikTok engine (room cleaning → laundry chair). New Year's gym crowd is seasonal and timely. Hype stays for YouTube.
+- Problems seen: Dec 29 18:00 YouTube copy (jump rope) failed with YouTube's "Video Uploads per day" quota error. Dec 29 19:30 Kicked Out Ep. 8 TikTok showed AWAITING_CONFIRMATION in Metricool at run time.
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (1080x1920, 30 fps, 20–22 s, verify ✓ on the posted files) and Ep. 9 uses Kokoro am_puck. Windsor still has no tiktok_organic account.
+- Dec 30:
+  - 09:00 "Me: I'll fold it tomorrow": Monday one hoodie on the chair → Wednesday a hill → Friday the chair is gone, the cat plants a flag on top; "Fold 5 things. Right now." Search phrase: the laundry chair meme.
+  - 12:00 "Me: gym on January 2": back row → next street → parks in the next town and jogs back, "Warm-up: done."; "Go anyway. Go Jan 3. Go Feb 3." Search phrase: new year new me gym crowd.
+  - 15:00 "Me: I'll cook at home in 2027": onion tear fountains → smoke alarm → the dog and the neighbor wave towels; Day 4 one perfect egg; "Burnt eggs still count." Search phrase: learning to cook as an adult.
+  - 18:00 hype "Day 1: she couldn't stand on ice": falls on days 1/15, 5 AM day 40, a beat of silence, sunrise spin on Day 75; "Nobody saw the falls. Get back up." Search phrase: ice skating for beginners adults.
+  - 21:00 "Me: I'll meditate for 10 minutes": one bubble ("lunch?") → five → a room full of thoughts lifts him, "remembering 2014"; "Mind wandered? Normal. Come back." Search phrase: me trying to meditate meme.
+  - 19:30 Kicked Out Ep. 9 "Day 9": the relay; iced tea and lemonade as batons, drinks handed to the wrong grandmas, "Too sweet.", all four walk the last lap; card "Tie. Again." → "Final tiebreaker: the garage." Also a Facebook Reel. Search phrase: funny relay races for adults.
+- Ep. 10 lines in series/kicked-out/ep10-script.md (ep10-l1…l9).
+
 ## 2026-12-28 daily video run (for Dec 29): 5 videos + Kicked Out Ep. 8
 - Data (Metricool, Dec 14–28): TikTok #1 "I'll be SO productive over the break" (Dec 24) 786 views / 57 likes; "one more episode" 785 / 40; "5 more minutes" 783 / 71; "Christmas morning be like" 444 / 58; Kicked Out Ep. 6 222 views / 18 likes (its best episode on TikTok so far, up from 1–85). YouTube: "5 more minutes" 8,491; piano "Day 1 he couldn't play one note" 3,216 (up from ~1K: the day-by-day hype format is climbing); Day 37 1,881; resolutions 1,445; most others ~1,200–1,350; Kicked Out Ep. 1 1,233 (15 s avg view). Dec 27–28 posts too fresh. Watch-through, saves and shares still come back empty.
 - Read: "Me: I'll ___ in 2027" + a day/clock escalation is still the TikTok engine; the hype "Day 1 couldn't … Day N?" title is rising on YouTube; Kicked Out is picking up on TikTok. Leaned into New Year's promises that fall apart (saving money, journaling, eating healthy), an all-day office gag (posture), and a new hype sport (jump rope, female lead).
