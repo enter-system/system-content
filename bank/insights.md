@@ -1,6 +1,21 @@
 # Insights
 What's working, newest first. Updated each nightly run from Metricool.
 
+## 2026-12-30 daily video run (for Dec 31, New Year's Eve): 5 videos + Kicked Out Ep. 10
+- Data (Metricool, Dec 16–30): TikTok leaders unchanged: "I'll be SO productive over the break" 786 views / 57 likes, "one more episode" 786 / 40, "5 more minutes" 783 / 71, "clean my room in 10 minutes" 644 / 85 (still the most likes); "Christmas morning" 446 / 58; stairs 349; Christmas cookies 340; Kicked Out Ep. 6 288 / 25. Many Dec 27–30 TikToks still read 1–8 views (too fresh, or Metricool lag). YouTube: "5 more minutes" 8,491; piano "Day 1 he couldn't play one note" 3,241; Day 37 1,881; resolutions 1,473; alarm 1,353; most others ~1,000–1,350; Kicked Out Ep. 1 1,233. Watch-through, saves and shares still come back empty.
+- Read: "Me: I'll ___" everyday chores with a time/season pile-up stay the TikTok engine; the hype "Day 1 couldn't … Day N?" title keeps climbing on YouTube. Leaned all five into New Year's Eve timing.
+- Problems seen: Dec 30 19:30 Kicked Out Ep. 9 YouTube copy failed with YouTube's "Video Uploads per day" quota error (second day in a row a YouTube copy hit it).
+- No "enter.system clips" or "enter.system voice" folders in Drive, so all 5 are Animation Studio (1080x1920, 30 fps, 21–24 s, verify ✓ on the posted files) and Ep. 10 uses Kokoro am_puck. Windsor still has no tiktok_organic account.
+- Built from a fresh shared kit (score/song/film read a per-film cfg.js + scene.js; bars: setup, 3 gags, record scratch, push), kept in /home/claude/films/_kit (not in the repo). Kit fix: a white hit-flash on each gag so the picture hit lands on the cut (verify was +3–4 f without it); hype mode gates the music for 80 ms before each soft hit (sound was −60 ms without it).
+- Dec 31:
+  - 09:00 "Me: inbox zero before 2027": 12 → 120 → 12,000 "since 2019", buried in envelopes; "Answer ONE email. Then the next." Search phrase: inbox zero meme.
+  - 12:00 "Me: setting up my 2027 planner": hour 1 stickers → hour 3 washi tape (the cat too) → hour 6 glitter; "Goals written: 0"; "Write ONE goal. THEN decorate." Search phrase: planner decorating ideas.
+  - 15:00 "Me: the lights come down tomorrow": March → July → October (Halloween lights) → "It's December. Again."; "5 minutes today beats 'someday.'" Search phrase: taking down christmas lights meme.
+  - 18:00 hype "Day 1: she couldn't draw a circle. Day 365?": apple day 60, cat day 180, torn page day 300, held breath, sunrise painting on the drop; "Nobody saw days 1 to 364. Keep going." Search phrase: drawing everyday for a year before and after.
+  - 21:00 "Me: staying up till midnight": 9 PM hyped → 10:30 fading → 11:45 sideways → 11:59 snoring while the dog parties; "Missed midnight? Fine. Your next choice starts 2027." Search phrase: how to stay up till midnight on new year's eve.
+  - 19:30 Kicked Out Ep. 10 "Day 10": cleaning Grandma's garage; workbench, the mower on Tank's pinky, the chalk line swept away, "Then it's one garage."; cliffhanger flyer "FAMILY FITNESS CHALLENGE, TEAMS OF FOUR". Also a Facebook Reel. Search phrase: cleaning the garage memes.
+- Ep. 11 lines in series/kicked-out/ep11-script.md (ep11-l1…l9).
+
 ## 2026-12-29 daily video run (for Dec 30): 5 videos + Kicked Out Ep. 9
 - Data (Metricool, Dec 15–29): TikTok new strong post: "Me: I'll clean my room in 10 minutes" (Dec 28) 643 views / 84 likes, the most likes on any post so far (13% like rate). Leaders still "I'll be SO productive over the break" 786 / 57, "one more episode" 786 / 40, "5 more minutes" 783 / 71; "Christmas morning" 446 / 58; stairs (Dec 29) 306 in a day; Kicked Out Ep. 6 288 / 25 (best episode on TikTok). Hype posts (cycling 95, running 64) stay low on TikTok. YouTube (rows stop at Dec 27 uploads): "5 more minutes" 8,491; piano 3,216; Day 37 1,881; resolutions 1,445; most others ~1,150–1,350. Watch-through, saves and shares still come back empty.
 - Read: everyday "Me: I'll ___" chores with a day-by-day pile-up are the TikTok engine (room cleaning → laundry chair). New Year's gym crowd is seasonal and timely. Hype stays for YouTube.
